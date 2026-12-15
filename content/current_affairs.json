@@ -1,0 +1,29 @@
+{
+ "updated": "2026-12-15",
+ "items": [
+  {
+   "id": "d1", "date": "2026-11-26", "tag": "India",
+   "title": "Constitution Day observed on 26 November",
+   "body": "Constitution Day (Samvidhan Divas) marks the adoption of the Constitution of India by the Constituent Assembly on 26 November 1949. It came into force on 26 January 1950.",
+   "quiz": [
+    { "id": "d1-q0", "cat": "current", "q": "Constitution Day in India is observed on", "options": ["26 January", "26 November", "15 August", "2 October"], "answer": 1, "explain": "The Constituent Assembly adopted the Constitution on 26 November 1949." }
+   ]
+  },
+  {
+   "id": "d2", "date": "2026-11-01", "tag": "Kerala",
+   "title": "Kerala Piravi: Kerala formation day on 1 November",
+   "body": "Kerala was formed on 1 November 1956 under the States Reorganisation Act, joining Malabar, Kochi and Travancore regions.",
+   "quiz": [
+    { "id": "d2-q0", "cat": "current", "q": "In which year was the state of Kerala formed?", "options": ["1947", "1950", "1956", "1960"], "answer": 2, "explain": "Kerala was formed on 1 November 1956." }
+   ]
+  },
+  {
+   "id": "d3", "date": "2026-08-29", "tag": "Sports",
+   "title": "National Sports Day honours Major Dhyan Chand",
+   "body": "National Sports Day is celebrated on 29 August, the birth anniversary of hockey legend Major Dhyan Chand.",
+   "quiz": [
+    { "id": "d3-q0", "cat": "current", "q": "National Sports Day marks the birth anniversary of", "options": ["Milkha Singh", "P. T. Usha", "Major Dhyan Chand", "Sachin Tendulkar"], "answer": 2, "explain": "29 August is Major Dhyan Chand's birth anniversary." }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Outrank – Content Editor</title>
+<style>
+  :root { --g:#0B6E4F; --bg:#f6f8f7; --line:#d6dfda; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:15px/1.45 system-ui, "Noto Sans Malayalam", sans-serif; background:var(--bg); color:#17221d; }
+  header { background:var(--g); color:#fff; padding:14px 18px; }
+  header h1 { margin:0; font-size:19px; }
+  header p { margin:4px 0 0; opacity:.85; font-size:13px; }
+  main { max-width:980px; margin:auto; padding:16px; }
+  .tabs button { border:0; padding:10px 16px; border-radius:8px 8px 0 0; background:#e2e9e5; cursor:pointer; font-weight:600; }
+  .tabs button.on { background:#fff; color:var(--g); }
+  .panel { background:#fff; border-radius:0 10px 10px 10px; padding:16px; }
+  .bar { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-bottom:14px; }
+  button.b, label.b { background:var(--g); color:#fff; border:0; padding:8px 14px; border-radius:8px; cursor:pointer; font-size:14px; }
+  button.o { background:#fff; color:var(--g); border:1px solid var(--g); }
+  button.x { background:#fff; color:#b3261e; border:1px solid #e3b3af; padding:4px 10px; border-radius:6px; cursor:pointer; }
+  input, select, textarea { width:100%; padding:8px; border:1px solid var(--line); border-radius:6px; font:inherit; }
+  textarea { min-height:70px; }
+  form { display:grid; gap:8px; border:1px solid var(--line); border-radius:10px; padding:14px; margin-bottom:16px; background:#fbfdfc; }
+  .row { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
+  .opt { display:flex; gap:6px; align-items:center; }
+  .opt input[type=radio] { width:auto; }
+  .item { border-bottom:1px solid var(--line); padding:10px 0; display:flex; gap:10px; }
+  .item div { flex:1; }
+  .muted { color:#5d6b64; font-size:13px; }
+  .ok { color:var(--g); font-weight:600; }
+  .count { margin-left:auto; }
+  .hidden { display:none !important; }
+  .imp { background:#fff; border:2px solid #cfe5da; border-radius:12px; padding:14px; margin-bottom:16px; }
+  .imp summary { font-weight:700; cursor:pointer; color:var(--g); font-size:16px; }
+  .seg label { display:inline-flex; gap:6px; align-items:center; margin-right:14px; cursor:pointer; }
+  .seg input { width:auto; }
+  .iq { border:1px solid var(--line); border-radius:10px; padding:10px; margin:8px 0; display:grid; gap:6px; background:#fbfdfc; }
+  .iq.bad { border-color:#e8b4ae; background:#fff8f7; }
+  .iq.off { opacity:.55; }
+  .iq .head { display:flex; gap:8px; align-items:center; }
+  .iq .head input[type=checkbox] { width:auto; transform:scale(1.3); }
+  .tag { font-size:12px; padding:2px 8px; border-radius:20px; background:#fde2df; color:#8c1d18; }
+  .tag.good { background:#d7f0e4; color:#0B6E4F; }
+  .sum { font-weight:600; margin:8px 0; }
+  .photo { display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
+  .photo img { max-width:180px; max-height:120px; border:1px solid var(--line); border-radius:8px; background:#fff; }
+  @media (max-width:600px){ .row{ grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Outrank – Content Editor</h1>
+  <p>Load the JSON, add/edit, download, then upload the file to the <b>content/</b> folder of your GitHub repo. Apps update by themselves.</p>
+</header>
+<main>
+  <div class="bar">
+    <input id="repo" placeholder="GitHub user/repo  (e.g. Adwaith-G/disha)" style="max-width:340px">
+    <button class="b o" onclick="loadGithub()">Load from GitHub</button>
+    <label class="b o">Open file…<input type="file" accept=".json" class="hidden" onchange="loadFile(this)"></label>
+    <span id="status" class="muted"></span>
+  </div>
+
+  <!-- IMPORT FROM PDF -->
+  <details class="imp" id="imp">
+    <summary>📄 Import questions from PDF</summary>
+    <p class="muted">Numbered questions with A–D options, e.g. <code>1. Question… (A) … (B) … (C) … (D) …  Answer: B</code>.
+      A separate answer key (<code>ANSWER KEY · 1-B 2-C …</code>) also works. Scanned (photo) PDFs can't be read.</p>
+    <div class="bar">
+      <label class="b">Choose PDF…<input type="file" accept="application/pdf,.pdf" class="hidden" onchange="impPdf(this)"></label>
+      <span class="muted">or</span>
+      <button class="b o" type="button" onclick="$('imp-paste').classList.toggle('hidden')">Paste text</button>
+      <span id="imp-status" class="muted"></span>
+    </div>
+    <div id="imp-paste" class="hidden" style="margin-bottom:12px">
+      <textarea id="imp-text" style="min-height:140px" placeholder="Paste questions here (from Word, a website, WhatsApp…)"></textarea>
+      <button class="b" type="button" style="margin-top:6px" onclick="impRun($('imp-text').value, 'Pasted text')">Find questions</button>
+    </div>
+
+    <div id="imp-out" class="hidden">
+      <div class="seg bar">
+        <b>Add as:</b>
+        <label><input type="radio" name="imp-as" value="mcq" checked onchange="impMode()"> MCQ (subject)</label>
+        <label><input type="radio" name="imp-as" value="ca" onchange="impMode()"> Current Affairs</label>
+      </div>
+      <div id="imp-mcq" class="bar"><span>Subject for all:</span><select id="imp-cat" style="max-width:260px" onchange="impAllCat()"></select></div>
+      <div id="imp-ca" class="hidden" style="display:grid;gap:8px;margin-bottom:12px">
+        <div class="row"><input id="imp-date" type="date"><input id="imp-tag" list="tags" placeholder="Tag (Kerala, India, Sports…)" value="General"></div>
+        <input id="imp-title" placeholder="Title shown in the app, e.g. Current Affairs – December 2026">
+        <textarea id="imp-body" placeholder="Short note (optional)"></textarea>
+      </div>
+      <div id="imp-sum" class="sum"></div>
+      <div class="bar">
+        <button class="b o" type="button" onclick="impSelect('ready')">Select ready</button>
+        <button class="b o" type="button" onclick="impSelect('all')">Select all</button>
+        <button class="b o" type="button" onclick="impSelect('none')">Select none</button>
+      </div>
+      <div id="imp-list"></div>
+      <div class="bar" style="margin-top:12px">
+        <button class="b" type="button" onclick="impAdd()" id="imp-add">Add selected</button>
+        <button class="b o" type="button" onclick="impClose()">Cancel</button>
+      </div>
+      <details><summary class="muted">Show the text read from the file</summary><pre id="imp-raw" style="white-space:pre-wrap;font-size:12px;max-height:300px;overflow:auto"></pre></details>
+    </div>
+  </details>
+
+  <div class="tabs"><button id="t-mcq" class="on" onclick="tab('mcq')">MCQ</button><button id="t-ca" onclick="tab('ca')">Current Affairs</button><button id="t-notes" onclick="tab('notes')">PDF Notes</button><button id="t-posters" onclick="tab('posters')">Posters</button></div>
+
+  <!-- MCQ -->
+  <div id="p-mcq" class="panel">
+    <form id="fq" onsubmit="saveQ(event)">
+      <b id="fq-title">Add question</b>
+      <div class="row">
+        <select id="q-cat" required></select>
+        <input id="q-id" placeholder="ID (auto if empty)">
+      </div>
+      <textarea id="q-q" placeholder="Question (English or മലയാളം)" required></textarea>
+      <div id="q-opts"></div>
+      <textarea id="q-exp" placeholder="Explanation (optional, shown after answering)"></textarea>
+      <div class="bar"><button class="b">Save question</button><button type="button" class="b o" onclick="clearQ()">Clear</button></div>
+    </form>
+    <details style="margin-bottom:12px"><summary class="muted">Add a subject / category</summary>
+      <div class="row" style="margin-top:8px"><input id="c-id" placeholder="id e.g. geography"><input id="c-name" placeholder="Name e.g. Geography"></div>
+      <div class="row" style="margin-top:8px"><input id="c-ml" placeholder="മലയാളം പേര്"><button class="b" type="button" onclick="addCat()">Add subject</button></div>
+    </details>
+    <div class="bar"><select id="filter" onchange="renderQ()" style="max-width:240px"></select><input id="search" placeholder="Search" oninput="renderQ()" style="max-width:240px"><span id="qcount" class="muted count"></span></div>
+    <div id="qlist"></div>
+    <div class="bar" style="margin-top:14px"><button class="b" onclick="download('mcq')">⬇ Download mcq.json</button></div>
+  </div>
+
+  <!-- CURRENT AFFAIRS -->
+  <div id="p-ca" class="panel hidden">
+    <form id="fn" onsubmit="saveN(event)">
+      <b id="fn-title">Add news</b>
+      <div class="row"><input id="n-date" type="date" required><input id="n-tag" placeholder="Tag (Kerala, India, World, Sports, Science…)" list="tags" required></div>
+      <datalist id="tags"><option>Kerala</option><option>India</option><option>World</option><option>Sports</option><option>Science</option><option>Economy</option><option>Awards</option><option>Appointments</option></datalist>
+      <input id="n-title" placeholder="Headline" required>
+      <textarea id="n-body" placeholder="Details (exam-relevant facts)"></textarea>
+      <div class="muted">Optional quiz questions for this news:</div>
+      <div id="n-quiz"></div>
+      <button type="button" class="b o" onclick="addNQ()">+ Add quiz question</button>
+      <div class="bar"><button class="b">Save news</button><button type="button" class="b o" onclick="clearN()">Clear</button></div>
+    </form>
+    <div class="bar"><input id="nsearch" placeholder="Search" oninput="renderN()" style="max-width:240px"><span id="ncount" class="muted count"></span></div>
+    <div id="nlist"></div>
+    <div class="bar" style="margin-top:14px"><button class="b" onclick="download('ca')">⬇ Download current_affairs.json</button></div>
+  </div>
+
+  <!-- PDF NOTES -->
+  <div id="p-notes" class="panel hidden">
+    <form id="fp" onsubmit="saveP(event)">
+      <b id="fp-title">Add PDF note</b>
+      <div class="row"><select id="p-cat"></select><input id="p-date" type="date" required></div>
+      <input id="p-name" placeholder="Title shown in the app, e.g. Kerala Rivers – short notes" required>
+      <div class="bar"><label class="b">Choose PDF…<input id="p-file" type="file" accept="application/pdf,.pdf" class="hidden" onchange="pickPdf(this)"></label><span id="p-fname" class="muted"></span></div>
+      <div class="muted">Students can read the whole PDF in the app. Max 20 MB. No password on the PDF. Only publish notes you made or may share.</div>
+      <div class="bar"><button class="b">Save note</button><button type="button" class="b o" onclick="clearP()">Clear</button></div>
+    </form>
+    <div id="plist"></div>
+    <div class="bar" style="margin-top:14px"><button class="b" onclick="download('notes')">⬇ Download notes.json</button></div>
+  </div>
+
+  <!-- POSTERS -->
+  <div id="p-posters" class="panel hidden">
+    <form id="fo" onsubmit="saveO(event)">
+      <b id="fo-title">Add poster</b>
+      <div id="o-photo"></div>
+      <div class="row"><input id="o-name" placeholder="Title (optional), e.g. Kerala Piravi"><input id="o-date" type="date" required></div>
+      <div class="bar"><button class="b">Save poster</button><button type="button" class="b o" onclick="clearO()">Clear</button></div>
+    </form>
+    <div id="olist"></div>
+    <div class="bar" style="margin-top:14px"><button class="b" onclick="download('notes')">⬇ Download notes.json + posters</button></div>
+  </div>
+</main>
+
+<script src="pdf-import.js"></script>
+<script>
+let mcq = { updated:"", categories:[], questions:[] };
+let ca = { updated:"", items:[] };
+let notes = { updated:"", notes:[], posters:[] };   // notes.json: PDF notes and posters
+// which files came from GitHub or disk — saving one that was never loaded would wipe the questions already published
+const loaded = { mcq:false, ca:false, notes:false };
+let editQ = null, editN = null;
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const today = () => new Date().toISOString().slice(0,10);
+const say = (t, ok) => { $("status").textContent = t; $("status").className = ok ? "ok" : "muted"; };
+
+function optionInputs(prefix, values = ["","","",""], answer = 0) {
+  return values.map((v,i) => `<div class="opt"><input type="radio" name="${prefix}-ans" value="${i}" ${i===answer?"checked":""} title="Correct answer">
+    <input class="${prefix}-opt" placeholder="Option ${"ABCD"[i]}${i<2?" (required)":""}" value="${esc(v)}" ${i<2?"required":""}></div>`).join("") +
+    `<div class="muted">Tick the circle next to the correct answer.</div>`;
+}
+function readOptions(root, prefix) {
+  const opts = [...root.querySelectorAll("."+prefix+"-opt")].map(i => i.value.trim());
+  let ans = +root.querySelector(`input[name="${prefix}-ans"]:checked`).value;
+  const kept = []; let newAns = -1;
+  opts.forEach((o,i) => { if (o) { if (i===ans) newAns = kept.length; kept.push(o); } });
+  if (newAns < 0) throw "The correct answer option is empty";
+  return { options: kept, answer: newAns };
+}
+
+function tab(t) {
+  for (const x of ["mcq", "ca", "notes", "posters"]) { $("p-" + x).classList.toggle("hidden", t !== x); $("t-" + x).classList.toggle("on", t === x); }
+}
+
+// ---------- POSTER PICTURES ----------
+// Photos chosen here: file name -> { url, blob }. blob is dropped once the file was downloaded for upload.
+const photos = {};
+const photoSrc = name => photos[name]?.url || `https://raw.githubusercontent.com/${$("repo").value.trim()}/main/content/${encodeURIComponent(name)}`;
+
+function photoField(name = "") {
+  return `<div class="photo" data-name="${esc(name)}">${photoInner(name)}</div>`;
+}
+function photoInner(name) {
+  const pick = `<label class="b">${name ? "Change photo" : "🖼 Choose poster…"}<input type="file" accept="image/*" class="hidden" onchange="pickPhoto(this)"></label>`;
+  return name ? `<img src="${esc(photoSrc(name))}" alt="Poster"> ${pick} <button type="button" class="x" onclick="setPhoto(this.closest('.photo'), '')">Remove</button>` : pick;
+}
+function setPhoto(box, name) { box.dataset.name = name; box.innerHTML = photoInner(name); }
+
+/** Shrinks the photo (students load it on mobile data) and gives it a name that is never reused. */
+async function pickPhoto(inp) {
+  const f = inp.files[0], box = inp.closest(".photo"); if (!f) return;
+  try {
+    const bmp = await createImageBitmap(f), k = Math.min(1, 1600 / Math.max(bmp.width, bmp.height));
+    const c = document.createElement("canvas");
+    c.width = Math.max(1, Math.round(bmp.width * k)); c.height = Math.max(1, Math.round(bmp.height * k));
+    const g = c.getContext("2d"); g.fillStyle = "#fff"; g.fillRect(0, 0, c.width, c.height); g.drawImage(bmp, 0, 0, c.width, c.height);
+    const blob = await new Promise(r => c.toBlob(r, "image/jpeg", 0.88));
+    const name = `poster-${today()}-${Math.random().toString(36).slice(2, 8)}.jpg`;
+    photos[name] = { blob, url: URL.createObjectURL(blob) };
+    setPhoto(box, name);
+  } catch (e) { alert("This photo can't be read. Use a JPG or PNG."); }
+}
+function saveAs(blob, name) {
+  const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = name; a.click();
+}
+
+// ---------- MCQ ----------
+function renderCats() {
+  const opts = mcq.categories.map(c => `<option value="${esc(c.id)}">${esc(c.name)} ${c.name_ml?"· "+esc(c.name_ml):""}</option>`).join("");
+  const keep = $("q-cat").value, keepF = $("filter").value;
+  $("q-cat").innerHTML = opts; $("filter").innerHTML = `<option value="">All subjects</option>` + opts;
+  const keepP = $("p-cat").value; $("p-cat").innerHTML = `<option value="">General</option>` + opts; $("p-cat").value = keepP;
+  if (keep) $("q-cat").value = keep; $("filter").value = keepF;
+}
+function renderQ() {
+  const f = $("filter").value, s = $("search").value.toLowerCase();
+  const list = mcq.questions.filter(q => (!f || q.cat===f) && (!s || q.q.toLowerCase().includes(s)));
+  $("qcount").textContent = `${list.length} of ${mcq.questions.length} questions`;
+  $("qlist").innerHTML = list.map(q => `<div class="item"><div><b>${esc(q.q)}</b>
+    <div class="muted">${esc(q.id)} · ${esc(q.cat)} · ✔ ${esc(q.options[q.answer])}</div></div>
+    <button class="x" style="color:#0B6E4F;border-color:#b5d6c8" onclick="editQuestion('${esc(q.id)}')">Edit</button>
+    <button class="x" onclick="delQ('${esc(q.id)}')">Delete</button></div>`).join("");
+}
+function clearQ() { editQ = null; $("fq").reset(); $("q-opts").innerHTML = optionInputs("q"); $("fq-title").textContent = "Add question"; }
+function editQuestion(id) {
+  const q = mcq.questions.find(x => x.id===id); if (!q) return;
+  editQ = id; $("q-cat").value = q.cat; $("q-id").value = q.id; $("q-q").value = q.q; $("q-exp").value = q.explain || "";
+  const v = [...q.options]; while (v.length < 4) v.push("");
+  $("q-opts").innerHTML = optionInputs("q", v, q.answer);
+  $("fq-title").textContent = "Edit question " + id; $("fq").scrollIntoView({behavior:"smooth"});
+}
+function nextId(cat) {
+  const p = cat.slice(0,3); let n = 1;
+  while (mcq.questions.some(q => q.id === p + String(n).padStart(3,"0"))) n++;
+  return p + String(n).padStart(3,"0");
+}
+function saveQ(e) {
+  e.preventDefault();
+  try {
+    const cat = $("q-cat").value; if (!cat) throw "Add a subject first";
+    const { options, answer } = readOptions($("fq"), "q");
+    const id = $("q-id").value.trim() || editQ || nextId(cat);
+    if (id !== editQ && mcq.questions.some(q => q.id===id)) throw "ID already used: " + id;
+    const q = { id, cat, q: $("q-q").value.trim(), options, answer, explain: $("q-exp").value.trim() };
+    const i = mcq.questions.findIndex(x => x.id===editQ);
+    if (i >= 0) mcq.questions[i] = q; else mcq.questions.push(q);
+    clearQ(); renderQ(); say("Saved " + id + " — remember to download & upload", true);
+  } catch (err) { alert(err); }
+}
+function delQ(id) { if (confirm("Delete " + id + "?")) { mcq.questions = mcq.questions.filter(q => q.id!==id); renderQ(); } }
+function addCat() {
+  const id = $("c-id").value.trim().toLowerCase().replace(/\s+/g,"-"), name = $("c-name").value.trim();
+  if (!id || !name) return alert("id and name needed");
+  if (mcq.categories.some(c => c.id===id)) return alert("Subject exists");
+  mcq.categories.push({ id, name, name_ml: $("c-ml").value.trim() });
+  ["c-id","c-name","c-ml"].forEach(x => $(x).value = ""); renderCats(); $("q-cat").value = id;
+}
+
+// ---------- CURRENT AFFAIRS ----------
+function addNQ(q) {
+  const box = document.createElement("div"); const k = "nq" + Math.random().toString(36).slice(2,7);
+  box.className = "nq"; box.dataset.k = k;
+  box.style.cssText = "border:1px dashed #c9d6cf;border-radius:8px;padding:8px;display:grid;gap:6px";
+  const v = q ? [...q.options] : ["","","",""]; while (v.length < 4) v.push("");
+  box.innerHTML = `<input class="nq-q" placeholder="Quiz question" value="${esc(q?.q)}" required>${optionInputs(k, v, q?.answer ?? 0)}
+    <input class="nq-e" placeholder="Explanation (optional)" value="${esc(q?.explain)}">
+    <button type="button" class="x" onclick="this.parentNode.remove()">Remove question</button>`;
+  $("n-quiz").appendChild(box);
+}
+function renderN() {
+  const s = $("nsearch").value.toLowerCase();
+  const list = [...ca.items].sort((a,b) => b.date.localeCompare(a.date)).filter(n => !s || (n.title+n.body).toLowerCase().includes(s));
+  $("ncount").textContent = `${list.length} of ${ca.items.length} news`;
+  $("nlist").innerHTML = list.map(n => `<div class="item"><div><b>${esc(n.title)}</b>
+    <div class="muted">${esc(n.date)} · ${esc(n.tag)} · ${n.quiz?.length||0} quiz</div></div>
+    <button class="x" style="color:#0B6E4F;border-color:#b5d6c8" onclick="editNews('${esc(n.id)}')">Edit</button>
+    <button class="x" onclick="delN('${esc(n.id)}')">Delete</button></div>`).join("");
+}
+function clearN() { editN = null; $("fn").reset(); $("n-quiz").innerHTML = ""; $("n-date").value = today(); $("fn-title").textContent = "Add news"; }
+function editNews(id) {
+  const n = ca.items.find(x => x.id===id); if (!n) return;
+  clearN(); editN = id;
+  $("n-date").value = n.date; $("n-tag").value = n.tag; $("n-title").value = n.title; $("n-body").value = n.body;
+  (n.quiz||[]).forEach(addNQ);
+  $("fn-title").textContent = "Edit news"; $("fn").scrollIntoView({behavior:"smooth"});
+}
+function saveN(e) {
+  e.preventDefault();
+  try {
+    const date = $("n-date").value;
+    const id = editN || ("ca-" + date + "-" + Math.random().toString(36).slice(2,6));
+    const quiz = [...$("n-quiz").querySelectorAll(".nq")].map((b, i) => ({
+      id: id + "-q" + i, cat: "current", q: b.querySelector(".nq-q").value.trim(),
+      ...readOptions(b, b.dataset.k), explain: b.querySelector(".nq-e").value.trim() }));
+    const n = { id, date, title: $("n-title").value.trim(), body: $("n-body").value.trim(), tag: $("n-tag").value.trim(), quiz };
+    const i = ca.items.findIndex(x => x.id===editN);
+    if (i >= 0) ca.items[i] = n; else ca.items.push(n);
+    clearN(); renderN(); say("News saved — remember to download & upload", true);
+  } catch (err) { alert(err); }
+}
+function delN(id) { if (confirm("Delete this news?")) { ca.items = ca.items.filter(n => n.id!==id); renderN(); } }
+
+// ---------- PDF NOTES ----------
+const pdfs = {};            // file name -> File, until it was downloaded for upload
+let editP = null, pdfPick = null;
+async function pickPdf(inp) {
+  const f = inp.files[0]; inp.value = ""; if (!f) return;
+  if (f.size > 20 * 1024 * 1024) return alert("This PDF is over 20 MB. Make it smaller or split it into parts.");
+  if (!new TextDecoder("latin1").decode(await f.slice(0, 1024).arrayBuffer()).includes("%PDF-")) return alert("This is not a PDF file.");
+  pdfPick = f; $("p-fname").textContent = `${f.name} (${(f.size / 1048576).toFixed(1)} MB)`;
+  if (!$("p-name").value) $("p-name").value = f.name.replace(/\.pdf$/i, "");
+}
+function clearP() { editP = null; pdfPick = null; $("fp").reset(); $("p-date").value = today(); $("p-fname").textContent = ""; $("fp-title").textContent = "Add PDF note"; }
+function renderP() {
+  const cat = id => (mcq.categories.find(c => c.id === id) || {}).name || "General";
+  $("plist").innerHTML = [...notes.notes].sort((a, b) => b.date.localeCompare(a.date)).map(n => `<div class="item"><div><b>${esc(n.title)}</b>
+    <div class="muted">${esc(n.date)} · ${esc(cat(n.cat))} · ${esc(n.file)}</div></div>
+    <button class="x" style="color:#0B6E4F;border-color:#b5d6c8" onclick="editNote('${esc(n.id)}')">Edit</button>
+    <button class="x" onclick="delP('${esc(n.id)}')">Delete</button></div>`).join("");
+}
+function editNote(id) {
+  const n = notes.notes.find(x => x.id === id); if (!n) return;
+  clearP(); editP = id; $("p-cat").value = n.cat; $("p-date").value = n.date; $("p-name").value = n.title; $("p-fname").textContent = n.file;
+  $("fp-title").textContent = "Edit PDF note"; $("fp").scrollIntoView({ behavior:"smooth" });
+}
+function saveP(e) {
+  e.preventDefault();
+  const i = notes.notes.findIndex(n => n.id === editP), old = notes.notes[i];
+  if (!pdfPick && !old) return alert("Choose a PDF first.");
+  // a new file always gets a new name, so phones never keep showing an old copy
+  const key = `${today()}-${Math.random().toString(36).slice(2, 8)}`;
+  const file = pdfPick ? `note-${key}.pdf` : old.file;
+  if (pdfPick) pdfs[file] = pdfPick;
+  const n = { id: old ? old.id : "note-" + key, title: $("p-name").value.trim(), cat: $("p-cat").value, date: $("p-date").value, file };
+  if (old) notes.notes[i] = n; else notes.notes.push(n);
+  clearP(); renderP(); say("Note saved — remember to download & upload", true);
+}
+function delP(id) { if (confirm("Delete this note?")) { notes.notes = notes.notes.filter(n => n.id !== id); renderP(); } }
+
+// ---------- POSTERS ----------
+let editO = null;
+function clearO() { editO = null; $("fo").reset(); $("o-date").value = today(); $("o-photo").innerHTML = photoField(); $("fo-title").textContent = "Add poster"; }
+function renderO() {
+  $("olist").innerHTML = [...notes.posters].sort((a, b) => b.date.localeCompare(a.date)).map(p => `<div class="item photo"><img src="${esc(photoSrc(p.image))}" alt=""><div><b>${esc(p.title || "(no title)")}</b>
+    <div class="muted">${esc(p.date)} · ${esc(p.image)}</div></div>
+    <button class="x" style="color:#0B6E4F;border-color:#b5d6c8" onclick="editPoster('${esc(p.id)}')">Edit</button>
+    <button class="x" onclick="delO('${esc(p.id)}')">Delete</button></div>`).join("");
+}
+function editPoster(id) {
+  const p = notes.posters.find(x => x.id === id); if (!p) return;
+  clearO(); editO = id; $("o-name").value = p.title; $("o-date").value = p.date; $("o-photo").innerHTML = photoField(p.image);
+  $("fo-title").textContent = "Edit poster"; $("fo").scrollIntoView({ behavior:"smooth" });
+}
+function saveO(e) {
+  e.preventDefault();
+  const image = $("o-photo").querySelector(".photo").dataset.name; if (!image) return alert("Choose a poster picture first.");
+  const i = notes.posters.findIndex(p => p.id === editO);
+  const p = { id: i >= 0 ? editO : image.replace(/\.\w+$/, ""), title: $("o-name").value.trim(), date: $("o-date").value, image };
+  if (i >= 0) notes.posters[i] = p; else notes.posters.push(p);
+  clearO(); renderO(); say("Poster saved — remember to download & upload", true);
+}
+function delO(id) { if (confirm("Delete this poster?")) { notes.posters = notes.posters.filter(p => p.id !== id); renderO(); } }
+
+// ---------- IMPORT FROM PDF / TEXT ----------
+let impQs = [];
+let impName = "";
+
+async function impPdf(inp) {
+  const f = inp.files[0]; inp.value = ""; if (!f) return;
+  const st = $("imp-status");
+  st.textContent = "Reading " + f.name + "…";
+  try {
+    const r = await Importer.pdfToText(f, (p, n) => st.textContent = `Reading page ${p} of ${n}…`);
+    if (r.chars < r.pages * 40) {
+      st.textContent = "";
+      return alert("Almost no text found in this PDF. It is probably scanned (a photo of the page), which can't be read.\nCopy the text into 'Paste text' instead, or use a PDF made from Word/typed text.");
+    }
+    impRun(r.text, f.name.replace(/\.pdf$/i, ""));
+  } catch (e) { st.textContent = ""; alert("Could not read the PDF: " + e); }
+}
+
+async function impRun(text, name) {
+  if (!text.trim()) return;
+  impName = name;
+  // bring in what's already published first: subjects for the dropdown, and to spot repeats
+  if ((!loaded.mcq || !loaded.ca) && $("repo").value.trim()) await loadGithub();
+  const { questions, keyCount } = Importer.parse(text);
+  const have = new Set([...mcq.questions, ...ca.items.flatMap(n => n.quiz || [])].map(q => Importer.norm(q.q)));
+  const defCat = $("q-cat").value || (mcq.categories[0] || {}).id || "";
+  impQs = questions.map(q => {
+    const dup = have.has(Importer.norm(q.q));
+    if (dup) q.issues.push("already in the app");
+    while (q.options.length < 4) q.options.push("");
+    return { ...q, cat: defCat, on: q.issues.length === 0 };
+  });
+  $("imp-raw").textContent = text;
+  $("imp-status").textContent = `${name}: ${questions.length} questions found` + (keyCount ? `, answer key with ${keyCount} answers` : "");
+  $("imp-out").classList.remove("hidden");
+  $("imp-date").value = $("imp-date").value || today();
+  $("imp-title").value = "Current Affairs – " + name;
+  impCats(); impMode(); impRender();
+  if (!questions.length) alert("No numbered questions found. Open 'Show the text read from the file' at the bottom to see what was read.");
+}
+
+function impCats() {
+  const opts = mcq.categories.map(c => `<option value="${esc(c.id)}">${esc(c.name)}</option>`).join("");
+  $("imp-cat").innerHTML = opts;
+  if (impQs[0]) $("imp-cat").value = impQs[0].cat;
+}
+function impMode() {
+  const ca = document.querySelector('input[name="imp-as"]:checked').value === "ca";
+  $("imp-mcq").classList.toggle("hidden", ca);
+  $("imp-ca").classList.toggle("hidden", !ca);
+  impRender();
+}
+function impAllCat() { impQs.forEach(q => q.cat = $("imp-cat").value); impRender(); }
+function impSelect(w) { impQs.forEach(q => q.on = w === "all" ? true : w === "none" ? false : q.issues.length === 0); impRender(); }
+
+/** Re-check a question after it was edited in the list. */
+function impCheck(q) {
+  q.issues = q.issues.filter(i => i === "already in the app");
+  if (!q.q.trim()) q.issues.push("question text missing");
+  const filled = q.options.filter(o => o.trim()).length;
+  if (filled < 2) q.issues.push("needs at least 2 options");
+  if (q.answer < 0 || !(q.options[q.answer] || "").trim()) q.issues.push("answer missing");
+  if ((q.q + q.options.join("") + (q.explain || "")).includes("�")) q.issues.push("some letters unreadable (�) – fix by hand");
+}
+
+function impRender() {
+  const ca = document.querySelector('input[name="imp-as"]:checked').value === "ca";
+  const ready = impQs.filter(q => !q.issues.length).length, sel = impQs.filter(q => q.on).length;
+  $("imp-sum").innerHTML = `${impQs.length} found · <span class="ok">${ready} ready</span> · ${impQs.length - ready} need a look · <b>${sel} selected</b>`;
+  $("imp-add").textContent = `Add ${sel} selected ${ca ? "to Current Affairs" : "as MCQ"}`;
+  const cats = mcq.categories.map(c => `<option value="${esc(c.id)}">${esc(c.name)}</option>`).join("");
+  $("imp-list").innerHTML = impQs.map((q, i) => `
+    <div class="iq ${q.issues.length ? "bad" : ""} ${q.on ? "" : "off"}">
+      <div class="head">
+        <input type="checkbox" ${q.on ? "checked" : ""} onchange="impQs[${i}].on=this.checked; impRender()">
+        <b>Q${q.n}</b>
+        ${q.issues.length ? q.issues.map(x => `<span class="tag">${esc(x)}</span>`).join("") : `<span class="tag good">ready</span>`}
+        ${ca ? "" : `<select style="max-width:200px;margin-left:auto" onchange="impQs[${i}].cat=this.value">${cats.replace(`value="${esc(q.cat)}"`, `value="${esc(q.cat)}" selected`)}</select>`}
+      </div>
+      <textarea style="min-height:48px" onchange="impQs[${i}].q=this.value; impCheck(impQs[${i}]); impRender()">${esc(q.q)}</textarea>
+      ${q.options.map((o, j) => `<div class="opt"><input type="radio" name="ia${i}" ${q.answer === j ? "checked" : ""} title="Correct answer"
+          onchange="impQs[${i}].answer=${j}; impCheck(impQs[${i}]); impQs[${i}].on=!impQs[${i}].issues.length; impRender()">
+        <b>${"ABCD"[j]}</b><input value="${esc(o)}" onchange="impQs[${i}].options[${j}]=this.value; impCheck(impQs[${i}]); impRender()"></div>`).join("")}
+      <input placeholder="Explanation (optional)" value="${esc(q.explain)}" onchange="impQs[${i}].explain=this.value">
+    </div>`).join("");
+}
+
+function impClean(q) {
+  // drop empty options, keeping the right answer pointing at the same text
+  const right = q.options[q.answer];
+  const options = q.options.map(o => o.trim()).filter(Boolean);
+  return { q: q.q.trim(), options, answer: options.indexOf(right.trim()), explain: (q.explain || "").trim() };
+}
+
+async function impAdd() {
+  const ca = document.querySelector('input[name="imp-as"]:checked').value === "ca";
+  const pick = impQs.filter(q => q.on);
+  if (!pick.length) return alert("Select at least one question.");
+  const broken = pick.filter(q => { impCheck(q); return q.issues.some(i => i !== "already in the app"); });
+  if (broken.length) return alert(`${broken.length} selected question(s) still need fixing (marked in red): Q${broken.map(q => q.n).join(", Q")}`);
+  // never add onto an empty copy: load what is already published first
+  const which = ca ? "ca" : "mcq";
+  if (!loaded[which]) {
+    if (!confirm("The existing " + (ca ? "current affairs" : "questions") + " are not loaded yet.\nLoad them from GitHub first, so nothing already published is lost?")) return;
+    await loadGithub();
+    if (!loaded[which]) return alert("Could not load from GitHub. Use 'Open file…' to open the current " + (ca ? "current_affairs.json" : "mcq.json") + " first.");
+  }
+  if (ca) {
+    const date = $("imp-date").value || today();
+    const id = "ca-" + date + "-" + Math.random().toString(36).slice(2, 6);
+    ca_add({
+      id, date, tag: $("imp-tag").value.trim() || "General",
+      title: $("imp-title").value.trim() || ("Current Affairs – " + impName),
+      body: $("imp-body").value.trim() || `${pick.length} questions`,
+      quiz: pick.map((q, i) => ({ id: id + "-q" + i, cat: "current", ...impClean(q) })),
+    });
+    renderN(); tab("ca");
+  } else {
+    if (pick.some(q => !mcq.categories.some(c => c.id === q.cat))) return alert("Choose a subject for every selected question.");
+    pick.forEach(q => mcq.questions.push({ id: nextId(q.cat), cat: q.cat, ...impClean(q) }));
+    renderQ(); tab("mcq");
+  }
+  impClose();
+  say(`Added ${pick.length} questions — now Download ${ca ? "current_affairs.json" : "mcq.json"} and upload it to GitHub`, true);
+}
+function ca_add(n) { ca.items.push(n); }
+function impClose() { impQs = []; $("imp-out").classList.add("hidden"); $("imp-status").textContent = ""; $("imp-text").value = ""; }
+
+// ---------- load / save ----------
+function accept(data, name) {
+  if (Array.isArray(data.questions)) { mcq = { updated:data.updated||"", categories:data.categories||[], questions:data.questions }; loaded.mcq = true; renderCats(); renderQ(); tab("mcq"); }
+  else if (Array.isArray(data.items)) { ca = { updated:data.updated||"", items:data.items }; loaded.ca = true; renderN(); tab("ca"); }
+  else if (Array.isArray(data.notes)) { notes = { updated:data.updated||"", notes:data.notes, posters:data.posters||[] }; loaded.notes = true; renderP(); renderO(); tab("notes"); }
+  else throw "Not an Outrank JSON file";
+  say("Loaded " + name, true);
+}
+function loadFile(inp) {
+  const f = inp.files[0]; if (!f) return;
+  f.text().then(t => accept(JSON.parse(t), f.name)).catch(e => alert("Could not read: " + e)); inp.value = "";
+}
+async function loadGithub() {
+  const repo = $("repo").value.trim(); if (!repo.includes("/")) return alert("Enter user/repo");
+  localStorage.repo = repo; say("Loading…");
+  for (const f of ["mcq.json","current_affairs.json","notes.json"]) {
+    try {
+      const r = await fetch(`https://raw.githubusercontent.com/${repo}/main/content/${f}?t=${Date.now()}`);
+      // no notes.json on GitHub yet = no PDF notes or posters published so far
+      if (r.status === 404 && f === "notes.json") { loaded.notes = true; continue; }
+      if (!r.ok) throw r.status; accept(await r.json(), f);
+    } catch (e) { say("Could not load " + f + " (" + e + ")"); return; }
+  }
+  tab("mcq"); renderP(); renderO(); say("Loaded everything from GitHub", true);
+}
+async function download(which) {
+  const data = { mcq, ca, notes }[which], name = { mcq:"mcq.json", ca:"current_affairs.json", notes:"notes.json" }[which];
+  if (!loaded[which] && !confirm(`${name} was not loaded from GitHub or a file.\nUploading this download would REPLACE everything already in the app with only what you added here.\nDownload anyway?`)) return;
+  data.updated = today();
+  saveAs(new Blob([JSON.stringify(data, null, 1)], { type:"application/json" }), name);
+  // new PDFs and posters are downloaded with notes.json, once each
+  let files = 0;
+  if (which === "notes") {
+    const send = async (blob, n) => { await new Promise(r => setTimeout(r, 400)); saveAs(blob, n); files++; }; // browsers drop downloads started together
+    for (const { file } of data.notes) if (pdfs[file]) { await send(pdfs[file], file); delete pdfs[file]; }
+    for (const { image } of data.posters) if (photos[image]?.blob) { await send(photos[image].blob, image); photos[image].blob = null; }
+  }
+  const repo = $("repo").value.trim(), what = name + (files ? ` + ${files} file(s) downloaded with it` : "");
+  say(`Now upload ${what} ` + (repo ? `at github.com/${repo}/upload/main/content` : "to the content/ folder on GitHub"), true);
+}
+
+$("repo").value = localStorage.repo || "Adwaith-G/disha";
+clearQ(); clearN(); clearP(); clearO(); renderCats(); renderQ(); renderN();
+</script>
+</body>
+</html>

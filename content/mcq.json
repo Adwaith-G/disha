@@ -1,0 +1,749 @@
+{
+    "updated":  "2026-12-15",
+    "categories":  [
+                       {
+                           "id":  "kerala",
+                           "name":  "Kerala",
+                           "name_ml":  "കേരളം"
+                       },
+                       {
+                           "id":  "history",
+                           "name":  "Renaissance & History",
+                           "name_ml":  "നവോത്ഥാനം & ചരിത്രം"
+                       },
+                       {
+                           "id":  "polity",
+                           "name":  "Indian Constitution",
+                           "name_ml":  "ഇന്ത്യൻ ഭരണഘടന"
+                       },
+                       {
+                           "id":  "science",
+                           "name":  "General Science",
+                           "name_ml":  "പൊതുശാസ്ത്രം"
+                       },
+                       {
+                           "id":  "literature",
+                           "name":  "Malayalam Literature",
+                           "name_ml":  "മലയാള സാഹിത്യം"
+                       },
+                       {
+                           "id":  "maths",
+                           "name":  "Maths & Reasoning",
+                           "name_ml":  "ഗണിതം & മാനസികശേഷി"
+                       },
+                       {
+                           "id":  "english",
+                           "name":  "English",
+                           "name_ml":  "ഇംഗ്ലീഷ്"
+                       },
+                       {
+                           "id":  "gk",
+                           "name":  "General Knowledge",
+                           "name_ml":  "പൊതുവിജ്ഞാനം"
+                       }
+                   ],
+    "questions":  [
+                      {
+                          "id":  "k001",
+                          "cat":  "kerala",
+                          "q":  "Kerala state was formed on?",
+                          "options":  [
+                                          "1 November 1956",
+                                          "26 January 1950",
+                                          "15 August 1947",
+                                          "1 July 1949"
+                                      ],
+                          "answer":  0,
+                          "explain":  "Kerala was formed on 1 November 1956 under the States Reorganisation Act. The day is celebrated as Kerala Piravi."
+                      },
+                      {
+                          "id":  "k002",
+                          "cat":  "kerala",
+                          "q":  "Who was the first Chief Minister of Kerala?",
+                          "options":  [
+                                          "Pattom Thanu Pillai",
+                                          "E. M. S. Namboodiripad",
+                                          "C. Achutha Menon",
+                                          "R. Sankar"
+                                      ],
+                          "answer":  1,
+                          "explain":  "E. M. S. Namboodiripad became the first Chief Minister in 1957."
+                      },
+                      {
+                          "id":  "k003",
+                          "cat":  "kerala",
+                          "q":  "കേരളത്തിലെ ഏറ്റവും നീളം കൂടിയ നദി ഏത്?",
+                          "options":  [
+                                          "ഭാരതപ്പുഴ",
+                                          "പമ്പ",
+                                          "പെരിയാർ",
+                                          "ചാലിയാർ"
+                                      ],
+                          "answer":  2,
+                          "explain":  "പെരിയാർ (244 കി.മീ) ആണ് കേരളത്തിലെ ഏറ്റവും നീളം കൂടിയ നദി."
+                      },
+                      {
+                          "id":  "k004",
+                          "cat":  "kerala",
+                          "q":  "How many districts are there in Kerala?",
+                          "options":  [
+                                          "12",
+                                          "14",
+                                          "15",
+                                          "13"
+                                      ],
+                          "answer":  1,
+                          "explain":  "Kerala has 14 districts."
+                      },
+                      {
+                          "id":  "k005",
+                          "cat":  "kerala",
+                          "q":  "Which is the highest peak in Kerala?",
+                          "options":  [
+                                          "Anamudi",
+                                          "Meesapulimala",
+                                          "Agasthyamala",
+                                          "Chembra"
+                                      ],
+                          "answer":  0,
+                          "explain":  "Anamudi (2,695 m) in Idukki district is the highest peak in Kerala and South India."
+                      },
+                      {
+                          "id":  "k006",
+                          "cat":  "kerala",
+                          "q":  "The smallest district of Kerala by area is?",
+                          "options":  [
+                                          "Wayanad",
+                                          "Pathanamthitta",
+                                          "Alappuzha",
+                                          "Kasaragod"
+                                      ],
+                          "answer":  2,
+                          "explain":  "Alappuzha is the smallest district by area."
+                      },
+                      {
+                          "id":  "k007",
+                          "cat":  "kerala",
+                          "q":  "Silent Valley National Park is in which district?",
+                          "options":  [
+                                          "Idukki",
+                                          "Palakkad",
+                                          "Wayanad",
+                                          "Malappuram"
+                                      ],
+                          "answer":  1,
+                          "explain":  "Silent Valley National Park is in Palakkad district."
+                      },
+                      {
+                          "id":  "k008",
+                          "cat":  "kerala",
+                          "q":  "കേരളത്തിന്റെ സംസ്ഥാന പക്ഷി ഏത്?",
+                          "options":  [
+                                          "മലമുഴക്കി വേഴാമ്പൽ",
+                                          "മയിൽ",
+                                          "പൊന്മാൻ",
+                                          "മൈന"
+                                      ],
+                          "answer":  0,
+                          "explain":  "Great Hornbill (മലമുഴക്കി വേഴാമ്പൽ) ആണ് സംസ്ഥാന പക്ഷി."
+                      },
+                      {
+                          "id":  "k009",
+                          "cat":  "kerala",
+                          "q":  "How many Lok Sabha seats does Kerala have?",
+                          "options":  [
+                                          "18",
+                                          "20",
+                                          "22",
+                                          "25"
+                                      ],
+                          "answer":  1,
+                          "explain":  "Kerala has 20 Lok Sabha constituencies."
+                      },
+                      {
+                          "id":  "k010",
+                          "cat":  "kerala",
+                          "q":  "The Kollam Era (Kollavarsham) began in AD?",
+                          "options":  [
+                                          "825",
+                                          "1001",
+                                          "78",
+                                          "1498"
+                                      ],
+                          "answer":  0,
+                          "explain":  "Kollavarsham began in AD 825."
+                      },
+                      {
+                          "id":  "h001",
+                          "cat":  "history",
+                          "q":  "Vaikom Satyagraha started in which year?",
+                          "options":  [
+                                          "1921",
+                                          "1924",
+                                          "1931",
+                                          "1936"
+                                      ],
+                          "answer":  1,
+                          "explain":  "Vaikom Satyagraha began on 30 March 1924."
+                      },
+                      {
+                          "id":  "h002",
+                          "cat":  "history",
+                          "q":  "SNDP Yogam (1903) was founded under the leadership of?",
+                          "options":  [
+                                          "Chattampi Swamikal",
+                                          "Sree Narayana Guru",
+                                          "Ayyankali",
+                                          "Mannathu Padmanabhan"
+                                      ],
+                          "answer":  1,
+                          "explain":  "Sree Narayana Guru was its first president; Kumaranasan was the first secretary."
+                      },
+                      {
+                          "id":  "h003",
+                          "cat":  "history",
+                          "q":  "The Temple Entry Proclamation of Travancore was issued in?",
+                          "options":  [
+                                          "1924",
+                                          "1932",
+                                          "1936",
+                                          "1947"
+                                      ],
+                          "answer":  2,
+                          "explain":  "Issued on 12 November 1936 by Sree Chithira Thirunal Balarama Varma."
+                      },
+                      {
+                          "id":  "h004",
+                          "cat":  "history",
+                          "q":  "Who led the Guruvayur Satyagraha (1931)?",
+                          "options":  [
+                                          "K. Kelappan",
+                                          "T. K. Madhavan",
+                                          "A. K. Gopalan",
+                                          "C. Kesavan"
+                                      ],
+                          "answer":  0,
+                          "explain":  "K. Kelappan led it; A. K. Gopalan was the volunteer captain."
+                      },
+                      {
+                          "id":  "h005",
+                          "cat":  "history",
+                          "q":  "Vasco da Gama reached Kappad near Kozhikode in?",
+                          "options":  [
+                                          "1492",
+                                          "1498",
+                                          "1502",
+                                          "1510"
+                                      ],
+                          "answer":  1,
+                          "explain":  "He landed at Kappad in May 1498."
+                      },
+                      {
+                          "id":  "h006",
+                          "cat":  "history",
+                          "q":  "Nair Service Society (NSS) was founded by?",
+                          "options":  [
+                                          "Mannathu Padmanabhan",
+                                          "Ayyankali",
+                                          "V. T. Bhattathiripad",
+                                          "K. Kelappan"
+                                      ],
+                          "answer":  0,
+                          "explain":  "Mannathu Padmanabhan founded NSS in 1914."
+                      },
+                      {
+                          "id":  "p001",
+                          "cat":  "polity",
+                          "q":  "The Constitution of India came into force on?",
+                          "options":  [
+                                          "15 August 1947",
+                                          "26 November 1949",
+                                          "26 January 1950",
+                                          "26 January 1952"
+                                      ],
+                          "answer":  2,
+                          "explain":  "Adopted on 26 Nov 1949, it came into force on 26 Jan 1950 (Republic Day)."
+                      },
+                      {
+                          "id":  "p002",
+                          "cat":  "polity",
+                          "q":  "Fundamental Rights are in which Part of the Constitution?",
+                          "options":  [
+                                          "Part II",
+                                          "Part III",
+                                          "Part IV",
+                                          "Part V"
+                                      ],
+                          "answer":  1,
+                          "explain":  "Part III (Articles 12–35)."
+                      },
+                      {
+                          "id":  "p003",
+                          "cat":  "polity",
+                          "q":  "Which Article abolishes untouchability?",
+                          "options":  [
+                                          "Article 14",
+                                          "Article 17",
+                                          "Article 21",
+                                          "Article 32"
+                                      ],
+                          "answer":  1,
+                          "explain":  "Article 17 abolishes untouchability."
+                      },
+                      {
+                          "id":  "p004",
+                          "cat":  "polity",
+                          "q":  "Chairman of the Drafting Committee of the Constitution?",
+                          "options":  [
+                                          "Dr. Rajendra Prasad",
+                                          "Dr. B. R. Ambedkar",
+                                          "Jawaharlal Nehru",
+                                          "Sardar Patel"
+                                      ],
+                          "answer":  1,
+                          "explain":  "Dr. B. R. Ambedkar chaired the Drafting Committee."
+                      },
+                      {
+                          "id":  "p005",
+                          "cat":  "polity",
+                          "q":  "Which Article did Dr. Ambedkar call the 'heart and soul' of the Constitution?",
+                          "options":  [
+                                          "Article 19",
+                                          "Article 21",
+                                          "Article 32",
+                                          "Article 368"
+                                      ],
+                          "answer":  2,
+                          "explain":  "Article 32 – Right to Constitutional Remedies."
+                      },
+                      {
+                          "id":  "p006",
+                          "cat":  "polity",
+                          "q":  "Minimum age to become President of India?",
+                          "options":  [
+                                          "25 years",
+                                          "30 years",
+                                          "35 years",
+                                          "40 years"
+                                      ],
+                          "answer":  2,
+                          "explain":  "Article 58: minimum age is 35 years."
+                      },
+                      {
+                          "id":  "s001",
+                          "cat":  "science",
+                          "q":  "Which is the largest planet in the Solar System?",
+                          "options":  [
+                                          "Saturn",
+                                          "Jupiter",
+                                          "Neptune",
+                                          "Earth"
+                                      ],
+                          "answer":  1,
+                          "explain":  "Jupiter is the largest planet."
+                      },
+                      {
+                          "id":  "s002",
+                          "cat":  "science",
+                          "q":  "Scurvy is caused by deficiency of?",
+                          "options":  [
+                                          "Vitamin A",
+                                          "Vitamin B1",
+                                          "Vitamin C",
+                                          "Vitamin D"
+                                      ],
+                          "answer":  2,
+                          "explain":  "Vitamin C (ascorbic acid) deficiency causes scurvy."
+                      },
+                      {
+                          "id":  "s003",
+                          "cat":  "science",
+                          "q":  "Chemical symbol of Sodium?",
+                          "options":  [
+                                          "So",
+                                          "Sd",
+                                          "Na",
+                                          "S"
+                                      ],
+                          "answer":  2,
+                          "explain":  "Na, from the Latin 'Natrium'."
+                      },
+                      {
+                          "id":  "s004",
+                          "cat":  "science",
+                          "q":  "Speed of light in vacuum is about?",
+                          "options":  [
+                                          "3 × 10⁸ m/s",
+                                          "3 × 10⁶ m/s",
+                                          "3 × 10⁵ m/s",
+                                          "340 m/s"
+                                      ],
+                          "answer":  0,
+                          "explain":  "About 3 × 10⁸ m/s. (340 m/s is roughly the speed of sound in air.)"
+                      },
+                      {
+                          "id":  "s005",
+                          "cat":  "science",
+                          "q":  "Hardest naturally occurring substance?",
+                          "options":  [
+                                          "Iron",
+                                          "Diamond",
+                                          "Quartz",
+                                          "Granite"
+                                      ],
+                          "answer":  1,
+                          "explain":  "Diamond, a form of carbon."
+                      },
+                      {
+                          "id":  "s006",
+                          "cat":  "science",
+                          "q":  "Normal human body temperature is?",
+                          "options":  [
+                                          "35 °C",
+                                          "37 °C",
+                                          "39 °C",
+                                          "40 °C"
+                                      ],
+                          "answer":  1,
+                          "explain":  "About 37 °C (98.6 °F)."
+                      },
+                      {
+                          "id":  "s007",
+                          "cat":  "science",
+                          "q":  "ജലത്തിന്റെ രാസസൂത്രം ഏത്?",
+                          "options":  [
+                                          "CO₂",
+                                          "H₂O",
+                                          "NaCl",
+                                          "O₂"
+                                      ],
+                          "answer":  1,
+                          "explain":  "രണ്ട് ഹൈഡ്രജൻ ആറ്റവും ഒരു ഓക്സിജൻ ആറ്റവും – H₂O."
+                      },
+                      {
+                          "id":  "l001",
+                          "cat":  "literature",
+                          "q":  "The first Jnanpith Award winner from Malayalam?",
+                          "options":  [
+                                          "Thakazhi Sivasankara Pillai",
+                                          "G. Sankara Kurup",
+                                          "S. K. Pottekkatt",
+                                          "M. T. Vasudevan Nair"
+                                      ],
+                          "answer":  1,
+                          "explain":  "G. Sankara Kurup received the first Jnanpith Award (1965) for 'Odakkuzhal'."
+                      },
+                      {
+                          "id":  "l002",
+                          "cat":  "literature",
+                          "q":  "'രമണൻ' എന്ന കൃതിയുടെ രചയിതാവ്?",
+                          "options":  [
+                                          "ചങ്ങമ്പുഴ കൃഷ്ണപിള്ള",
+                                          "കുമാരനാശാൻ",
+                                          "വള്ളത്തോൾ",
+                                          "ഉള്ളൂർ"
+                                      ],
+                          "answer":  0,
+                          "explain":  "ചങ്ങമ്പുഴ കൃഷ്ണപിള്ളയുടെ പ്രശസ്തമായ ഇടയനാടകകാവ്യമാണ് രമണൻ."
+                      },
+                      {
+                          "id":  "l003",
+                          "cat":  "literature",
+                          "q":  "Who wrote 'Randamoozham'?",
+                          "options":  [
+                                          "O. V. Vijayan",
+                                          "M. T. Vasudevan Nair",
+                                          "Vaikom Muhammad Basheer",
+                                          "Lalithambika Antharjanam"
+                                      ],
+                          "answer":  1,
+                          "explain":  "M. T. Vasudevan Nair – the Mahabharata retold through Bhima."
+                      },
+                      {
+                          "id":  "l004",
+                          "cat":  "literature",
+                          "q":  "Who wrote the novel 'Chemmeen'?",
+                          "options":  [
+                                          "Thakazhi Sivasankara Pillai",
+                                          "Uroob",
+                                          "Kesavadev",
+                                          "Pottekkatt"
+                                      ],
+                          "answer":  0,
+                          "explain":  "Thakazhi Sivasankara Pillai (1956)."
+                      },
+                      {
+                          "id":  "l005",
+                          "cat":  "literature",
+                          "q":  "Who is known as 'Kerala Vyasan'?",
+                          "options":  [
+                                          "Ezhuthachan",
+                                          "Kodungallur Kunjikkuttan Thampuran",
+                                          "Kunchan Nambiar",
+                                          "Cherusseri"
+                                      ],
+                          "answer":  1,
+                          "explain":  "He translated the Mahabharata into Malayalam."
+                      },
+                      {
+                          "id":  "m001",
+                          "cat":  "maths",
+                          "q":  "If 20% of a number is 50, the number is?",
+                          "options":  [
+                                          "100",
+                                          "200",
+                                          "250",
+                                          "500"
+                                      ],
+                          "answer":  2,
+                          "explain":  "x × 20/100 = 50 → x = 250."
+                      },
+                      {
+                          "id":  "m002",
+                          "cat":  "maths",
+                          "q":  "Average of 10, 20, 30 and 40?",
+                          "options":  [
+                                          "20",
+                                          "25",
+                                          "30",
+                                          "100"
+                                      ],
+                          "answer":  1,
+                          "explain":  "(10+20+30+40) / 4 = 100 / 4 = 25."
+                      },
+                      {
+                          "id":  "m003",
+                          "cat":  "maths",
+                          "q":  "Next number: 2, 6, 12, 20, 30, ?",
+                          "options":  [
+                                          "40",
+                                          "42",
+                                          "44",
+                                          "36"
+                                      ],
+                          "answer":  1,
+                          "explain":  "Differences 4, 6, 8, 10, 12 → 30 + 12 = 42."
+                      },
+                      {
+                          "id":  "m004",
+                          "cat":  "maths",
+                          "q":  "Simple interest on ₹1000 at 10% per year for 2 years?",
+                          "options":  [
+                                          "₹100",
+                                          "₹200",
+                                          "₹210",
+                                          "₹1200"
+                                      ],
+                          "answer":  1,
+                          "explain":  "SI = PRT/100 = 1000 × 10 × 2 / 100 = ₹200."
+                      },
+                      {
+                          "id":  "m005",
+                          "cat":  "maths",
+                          "q":  "If CLOCK is coded as DMPDL, how is TIME coded?",
+                          "options":  [
+                                          "UJNF",
+                                          "SHLD",
+                                          "UHNF",
+                                          "TJNF"
+                                      ],
+                          "answer":  0,
+                          "explain":  "Each letter moves one step forward: T→U, I→J, M→N, E→F."
+                      },
+                      {
+                          "id":  "e001",
+                          "cat":  "english",
+                          "q":  "Synonym of 'Abundant'?",
+                          "options":  [
+                                          "Scarce",
+                                          "Plentiful",
+                                          "Rare",
+                                          "Empty"
+                                      ],
+                          "answer":  1,
+                          "explain":  "Abundant = plentiful."
+                      },
+                      {
+                          "id":  "e002",
+                          "cat":  "english",
+                          "q":  "Antonym of 'Ancient'?",
+                          "options":  [
+                                          "Old",
+                                          "Antique",
+                                          "Modern",
+                                          "Historic"
+                                      ],
+                          "answer":  2,
+                          "explain":  "Ancient ↔ Modern."
+                      },
+                      {
+                          "id":  "e003",
+                          "cat":  "english",
+                          "q":  "Plural of 'Child'?",
+                          "options":  [
+                                          "Childs",
+                                          "Childes",
+                                          "Children",
+                                          "Childrens"
+                                      ],
+                          "answer":  2,
+                          "explain":  "Irregular plural: children."
+                      },
+                      {
+                          "id":  "e004",
+                          "cat":  "english",
+                          "q":  "She ___ to school every day.",
+                          "options":  [
+                                          "go",
+                                          "goes",
+                                          "going",
+                                          "gone"
+                                      ],
+                          "answer":  1,
+                          "explain":  "Simple present, third person singular: goes."
+                      },
+                      {
+                          "id":  "e005",
+                          "cat":  "english",
+                          "q":  "One word for 'a person who cannot read or write':",
+                          "options":  [
+                                          "Illiterate",
+                                          "Ignorant",
+                                          "Innocent",
+                                          "Illegible"
+                                      ],
+                          "answer":  0,
+                          "explain":  "Illiterate."
+                      },
+                      {
+                          "id":  "ker001",
+                          "cat":  "gk",
+                          "q":  "What is the capital of India?",
+                          "options":  [
+                                          "Mumbai",
+                                          "New Delhi",
+                                          "Chennai",
+                                          "Kolkata"
+                                      ],
+                          "answer":  1,
+                          "explain":  ""
+                      },
+                      {
+                          "id":  "ker002",
+                          "cat":  "gk",
+                          "q":  "Which planet is known as the Red Planet?",
+                          "options":  [
+                                          "Earth",
+                                          "Venus",
+                                          "Mars",
+                                          "Jupiter"
+                                      ],
+                          "answer":  2,
+                          "explain":  ""
+                      },
+                      {
+                          "id":  "ker003",
+                          "cat":  "science",
+                          "q":  "What is the chemical symbol for water?",
+                          "options":  [
+                                          "H2O",
+                                          "CO2",
+                                          "O2",
+                                          "NaCl"
+                                      ],
+                          "answer":  0,
+                          "explain":  ""
+                      },
+                      {
+                          "id":  "ker004",
+                          "cat":  "gk",
+                          "q":  "Which is the largest ocean on Earth?",
+                          "options":  [
+                                          "Atlantic Ocean",
+                                          "Indian Ocean",
+                                          "Arctic Ocean",
+                                          "Pacific Ocean"
+                                      ],
+                          "answer":  3,
+                          "explain":  ""
+                      },
+                      {
+                          "id":  "ker005",
+                          "cat":  "maths",
+                          "q":  "How many sides does a hexagon have?",
+                          "options":  [
+                                          "Five",
+                                          "Six",
+                                          "Seven",
+                                          "Eight"
+                                      ],
+                          "answer":  1,
+                          "explain":  ""
+                      },
+                      {
+                          "id":  "ker006",
+                          "cat":  "science",
+                          "q":  "Which organ pumps blood throughout the human body?",
+                          "options":  [
+                                          "Lungs",
+                                          "Brain",
+                                          "Heart",
+                                          "Kidney"
+                                      ],
+                          "answer":  2,
+                          "explain":  ""
+                      },
+                      {
+                          "id":  "ker007",
+                          "cat":  "kerala",
+                          "q":  "What is the capital of Kerala?",
+                          "options":  [
+                                          "Thiruvananthapuram",
+                                          "Kozhikode",
+                                          "Kochi",
+                                          "Thrissur"
+                                      ],
+                          "answer":  0,
+                          "explain":  ""
+                      },
+                      {
+                          "id":  "ker008",
+                          "cat":  "science",
+                          "q":  "Which gas do plants absorb during photosynthesis?",
+                          "options":  [
+                                          "Oxygen",
+                                          "Nitrogen",
+                                          "Hydrogen",
+                                          "Carbon dioxide"
+                                      ],
+                          "answer":  3,
+                          "explain":  ""
+                      },
+                      {
+                          "id":  "ker009",
+                          "cat":  "maths",
+                          "q":  "What is 15 multiplied by 4?",
+                          "options":  [
+                                          "45",
+                                          "60",
+                                          "75",
+                                          "80"
+                                      ],
+                          "answer":  1,
+                          "explain":  ""
+                      },
+                      {
+                          "id":  "ker010",
+                          "cat":  "science",
+                          "q":  "Which device is used to measure temperature?",
+                          "options":  [
+                                          "Barometer",
+                                          "Speedometer",
+                                          "Thermometer",
+                                          "Hygrometer"
+                                      ],
+                          "answer":  2,
+                          "explain":  ""
+                      }
+                  ]
+}
