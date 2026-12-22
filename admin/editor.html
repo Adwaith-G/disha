@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Outrank – Content Editor</title>
+<title>RankFuel PSC – Content Editor</title>
 <style>
   :root { --g:#0B6E4F; --bg:#f6f8f7; --line:#d6dfda; }
   * { box-sizing: border-box; }
@@ -50,7 +50,7 @@
 </head>
 <body>
 <header>
-  <h1>Outrank – Content Editor</h1>
+  <h1>RankFuel PSC – Content Editor</h1>
   <p>Load the JSON, add/edit, download, then upload the file to the <b>content/</b> folder of your GitHub repo. Apps update by themselves.</p>
 </header>
 <main>
@@ -526,7 +526,7 @@ function accept(data, name) {
   if (Array.isArray(data.questions)) { mcq = { updated:data.updated||"", categories:data.categories||[], questions:data.questions }; loaded.mcq = true; renderCats(); renderQ(); tab("mcq"); }
   else if (Array.isArray(data.items)) { ca = { updated:data.updated||"", items:data.items }; loaded.ca = true; renderN(); tab("ca"); }
   else if (Array.isArray(data.notes)) { notes = { updated:data.updated||"", notes:data.notes, posters:data.posters||[] }; loaded.notes = true; renderP(); renderO(); tab("notes"); }
-  else throw "Not an Outrank JSON file";
+  else throw "Not a RankFuel PSC JSON file";
   say("Loaded " + name, true);
 }
 function loadFile(inp) {

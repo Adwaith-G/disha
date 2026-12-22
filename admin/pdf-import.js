@@ -1,5 +1,5 @@
 /*
- * Outrank – question importer.
+ * RankFuel PSC – question importer.
  * Turns a PDF (or pasted text) of numbered MCQs into question objects. Runs fully in the browser:
  * pdf.js reads the PDF's text; the rules below find question numbers, A–D options, answers and explanations.
  *
