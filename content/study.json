@@ -1,0 +1,2947 @@
+{
+ "updated": "2026-12-22",
+ "notes": [
+  {
+   "id": "d-kerala",
+   "levels": [
+    "degree"
+   ],
+   "subject": "History",
+   "marks": {
+    "degree": 10
+   },
+   "icon": "kerala",
+   "title": "Kerala history",
+   "sub": "Europeans to the formation of the state",
+   "body": "## Arrival of the Europeans\n|Power|Key facts|\n|Portuguese|Vasco da Gama reached Kappad in 1498; Fort Manuel at Kochi (1503); Kerala's first printing press and seminaries|\n|Dutch|Took Kochi from the Portuguese in 1663; Hortus Malabaricus; Bolgatty Palace (1744)|\n|English|Fort at Anchuthengu; Malabar under British rule from 1792|\n|French|Mahe|\n- **Kunjali Marakkars** were the naval chiefs of the Zamorin and fought the Portuguese.\n- **Coonan Cross Oath**, 1653, Mattancherry, against Portuguese control of the church.\n- **Synod of Diamper** (Udayamperoor), 1599.\n- **Hortus Malabaricus**: 12 volumes in Latin on the plants of Malabar, compiled by **Hendrik van Rheede**, printed in Amsterdam (1678–1693). Itty Achudan, a physician, was the main local source.\n## Travancore\n- **Marthanda Varma (1729–58)**: maker of modern Travancore. Beat the Dutch at **Colachel (1741)**. Dedicated the kingdom to Sree Padmanabha: **Thrippadidanam, 1750**.\n- **Eustachius De Lannoy**, the captured Dutch officer, trained the Travancore army. His tomb is at Udayagiri Fort.\n- **Dharma Raja (Karthika Thirunal)**: moved the capital from Padmanabhapuram to Thiruvananthapuram; resisted Tipu Sultan.\n- **Velu Thampi Dalawa**: Kundara Proclamation, **11 January 1809**.\n|Ruler|Reform|\n|Gowri Lakshmi Bayi|Ended the slave trade, 1812|\n|Gowri Parvathi Bayi|State support for education, 1817|\n|Swathi Thirunal|English school, observatory, music|\n|Uthradom Thirunal|Right of Channar women to cover the upper body, 1859|\n|Ayilyam Thirunal|Pattom Proclamation, 1865: ownership rights to tenants|\n|Sree Moolam Thirunal|Legislative Council 1888; Praja Sabha 1904|\n|Sree Chithira Thirunal|Temple Entry Proclamation 1936; University of Travancore 1937|\n## Resistance to the British\n- **Attingal Revolt, 1721**: first organised revolt against the English in Kerala.\n- **Pazhassi Raja**: first revolt 1793–97, second 1800–05 over Wayanad. Killed 30 November 1805. K. M. Panikkar called him \"Kerala Simham\".\n- **Kurichiya Revolt, 1812**, led by Raman Nambi.\n- **Malabar Rebellion, 1921**; the Wagon Tragedy followed in November 1921.\n## National and social movements\n|Event|Year|Leaders|\n|Malayali Memorial|1891|G. P. Pillai, Dr. Palpu|\n|Ezhava Memorial|1896|Dr. Palpu|\n|Vaikom Satyagraha|1924–25|T. K. Madhavan, K. P. Kesava Menon|\n|Salt Satyagraha, Payyannur|1930|K. Kelappan|\n|Guruvayur Satyagraha|1931–32|K. Kelappan, A. K. Gopalan|\n|Abstention (Nivarthana) movement|1932|C. Kesavan, N. V. Joseph, T. M. Varghese|\n|Kayyur|1941|Farmers and communists|\n|Punnapra-Vayalar|1946|Against Diwan C. P. Ramaswami Iyer|\n! The word **Nivarthanam** for the abstention movement is credited to I. C. Chacko.\n## United Kerala\n- **1 July 1949**: Travancore-Cochin formed. **1 November 1956**: Kerala formed under the States Reorganisation Act.\n- **5 April 1957**: first ministry, E. M. S. Namboodiripad. Dismissed on **31 July 1959** after the Liberation Struggle.\n- First Speaker: **R. Sankaranarayanan Thampi**. First Education Minister: Joseph Mundassery. First Revenue Minister: K. R. Gouri Amma.\n- The English name of the state became **Keralam** in 2026, by the Kerala (Alteration of Name) Act passed under Article 3.",
+   "quiz": [
+    {
+     "id": "study-d-kerala-1",
+     "cat": "study",
+     "q": "Who built the Travancore army on European lines after the Battle of Colachel?",
+     "options": [
+      "De Lannoy",
+      "Van Rheede",
+      "Colonel Munro",
+      "Raja Kesavadas"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-d-kerala-2",
+     "cat": "study",
+     "q": "The Pattom Proclamation of 1865 dealt with",
+     "options": [
+      "land rights of tenants",
+      "temple entry",
+      "abolition of the slave trade",
+      "primary education"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-d-kerala-3",
+     "cat": "study",
+     "q": "Which ruler set up the Travancore Legislative Council in 1888?",
+     "options": [
+      "Sree Moolam Thirunal",
+      "Sree Chithira Thirunal",
+      "Ayilyam Thirunal",
+      "Swathi Thirunal"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-d-kerala-4",
+     "cat": "study",
+     "q": "Who was the first Speaker of the Kerala Legislative Assembly?",
+     "options": [
+      "R. Sankaranarayanan Thampi",
+      "Joseph Mundassery",
+      "K. M. Seethi Sahib",
+      "V. R. Krishna Iyer"
+     ],
+     "answer": 0,
+     "explain": ""
+    }
+   ]
+  },
+  {
+   "id": "d-reform",
+   "levels": [
+    "degree"
+   ],
+   "subject": "History",
+   "marks": {
+    "degree": 10
+   },
+   "icon": "history",
+   "title": "Reform movement and literary sources of Kerala",
+   "sub": "Leaders, organisations, books",
+   "body": "## Leaders and what to remember\n|Leader|Organisation / event|Works|\n|Sree Narayana Guru (1856–1928)|Aruvippuram 1888; SNDP 1903; Aluva conference 1924|Atmopadesa Satakam, Daivadasakam, Darsanamala|\n|Chattampi Swamikal (1853–1924)|Samadhi at Panmana|Pracheena Malayalam, Vedadhikara Nirupanam|\n|Ayyankali (1863–1941)|Villuvandi 1893; Sadhujana Paripalana Sangham 1907; Kallumala 1915|–|\n|Vagbhatananda (1885–1939)|Atmavidya Sangham 1917; Uralungal labour society 1925|Abhinava Keralam (journal)|\n|Vaikunda Swamikal (1809–1851)|Samathwa Samajam 1836|Akhilathirattu|\n|Pandit Karuppan (1885–1938)|Araya Samajam; Kayal Sammelanam 1913|Jathikkummi, Balakalesam|\n|Sahodaran Ayyappan (1889–1968)|Misra Bhojanam 1917, Cherai|Sahodaran (journal)|\n|Poykayil Sree Kumara Guru Devan (1879–1939)|PRDS, Eraviperoor|Songs of the oppressed|\n|V. T. Bhattathiripad (1896–1982)|Yogakshema Sabha|Adukkalayil Ninnu Arangathekku, Kannirum Kinavum|\n|Mannathu Padmanabhan (1878–1970)|NSS 1914; Savarna Jatha 1924|Ente Jeevitha Smaranakal|\n|Brahmananda Sivayogi (1852–1929)|Ananda Mahasabha; Alathur|Mokshapradeepam|\n|Vakkom Moulavi (1873–1932)|Swadeshabhimani newspaper 1905|Muslim, Al Islam (journals)|\n|Kuriakose Elias Chavara (1805–1871)|CMI congregation; a school with every church|Atmanuthapam|\n! \"Whatever be the religion, let man be good\" is by **Sree Narayana Guru**. \"Jathi venda, matham venda, daivam venda manushyanu\" is by **Sahodaran Ayyappan**.\n## Women leaders\n- **Arya Pallam** and **Parvathi Nenminimangalam**: reform among Namboothiri women.\n- **A. V. Kuttimalu Amma**: civil disobedience in Malabar. **Accamma Cherian**: called the \"Jhansi Rani of Travancore\" by Gandhiji (Travancore State Congress march, 1938).\n- **Lalithambika Antharjanam**: novel *Agnisakshi*.\n## Newspapers\n|Paper|Year|Linked with|\n|Rajyasamacharam|1847|Hermann Gundert; first Malayalam newspaper|\n|Deepika (Nasrani Deepika)|1887|Nidhirikkal Mani Kathanar|\n|Malayala Manorama|1890 (company 1888)|Kandathil Varghese Mappillai|\n|Kerala Kaumudi|1911|C. V. Kunhiraman|\n|Mathrubhumi|1923|K. P. Kesava Menon|\n|Al Ameen|1924|Muhammed Abdul Rahiman|\n- **K. Ramakrishna Pillai**, editor of Swadeshabhimani, was deported on **26 September 1910**.\n## Literary sources of Kerala history\n|Source|Author|\n|Chilappathikaram|Ilango Adigal|\n|Mooshakavamsam|Athula|\n|Keralolpathi|Traditional account; edition by Gundert|\n|Tuhfat al-Mujahidin|Sheikh Zainuddin Makhdoom II|\n|Unnuneeli Sandesam|Unknown; a sandesakavya in Manipravalam|\n|Malabar Manual|William Logan|\n|Travancore State Manual|V. Nagam Aiya|\n- Oldest inscription of the Chera rulers of Mahodayapuram: **Vazhappally inscription** (Rajasekhara Varman).\n- **Tharisappalli copper plates (849 CE)**: Ayyanadikal Thiruvadikal, during the reign of Sthanu Ravi Varman; grants to the Tharisappalli church at Kollam.\n- **Jewish copper plate**: Bhaskara Ravi Varman; to Joseph Rabban.\n- Foreign travellers: **Ibn Battuta** (Morocco, 14th century), **Marco Polo** (Italy), **Ma Huan** (China), **Nicolo Conti** (Italy), **Abdur Razzaq** (Persia).",
+   "quiz": [
+    {
+     "id": "study-d-reform-1",
+     "cat": "study",
+     "q": "Who founded the Atmavidya Sangham?",
+     "options": [
+      "Vagbhatananda",
+      "Brahmananda Sivayogi",
+      "Vaikunda Swamikal",
+      "Sahodaran Ayyappan"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-d-reform-2",
+     "cat": "study",
+     "q": "The Tharisappalli copper plates were issued during the reign of",
+     "options": [
+      "Sthanu Ravi Varman",
+      "Bhaskara Ravi Varman",
+      "Rajasekhara Varman",
+      "Marthanda Varma"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-d-reform-3",
+     "cat": "study",
+     "q": "Who wrote Mooshakavamsam?",
+     "options": [
+      "Athula",
+      "Ilango Adigal",
+      "Sheikh Zainuddin",
+      "William Logan"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-d-reform-4",
+     "cat": "study",
+     "q": "Who was called the \"Jhansi Rani of Travancore\"?",
+     "options": [
+      "Accamma Cherian",
+      "Arya Pallam",
+      "A. V. Kuttimalu Amma",
+      "Lalithambika Antharjanam"
+     ],
+     "answer": 0,
+     "explain": ""
+    }
+   ]
+  },
+  {
+   "id": "d-india",
+   "levels": [
+    "degree"
+   ],
+   "subject": "History",
+   "marks": {
+    "degree": 10
+   },
+   "icon": "history",
+   "title": "Medieval and modern India",
+   "sub": "Sultanate to Independence and after",
+   "body": "## Medieval India\n|Dynasty (Delhi Sultanate)|Founder|\n|Slave|Qutb-ud-din Aibak (1206)|\n|Khilji|Jalal-ud-din Khilji|\n|Tughlaq|Ghiyas-ud-din Tughlaq|\n|Sayyid|Khizr Khan|\n|Lodi|Bahlul Lodi|\n- **Ala-ud-din Khilji**: market control. **Muhammad bin Tughlaq**: token currency, capital moved to Daulatabad. **Raziya**: only woman on the Delhi throne.\n- **Panipat**: 1526 Babur beat Ibrahim Lodi; 1556 Akbar beat Hemu; 1761 Ahmad Shah Abdali beat the Marathas.\n- **Akbar**: Mansabdari system, Din-i-Ilahi, Ibadat Khana; land revenue by Raja Todar Mal. **Sher Shah Suri**: rupiya, Grand Trunk Road.\n- **Vijayanagara (1336)**: Harihara and Bukka. Krishnadevaraya wrote *Amuktamalyada*. Fell at Talikota, 1565.\n- **Shivaji**: council of eight ministers, the *Ashtapradhan*; crowned 1674 at Raigad.\n## British expansion\n|Year|Event|\n|1757|Plassey: Clive beat Siraj-ud-Daulah|\n|1764|Buxar; Diwani rights in 1765|\n|1793|Permanent Settlement: Cornwallis|\n|1798|Subsidiary Alliance: Wellesley (Hyderabad first)|\n|1820|Ryotwari: Thomas Munro (Madras)|\n|1848|Doctrine of Lapse: Dalhousie (Satara first)|\n|1854|Wood's Despatch on education|\n|1858|Government of India Act: rule passes to the Crown|\n## Revolt and nationalism\n- **1857**: Mangal Pandey at Barrackpore (29 March); outbreak at Meerut (10 May). Governor-General: Canning.\n- **INC, 28 December 1885**, Bombay: A. O. Hume; W. C. Bonnerjee; 72 delegates; Viceroy Dufferin.\n- First Muslim president: **Badruddin Tyabji** (1887). First foreigner: **George Yule** (1888). First woman: **Annie Besant** (1917). First Indian woman: **Sarojini Naidu** (1925). Malayali president: **C. Sankaran Nair** (1897, Amaravati).\n- **Swadeshi movement** after the partition of Bengal (16 October 1905, Curzon). Annulled in 1911 by Hardinge.\n- Extremists: **Lal, Bal, Pal**. Surat split 1907; reunion at Lucknow 1916.\n- **Drain theory**: Dadabhai Naoroji, *Poverty and Un-British Rule in India*.\n## Gandhian phase\n- 1917 Champaran, 1918 Ahmedabad and Kheda, 1919 Rowlatt Satyagraha, 1920 Non-cooperation.\n- **Eka movement** (1921–22): peasants of Awadh, led by Madari Pasi.\n- **1929 Lahore**: Purna Swaraj, president Nehru. 26 January 1930 observed as Independence Day.\n- **Dandi March**: 12 March to 6 April 1930. **Gandhi-Irwin Pact**: 5 March 1931. **Poona Pact**: 24 September 1932.\n- **Wardha Scheme (1937)**: basic education, \"Nai Talim\"; committee under Zakir Husain.\n- **1942**: Cripps Mission; Quit India resolution at Gowalia Tank, Bombay, 8 August.\n- **1946**: Cabinet Mission (Pethick-Lawrence, Cripps, Alexander); Interim Government on 2 September.\n! Newspapers: *Kesari*, *Mahratta* (Tilak); *Amrita Bazar Patrika* (Sisir Kumar Ghosh); *New India*, *Commonweal* (Annie Besant); *Bengalee* (Surendranath Banerjee); *Mooknayak* (Ambedkar).\n## After Independence\n- **V. P. Menon** and Patel integrated the princely states. Junagadh by plebiscite; Hyderabad by Operation Polo (1948).\n- **States Reorganisation Commission (1953)**: Fazl Ali, H. N. Kunzru, K. M. Panikkar.\n- **Panchsheel (1954)** with China: Nehru and Zhou Enlai. **Bandung 1955**; first **NAM** summit at Belgrade 1961.\n- **Tashkent Agreement 1966**: Shastri and Ayub Khan. **Simla Agreement 1972**: Indira Gandhi and Z. A. Bhutto.",
+   "quiz": [
+    {
+     "id": "study-d-india-1",
+     "cat": "study",
+     "q": "Who led the Eka movement?",
+     "options": [
+      "Madari Pasi",
+      "Baba Ramchandra",
+      "Raj Kumar Shukla",
+      "Alluri Sitarama Raju"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-d-india-2",
+     "cat": "study",
+     "q": "The first state annexed under the Doctrine of Lapse was",
+     "options": [
+      "Satara",
+      "Jhansi",
+      "Nagpur",
+      "Awadh"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-d-india-3",
+     "cat": "study",
+     "q": "Who was the first Indian woman president of the Indian National Congress?",
+     "options": [
+      "Sarojini Naidu",
+      "Annie Besant",
+      "Nellie Sengupta",
+      "Vijaya Lakshmi Pandit"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-d-india-4",
+     "cat": "study",
+     "q": "The Ashtapradhan was the council of ministers of",
+     "options": [
+      "Shivaji",
+      "Akbar",
+      "Krishnadevaraya",
+      "Sher Shah Suri"
+     ],
+     "answer": 0,
+     "explain": ""
+    }
+   ]
+  },
+  {
+   "id": "d-world",
+   "levels": [
+    "degree"
+   ],
+   "subject": "History",
+   "marks": {
+    "degree": 10
+   },
+   "icon": "history",
+   "title": "World history",
+   "sub": "Great revolutions, wars and the UN",
+   "body": "## English Revolution\n- **Glorious Revolution, 1688**: James II fled; William and Mary took the throne. Called bloodless.\n- **Bill of Rights, 1689** limited the power of the crown. **Magna Carta, 1215**: King John.\n## American Revolution (1775–1783)\n- Causes: Stamp Act 1765, Townshend duties, Tea Act. **Boston Tea Party, 16 December 1773**.\n- Slogan: **No taxation without representation** (James Otis).\n- First Continental Congress: Philadelphia, 1774. Declaration of Independence: **4 July 1776**, drafted by Jefferson.\n- Thomas Paine's *Common Sense* spread the idea of independence. War ended with the **Treaty of Paris, 1783**.\n## French Revolution (1789)\n- Three Estates: clergy, nobles, commoners. Only the Third Estate paid most taxes.\n- **Tennis Court Oath**: 20 June 1789. **Bastille**: 14 July 1789. Declaration of the Rights of Man: August 1789.\n|Thinker|Work|\n|Rousseau|The Social Contract|\n|Montesquieu|The Spirit of Laws|\n|Voltaire|Candide|\n- **Reign of Terror** (1793–94): Robespierre. **Napoleon**: emperor 1804; Waterloo 1815.\n- **Paris Commune, 1871**: workers' government of Paris that lasted about two months.\n## Russian Revolution (1917)\n- **Bloody Sunday, 1905**: Father Gapon's march. Soviets were councils of workers.\n- **February Revolution**: Nicholas II gave up the throne; Provisional Government under Kerensky.\n- **October Revolution**: Bolsheviks under **Lenin**. *April Theses*. Red Army organised by Trotsky.\n- USSR formed 1922; broke up in **1991**. *Glasnost* and *Perestroika*: Gorbachev.\n## Chinese Revolution\n- **Opium Wars** with Britain; Hong Kong ceded by the Treaty of Nanking (1842). **Boxer Rebellion**, 1900.\n- **1911**: Manchu rule ended; **Sun Yat-sen**. **Long March** 1934–35: **Mao Zedong**.\n- People's Republic of China: **1 October 1949**.\n## World wars and after\n|War|Trigger|Groups|\n|First, 1914–18|Killing of Archduke Franz Ferdinand at Sarajevo|Allies vs Central Powers|\n|Second, 1939–45|Germany invaded Poland, 1 September 1939|Allies vs Axis (Germany, Italy, Japan)|\n- **Marshall Plan** (1948): US aid to rebuild Western Europe. **Truman Doctrine** 1947.\n- Cold War blocs: **NATO** 1949, **Warsaw Pact** 1955. Berlin Wall fell in **1989**.\n## United Nations\n! Charter signed at San Francisco on **26 June 1945**; in force **24 October 1945**; 193 members.\n- Six main organs: General Assembly, Security Council (15 members, 5 permanent), ECOSOC, Trusteeship Council, International Court of Justice (The Hague), Secretariat.\n- First Secretary-General: **Trygve Lie**. First woman president of the General Assembly: **Vijaya Lakshmi Pandit** (1953).",
+   "quiz": [
+    {
+     "id": "study-d-world-1",
+     "cat": "study",
+     "q": "\"The Spirit of Laws\" was written by",
+     "options": [
+      "Montesquieu",
+      "Rousseau",
+      "Voltaire",
+      "John Locke"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-d-world-2",
+     "cat": "study",
+     "q": "The Paris Commune was established in",
+     "options": [
+      "1871",
+      "1789",
+      "1848",
+      "1917"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-d-world-3",
+     "cat": "study",
+     "q": "Who led the Provisional Government overthrown in October 1917?",
+     "options": [
+      "Kerensky",
+      "Trotsky",
+      "Stalin",
+      "Father Gapon"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-d-world-4",
+     "cat": "study",
+     "q": "The UN Charter was signed at",
+     "options": [
+      "San Francisco",
+      "New York",
+      "Geneva",
+      "Yalta"
+     ],
+     "answer": 0,
+     "explain": ""
+    }
+   ]
+  },
+  {
+   "id": "d-physical-geo",
+   "levels": [
+    "degree"
+   ],
+   "subject": "Geography",
+   "marks": {
+    "degree": 5
+   },
+   "icon": "geography",
+   "title": "Physical geography",
+   "sub": "Earth, air, oceans and maps",
+   "body": "## Inside the Earth\n|Layer|Key facts|\n|Crust|Continental crust SIAL; oceanic crust SIMA|\n|Mantle|Largest by volume; asthenosphere is the source of magma|\n|Core|Nickel and iron (NIFE); outer core liquid, inner core solid|\n- Boundaries: **Moho** (crust–mantle), **Gutenberg** (mantle–core), **Lehmann** (outer–inner core).\n- **Continental drift**: Alfred Wegener, 1912. **Sea-floor spreading**: Harry Hess.\n- Plate boundaries: divergent (Mid-Atlantic Ridge), convergent (Himalayas), transform (San Andreas Fault).\n- Earthquake waves: **P** pass through all states; **S** only through solids; **L** cause most damage. Measured with a seismograph; magnitude on the Richter scale.\n## Rocks and landforms\n- Igneous: granite, basalt. Sedimentary: sandstone, limestone, shale. Metamorphic: marble (from limestone), slate (from shale), quartzite (from sandstone).\n|Agent|Landforms|\n|River|V-shaped valley, meander, ox-bow lake, delta|\n|Wind|Mushroom rock, barchan, loess|\n|Glacier|U-shaped valley, cirque, moraine|\n|Underground water|Sinkhole, cave, stalactite, stalagmite|\n|Sea waves|Cliff, sea stack, beach|\n## Atmosphere\n- Layers upward: troposphere, stratosphere, mesosphere, thermosphere, exosphere.\n- Troposphere is highest over the equator (about 18 km), lowest at the poles (about 8 km). Normal lapse rate: 6.5°C per km.\n- **Trade winds** blow from the subtropical high to the equatorial low; **westerlies** from the subtropical high to the subpolar low.\n- **Ferrel's law** and the **Coriolis force**: winds turn right in the north and left in the south.\n|Cyclone name|Region|\n|Hurricane|Atlantic, Caribbean|\n|Typhoon|China Sea|\n|Willy-willy|Australia|\n|Tornado|USA|\n## Oceans\n- Largest and deepest: Pacific; **Mariana Trench** (Challenger Deep). Average salinity of sea water is **35 per 1000**.\n- **Spring tides** on full and new moon; **neap tides** on the quarter moons.\n|Current|Type|\n|Gulf Stream, Kuroshio, Brazil|Warm|\n|Labrador, Humboldt (Peru), Benguela, Canary|Cold|\n- Warm and cold currents meet at the **Grand Banks** off Newfoundland: a rich fishing ground.\n## Maps\n! Close contour lines mean a **steep** slope; wide spacing means a **gentle** slope.\n- On Indian topographic sheets: brown for contours, blue for water, green for vegetation, yellow for cultivated land, red for roads and settlements.\n- **Isobar** pressure, **isotherm** temperature, **isohyet** rainfall, **isohaline** salinity.\n- The Earth turns 1° in **4 minutes**; 15° in 1 hour.",
+   "quiz": [
+    {
+     "id": "study-d-physical-geo-1",
+     "cat": "study",
+     "q": "The boundary between the crust and the mantle is the",
+     "options": [
+      "Moho discontinuity",
+      "Gutenberg discontinuity",
+      "Lehmann discontinuity",
+      "Conrad discontinuity"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-d-physical-geo-2",
+     "cat": "study",
+     "q": "Which of these is a cold current?",
+     "options": [
+      "Labrador Current",
+      "Gulf Stream",
+      "Kuroshio Current",
+      "Brazil Current"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-d-physical-geo-3",
+     "cat": "study",
+     "q": "Closely spaced contour lines show",
+     "options": [
+      "a steep slope",
+      "a gentle slope",
+      "flat land",
+      "a water body"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-d-physical-geo-4",
+     "cat": "study",
+     "q": "An ox-bow lake is formed by",
+     "options": [
+      "a river",
+      "wind",
+      "a glacier",
+      "sea waves"
+     ],
+     "answer": 0,
+     "explain": ""
+    }
+   ]
+  },
+  {
+   "id": "d-india-geo",
+   "levels": [
+    "degree"
+   ],
+   "subject": "Geography",
+   "marks": {
+    "degree": 5
+   },
+   "icon": "geography",
+   "title": "Geography of India and Kerala",
+   "sub": "Relief, rivers, climate, resources",
+   "body": "## India: position\n- Latitudes 8°4' N to 37°6' N; longitudes 68°7' E to 97°25' E. Standard meridian **82°30' E** (Mirzapur).\n- The **Tropic of Cancer** crosses 8 states: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura, Mizoram.\n- Seventh in area. Longest land border with **Bangladesh**.\n## Physical divisions\n- **Himalaya**: Himadri, Himachal, Siwalik. Longitudinal valleys between Himachal and Siwalik are called **Duns**.\n- **Passes**: Zoji La (Ladakh), Banihal (J&K), Shipki La (Himachal), Lipulekh (Uttarakhand), Nathu La (Sikkim), Bom Di La (Arunachal).\n- **Plains**: *Bhabar* (pebbles), *Terai* (marshy), *Bhangar* (old alluvium), *Khadar* (new alluvium).\n- **Peninsular plateau**: Deccan Trap of basalt. The highest peak of the Western Ghats is **Anamudi (2695 m)**. The Eastern and Western Ghats meet in the **Nilgiris**.\n- **Coasts**: Konkan, Kanara, Malabar (west); Northern Circars, Coromandel (east). Chilika is the largest brackish lagoon.\n## Rivers\n|River|Source|Note|\n|Ganga|Gangotri|2525 km; Bhagirathi and Alaknanda join at Devprayag|\n|Indus|Near Lake Manasarovar|Tributaries Jhelum, Chenab, Ravi, Beas, Sutlej|\n|Brahmaputra|Chemayungdung glacier|Majuli, a large river island|\n|Godavari|Trimbakeshwar, Nashik|Longest peninsular river|\n|Krishna|Mahabaleshwar|Nagarjuna Sagar, Almatti|\n|Kaveri|Talakaveri|Shivanasamudra, Mettur|\n|Narmada|Amarkantak|Flows west through a rift valley; Sardar Sarovar|\n## Climate, soil, crops\n- Monsoon branches: Arabian Sea and Bay of Bengal. Tamil Nadu gets most rain from the **north-east (retreating) monsoon**.\n- **Mango showers** (Kerala, Karnataka), **Kalbaisakhi** (West Bengal), **Loo** (north Indian plains).\n- Alluvial soil is the most widespread; black (regur) soil suits cotton.\n- Seasons: Kharif (rice, maize, cotton), Rabi (wheat, mustard, gram), Zaid (watermelon, cucumber).\n## Kerala\n- Divisions: highland (above 75 m), midland (7.5–75 m), lowland (below 7.5 m).\n! **Palakkad Gap**: the main break in the Western Ghats, about 30–40 km wide; links Palakkad with Coimbatore; the Bharathapuzha flows through it.\n- 44 rivers, 41 west-flowing. **Kabani, Bhavani and Pambar** flow east. Kabani and Bhavani join the Kaveri directly; Pambar through the Amaravathi.\n- **Periyar** 244 km rises in the Sivagiri hills; **Bharathapuzha** 209 km; **Pamba** 176 km; **Chaliyar** 169 km.\n- Laterite is the most common soil. **Monazite and ilmenite** in the Chavara sands; china clay at Kundara; bauxite in Kasaragod and Kollam.\n- **Silent Valley**: tropical evergreen forest; the hydel project on the Kunthipuzha was dropped; park inaugurated in 1985 by Rajiv Gandhi.\n- Seasons: *Edavappathi* (south-west monsoon, June–September), *Thulavarsham* (north-east monsoon, October–November).",
+   "quiz": [
+    {
+     "id": "study-d-india-geo-1",
+     "cat": "study",
+     "q": "Which of these states does the Tropic of Cancer NOT cross?",
+     "options": [
+      "Odisha",
+      "Tripura",
+      "Jharkhand",
+      "Mizoram"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-d-india-geo-2",
+     "cat": "study",
+     "q": "Which east-flowing river of Kerala joins the Kaveri through the Amaravathi?",
+     "options": [
+      "Pambar",
+      "Kabani",
+      "Bhavani",
+      "Chaliyar"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-d-india-geo-3",
+     "cat": "study",
+     "q": "New alluvium of the flood plains is called",
+     "options": [
+      "Khadar",
+      "Bhangar",
+      "Bhabar",
+      "Terai"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-d-india-geo-4",
+     "cat": "study",
+     "q": "The highest peak of the Western Ghats is",
+     "options": [
+      "Anamudi",
+      "Doddabetta",
+      "Agasthyakoodam",
+      "Meesapulimala"
+     ],
+     "answer": 0,
+     "explain": ""
+    }
+   ]
+  },
+  {
+   "id": "d-economics",
+   "levels": [
+    "degree"
+   ],
+   "subject": "Economics",
+   "marks": {
+    "degree": 5
+   },
+   "icon": "economy",
+   "title": "Indian economy",
+   "sub": "Income, planning, banking, budget",
+   "body": "## National income\n- **GDP**: value of final goods and services produced inside the country in a year. **GNP** = GDP + net factor income from abroad.\n- **NNP** = GNP − depreciation. **NNP at factor cost** is national income. **Per capita income** = national income ÷ population.\n- Methods: product, income, expenditure. First estimate: **Dadabhai Naoroji**. First scientific estimate: **V. K. R. V. Rao**.\n- National income data are prepared by the **National Statistical Office (NSO)**.\n- Factors of production and rewards: land–rent, labour–wages, capital–interest, entrepreneurship–profit.\n## Planning\n|Plan|Focus|\n|First 1951–56|Agriculture (Harrod-Domar model)|\n|Second 1956–61|Heavy industry (P. C. Mahalanobis)|\n|Third 1961–66|Self-reliance; affected by two wars|\n|Fifth 1974–78|Poverty removal|\n|Eighth 1992–97|Human development|\n|Eleventh 2007–12|Faster and more inclusive growth|\n|Twelfth 2012–17|Faster, more inclusive and sustainable growth; the last plan|\n- **Bombay Plan** 1944; **Gandhian Plan** S. N. Agarwal; **People's Plan** M. N. Roy; **Sarvodaya Plan** Jayaprakash Narayan.\n- **M. Visvesvaraya**, *Planned Economy for India* (1934).\n- **NITI Aayog**: 1 January 2015; think tank; chairperson is the Prime Minister. Replaced the Planning Commission (15 March 1950).\n- **1991 reforms**: P. V. Narasimha Rao and Manmohan Singh. Liberalisation, privatisation, globalisation.\n## Reserve Bank of India\n- Set up **1 April 1935** on the advice of the Hilton Young Commission; nationalised **1 January 1949**. First Indian governor: **C. D. Deshmukh**.\n|Tool|Meaning|\n|CRR|Share of deposits banks keep with the RBI in cash|\n|SLR|Share kept in cash, gold or approved securities with the bank itself|\n|Repo rate|RBI lends short term to banks|\n|Reverse repo rate|RBI borrows from banks|\n|Open market operations|Buying and selling government securities|\n! To control inflation the RBI **raises** CRR and the repo rate and **sells** securities.\n- Monetary Policy Committee: 6 members, headed by the RBI Governor.\n## Budget and deficits\n- Budget: Article **112**, \"annual financial statement\". Finance Commission: Article **280**.\n|Deficit|Formula|\n|Revenue deficit|Revenue expenditure − revenue receipts|\n|Fiscal deficit|Total expenditure − total receipts other than borrowings|\n|Primary deficit|Fiscal deficit − interest payments|\n- **Fiscal policy** (tax, spending, borrowing) belongs to the government; **monetary policy** to the RBI. FRBM Act: 2003.\n- **16th Finance Commission** (2026–31): states' share of central taxes kept at 41%; chairman Arvind Panagariya.\n## Taxes\n- Direct: income tax, corporate tax. Indirect: GST, customs duty.\n- **GST**: 1 July 2017; 101st Amendment; Council under Article **279A**, chaired by the Union Finance Minister. From 22 September 2025 the main rates are **5% and 18%**, with **40%** on luxury and sin goods.\n## Consumer protection\n- **Consumer Protection Act, 2019**. District Commission up to ₹50 lakh, State ₹50 lakh to ₹2 crore, National above ₹2 crore (limits revised in 2021).\n- National Consumer Day **24 December**; World Consumer Rights Day **15 March**.",
+   "quiz": [
+    {
+     "id": "study-d-economics-1",
+     "cat": "study",
+     "q": "Fiscal deficit minus interest payments is the",
+     "options": [
+      "primary deficit",
+      "revenue deficit",
+      "budget deficit",
+      "effective revenue deficit"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-d-economics-2",
+     "cat": "study",
+     "q": "Who wrote \"Planned Economy for India\"?",
+     "options": [
+      "M. Visvesvaraya",
+      "M. N. Roy",
+      "P. C. Mahalanobis",
+      "Jayaprakash Narayan"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-d-economics-3",
+     "cat": "study",
+     "q": "The share of deposits that banks must keep with the RBI in cash is called",
+     "options": [
+      "CRR",
+      "SLR",
+      "Repo rate",
+      "Bank rate"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-d-economics-4",
+     "cat": "study",
+     "q": "Who chairs the GST Council?",
+     "options": [
+      "Union Finance Minister",
+      "Prime Minister",
+      "RBI Governor",
+      "Cabinet Secretary"
+     ],
+     "answer": 0,
+     "explain": ""
+    }
+   ]
+  },
+  {
+   "id": "d-civics",
+   "levels": [
+    "degree"
+   ],
+   "subject": "Civics",
+   "marks": {
+    "degree": 5
+   },
+   "icon": "law",
+   "title": "Civics and public administration",
+   "sub": "Governance, elections, welfare laws",
+   "body": "## Public administration\n- Father of public administration: **Woodrow Wilson**, *The Study of Administration* (1887). **Paul H. Appleby** reported on Indian administration (1953).\n- **POSDCORB**: Luther Gulick. **Bureaucracy**: Max Weber.\n- All India Services: **IAS, IPS, IFoS**; created under Article **312** by a Rajya Sabha resolution.\n- UPSC and State PSCs: Articles **315–323**. Kerala PSC began on 1 November 1956.\n- **e-governance** types: G2G, G2C, G2B, G2E. National e-Governance Plan 2006. In Kerala: **Akshaya**, FRIENDS.\n- Kerala Administrative Service (KAS) was introduced in 2018.\n## Transparency and accountability\n|Law / body|Year|Remember|\n|Right to Information Act|2005|In force 12 October 2005; reply in 30 days, 48 hours for life and liberty|\n|Lokpal and Lokayuktas Act|2013|First Lokpal chairperson: Pinaki Chandra Ghose, 2019|\n|Central Vigilance Commission|1964|Santhanam Committee; statutory in 2003|\n|Prevention of Corruption Act|1988|–|\n- First state RTI law: **Tamil Nadu**, 1997. First country: **Sweden**, 1766. First state with a Lokayukta: **Maharashtra**.\n- Chief Information Commissioner: first was **Wajahat Habibullah**. Second appeal under RTI goes to the Information Commission within 90 days.\n## Human rights\n- **NHRC**: Protection of Human Rights Act, 1993; first chair Ranganath Misra. **Kerala SHRC**: 1998.\n- Universal Declaration of Human Rights: **10 December 1948**.\n- National Commission for Women 1992; Commission for Protection of Child Rights 2007.\n## Elections\n- Election Commission: Article **324**. First Chief Election Commissioner: **Sukumar Sen**.\n- **NOTA** introduced in 2013. **VVPAT** first used in Noksen, Nagaland, 2013.\n- Kerala: first in India to use voting machines, **Parur, 1982**.\n- **Model Code of Conduct** has no statutory force; it began in Kerala in 1960.\n- A panchayat election must be held within **six months** if the panchayat is dissolved.\n## Employment, land and social security\n! Rural jobs: MGNREGA (2005, 100 days) has been replaced by the **VB-G RAM G Act, 2025**: **125 days** a year for a rural household, in force from **1 July 2026**.\n- **Watershed management**: conserving soil and water in the area drained by one river system; ridge-to-valley approach.\n- **Kerala Land Reforms Act 1963**, amended 1969; tenancy ended on **1 January 1970**. Ceiling limits on land holdings.\n- **Kudumbashree**: 1998; NHG, ADS, CDS are its three tiers.\n- Four **Labour Codes** (Wages; Industrial Relations; Social Security; Occupational Safety) in force from **21 November 2025**, replacing 29 laws.\n- National Food Security Act **2013**. Domestic Violence Act **2005**. POCSO Act **2012**. Rights of Persons with Disabilities Act **2016**.",
+   "quiz": [
+    {
+     "id": "study-d-civics-1",
+     "cat": "study",
+     "q": "Who was the first chairperson of the Lokpal of India?",
+     "options": [
+      "Pinaki Chandra Ghose",
+      "Ranganath Misra",
+      "Wajahat Habibullah",
+      "Sukumar Sen"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-d-civics-2",
+     "cat": "study",
+     "q": "The Central Vigilance Commission was set up on the advice of the",
+     "options": [
+      "Santhanam Committee",
+      "Sarkaria Commission",
+      "Balwant Rai Mehta Committee",
+      "Appleby Report"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-d-civics-3",
+     "cat": "study",
+     "q": "A dissolved panchayat must have a fresh election within",
+     "options": [
+      "six months",
+      "three months",
+      "nine months",
+      "one year"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-d-civics-4",
+     "cat": "study",
+     "q": "The three tiers of Kudumbashree are",
+     "options": [
+      "NHG, ADS, CDS",
+      "NHG, SHG, VDS",
+      "ADS, VDS, DDS",
+      "SHG, ADS, DDS"
+     ],
+     "answer": 0,
+     "explain": ""
+    }
+   ]
+  },
+  {
+   "id": "d-constitution",
+   "levels": [
+    "degree"
+   ],
+   "subject": "Indian Constitution",
+   "marks": {
+    "degree": 5
+   },
+   "icon": "law",
+   "title": "Constitution: making, rights and duties",
+   "sub": "Assembly, Preamble, Parts III to IVA",
+   "body": "## Constituent Assembly\n- Formed under the **Cabinet Mission Plan**, 1946. First sitting **9 December 1946**; temporary president Sachchidananda Sinha; permanent president **Rajendra Prasad**.\n- **Objectives Resolution**: Nehru, 13 December 1946; it became the Preamble.\n- Drafting Committee: 29 August 1947, seven members, chair **B. R. Ambedkar**. Adviser: **B. N. Rau**.\n- Adopted **26 November 1949**; in force **26 January 1950**. Original: 395 articles, 22 parts, 8 schedules. Now 12 schedules.\n|Committee|Chair|\n|Union Powers, Union Constitution|Nehru|\n|Provincial Constitution, Rights and Minorities|Patel|\n|Fundamental Rights sub-committee|J. B. Kripalani|\n|Steering, Rules of Procedure|Rajendra Prasad|\n- Women members from Kerala: **Ammu Swaminathan, Dakshayani Velayudhan, Annie Mascarene**.\n## Preamble\n- Sovereign, Socialist, Secular, Democratic Republic. Socialist, Secular and Integrity were added by the **42nd Amendment, 1976**.\n- **Berubari case (1960)**: not a part of the Constitution. **Kesavananda (1973)**: it is a part.\n## Citizenship (Part II, Articles 5–11)\n- Citizenship Act **1955**. Five ways: birth, descent, registration, naturalisation, incorporation of territory.\n## Fundamental Rights (Part III)\n|Article|Subject|\n|14|Equality before law|\n|15, 16|No discrimination; equal chance in public jobs|\n|17, 18|Untouchability and titles abolished|\n|19|Six freedoms|\n|20|Protection in respect of conviction|\n|21, 21A|Life and personal liberty; education from 6 to 14 years|\n|22|Protection against arrest|\n|23, 24|Forced labour; child labour in factories|\n|25–28|Religion|\n|29, 30|Minorities: culture and institutions|\n|32|Constitutional remedies|\n- Only for citizens: **15, 16, 19, 29, 30**.\n- Rights under Articles **20 and 21** cannot be suspended even in an Emergency.\n- **Puttaswamy case, 2017**: privacy is a fundamental right. **Maneka Gandhi case, 1978**: widened Article 21.\n## Directive Principles (Part IV, Articles 36–51)\n|Article|Subject|\n|39A|Free legal aid|\n|40|Village panchayats|\n|44|Uniform civil code|\n|45|Early childhood care|\n|48A|Environment and forests|\n|50|Separation of judiciary from executive|\n|51|International peace|\n! Ambedkar called the Directive Principles a **novel feature** and Article 32 the **heart and soul** of the Constitution.\n## Fundamental Duties (Part IVA, Article 51A)\n- Swaran Singh Committee; 42nd Amendment 1976: ten duties. The 11th (education of children aged 6–14) by the 86th Amendment, 2002. They cannot be enforced in court by themselves.",
+   "quiz": [
+    {
+     "id": "study-d-constitution-1",
+     "cat": "study",
+     "q": "Which article provides for the organisation of village panchayats?",
+     "options": [
+      "Article 40",
+      "Article 44",
+      "Article 39A",
+      "Article 50"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-d-constitution-2",
+     "cat": "study",
+     "q": "In which case did the Supreme Court hold that privacy is a fundamental right?",
+     "options": [
+      "K. S. Puttaswamy case",
+      "Maneka Gandhi case",
+      "Berubari case",
+      "Golaknath case"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-d-constitution-3",
+     "cat": "study",
+     "q": "Which right is available only to citizens?",
+     "options": [
+      "Article 19",
+      "Article 14",
+      "Article 21",
+      "Article 25"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-d-constitution-4",
+     "cat": "study",
+     "q": "Who moved the Objectives Resolution?",
+     "options": [
+      "Jawaharlal Nehru",
+      "Rajendra Prasad",
+      "B. R. Ambedkar",
+      "B. N. Rau"
+     ],
+     "answer": 0,
+     "explain": ""
+    }
+   ]
+  },
+  {
+   "id": "d-government",
+   "levels": [
+    "degree"
+   ],
+   "subject": "Indian Constitution",
+   "marks": {
+    "degree": 5
+   },
+   "icon": "law",
+   "title": "Constitution: institutions, amendments, emergency",
+   "sub": "Union, states, local bodies",
+   "body": "## Union executive\n- President: Articles **52–62**. Elected by elected MPs and elected MLAs (Delhi and Puducherry included). Impeachment: Article **61**.\n- Pardoning power **72** (Governor **161**). Ordinances **123** (Governor **213**).\n- Vice-President is ex officio Chairman of the Rajya Sabha. Attorney General: **76**. CAG: **148**.\n## Parliament\n- Lok Sabha and Rajya Sabha (Rajya Sabha maximum 250; 12 nominated). Kerala has 20 Lok Sabha and 9 Rajya Sabha seats (before the new delimitation).\n- **Money Bill**: Article **110**; only in the Lok Sabha; Speaker decides. **Joint sitting**: Article **108**, chaired by the Speaker.\n- Gap between two sessions: not more than **six months**.\n## Judiciary\n- Supreme Court: Article **124**; judges retire at 65. High Courts: **214**; judges retire at 62. Kerala High Court covers Lakshadweep too.\n- Original jurisdiction 131, advisory 143, review 137.\n|Writ|Use|\n|Habeas corpus|Illegal detention|\n|Mandamus|Order to do a public duty|\n|Prohibition|Stops a lower court|\n|Certiorari|Quashes an order|\n|Quo warranto|Questions a claim to public office|\n## Panchayati Raj\n- **73rd Amendment, 1992** (in force 24 April 1993): Part IX, 11th Schedule, 29 subjects. **74th**: Part IXA, 12th Schedule, 18 subjects.\n- **Balwant Rai Mehta** (three tiers, 1957), **Ashok Mehta** (two tiers, 1978), **L. M. Singhvi** (constitutional status).\n- First panchayat: **Nagaur, Rajasthan, 2 October 1959**. National Panchayati Raj Day: 24 April. Kerala reserves 50% of seats for women.\n## Centre and states\n- Seventh Schedule: Union, State and Concurrent lists. Residuary powers: Parliament, Article **248**.\n- The 42nd Amendment moved **five** subjects to the Concurrent List: education, forests, weights and measures, wildlife protection, administration of justice.\n- **Sarkaria Commission** (1983) and **Punchhi Commission** (2007): Centre–state relations. Inter-State Council: Article **263**.\n## Emergency (Part XVIII)\n|Type|Article|Note|\n|National|352|Declared 1962, 1971, 1975|\n|State|356|First: Punjab, 1951. Kerala: 1959|\n|Financial|360|Never declared|\n- The 44th Amendment replaced \"internal disturbance\" with \"**armed rebellion**\".\n## Amendments (Part XX, Article 368)\n|No.|Subject|\n|1st, 1951|Ninth Schedule|\n|7th, 1956|Reorganisation of states|\n|24th, 1971|Parliament may amend any part|\n|42nd, 1976|Mini-Constitution|\n|44th, 1978|Right to property removed; now Article 300A|\n|52nd, 1985|Anti-defection; Tenth Schedule|\n|61st, 1988|Voting age 18|\n|86th, 2002|Right to education|\n|91st, 2003|Ministers limited to 15% of the House|\n|101st, 2016|GST|\n|103rd, 2019|10% reservation for economically weaker sections|\n|106th, 2023|One-third seats for women|\n|107th, 2026|Women's reservation and delimitation; Lok Sabha maximum raised to 850|\n! **Kesavananda Bharati case, 24 April 1973**: Parliament cannot change the **basic structure**. 13 judges, the largest bench.",
+   "quiz": [
+    {
+     "id": "study-d-government-1",
+     "cat": "study",
+     "q": "A Money Bill is defined in",
+     "options": [
+      "Article 110",
+      "Article 108",
+      "Article 112",
+      "Article 123"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-d-government-2",
+     "cat": "study",
+     "q": "The anti-defection law is in the",
+     "options": [
+      "Tenth Schedule",
+      "Ninth Schedule",
+      "Eighth Schedule",
+      "Eleventh Schedule"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-d-government-3",
+     "cat": "study",
+     "q": "Which committee recommended a two-tier panchayat system?",
+     "options": [
+      "Ashok Mehta Committee",
+      "Balwant Rai Mehta Committee",
+      "L. M. Singhvi Committee",
+      "Sarkaria Commission"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-d-government-4",
+     "cat": "study",
+     "q": "President's rule in a state is imposed under",
+     "options": [
+      "Article 356",
+      "Article 352",
+      "Article 360",
+      "Article 365"
+     ],
+     "answer": 0,
+     "explain": ""
+    }
+   ]
+  },
+  {
+   "id": "d-arts",
+   "levels": [
+    "degree"
+   ],
+   "subject": "Arts, Sports and Literature",
+   "marks": {
+    "degree": 10
+   },
+   "icon": "arts",
+   "title": "Arts, culture and literature",
+   "sub": "Performing arts, writers, awards, cinema",
+   "body": "## Performing arts of Kerala\n|Art form|Remember|\n|Kathakali|Grew from Ramanattam (Kottarakkara Thampuran); Hasthalakshana Deepika is the text for its gestures|\n|Koodiyattam|Sanskrit theatre; UNESCO recognition in 2001|\n|Mudiyettu|Ritual theatre of Kali and Darika; UNESCO 2010|\n|Thullal|Kunchan Nambiar; Ottan, Seethankan, Parayan|\n|Mohiniyattam|Lasya style; revived by Vallathol and Kalamandalam Kalyanikutty Amma|\n|Krishnanattam|Manavedan, Zamorin of Kozhikode; performed at Guruvayur|\n|Theyyam|North Malabar|\n|Padayani|Central Travancore; Kadammanitta|\n- **Kerala Kalamandalam**: 1930, Vallathol and Mukunda Raja; Cheruthuruthy.\n## Classical dances of India\n|Dance|State|\n|Bharatanatyam|Tamil Nadu|\n|Kuchipudi|Andhra Pradesh|\n|Odissi|Odisha|\n|Kathak|Uttar Pradesh / north India|\n|Sattriya|Assam|\n|Manipuri|Manipur|\n## Malayalam literature\n- Ancient trio of poets: **Cherusseri, Ezhuthachan, Kunchan Nambiar**. Modern trio: **Asan, Ulloor, Vallathol**.\n- First Malayalam novel **Kundalatha** (Appu Nedungadi, 1887); first complete novel in form **Indulekha** (O. Chandu Menon, 1889); first historical novel **Marthandavarma** (C. V. Raman Pillai, 1891).\n- First travelogue: **Varthamanapusthakam** (Paremmakkal Thoma Kathanar). First Malayalam short story: **Vasanavikriti** (Vengayil Kunhiraman Nayanar).\n|Work|Author|\n|Veenapoovu, Duravastha, Nalini|Kumaran Asan|\n|Umakeralam, Premasangeetham|Ulloor|\n|Chitrayogam, Sahityamanjari|Vallathol|\n|Ramanan|Changampuzha|\n|Balyakalasakhi, Pathummayude Aadu|Basheer|\n|Chemmeen, Kayar, Randidangazhi|Thakazhi|\n|Oru Desathinte Katha|S. K. Pottekkatt|\n|Khasakkinte Itihasam|O. V. Vijayan|\n|Naalukettu, Randamoozham|M. T. Vasudevan Nair|\n|Aadujeevitham|Benyamin|\n|Aarachar|K. R. Meera|\n! Jnanpith from Kerala: G. Sankara Kurup (1965, the first ever, for *Odakkuzhal*), S. K. Pottekkatt (1980), Thakazhi (1984), M. T. (1995), O. N. V. (2007), Akkitham (2019).\n## Indian and world literature\n|Book|Author|\n|Gitanjali (Nobel Prize 1913)|Rabindranath Tagore|\n|Discovery of India|Jawaharlal Nehru|\n|India Wins Freedom|Abul Kalam Azad|\n|The God of Small Things (Booker 1997)|Arundhati Roy|\n|Midnight's Children|Salman Rushdie|\n|Malgudi Days|R. K. Narayan|\n|Untouchable|Mulk Raj Anand|\n|Nineteen Eighty-Four, Animal Farm|George Orwell|\n## Cinema\n- First Indian feature film: **Raja Harishchandra** (Dadasaheb Phalke, 1913). First talkie: **Alam Ara** (1931).\n- First Malayalam film: **Vigathakumaran** (J. C. Daniel). First talkie: **Balan** (1938). First colour film: **Kandam Becha Kottu** (1961).\n- **Chemmeen** (Ramu Kariat) won the President's Gold Medal, 1965.\n- Dadasaheb Phalke Award: Adoor Gopalakrishnan (2004) and Mohanlal (2023) from Kerala.\n## Culture\n- Raja Ravi Varma, painter from **Kilimanoor**. K. C. S. Paniker founded **Cholamandal Artists' Village**.\n- Kochi-Muziris Biennale began on 12-12-2012.",
+   "quiz": [
+    {
+     "id": "study-d-arts-1",
+     "cat": "study",
+     "q": "Who created Krishnanattam?",
+     "options": [
+      "Manavedan",
+      "Kottarakkara Thampuran",
+      "Unnayi Warrier",
+      "Irayimman Thampi"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-d-arts-2",
+     "cat": "study",
+     "q": "\"Oru Desathinte Katha\" was written by",
+     "options": [
+      "S. K. Pottekkatt",
+      "O. V. Vijayan",
+      "Thakazhi",
+      "M. T. Vasudevan Nair"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-d-arts-3",
+     "cat": "study",
+     "q": "The first Malayalam novel, published in 1887, is",
+     "options": [
+      "Kundalatha",
+      "Indulekha",
+      "Marthandavarma",
+      "Sarada"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-d-arts-4",
+     "cat": "study",
+     "q": "Sattriya is a classical dance of",
+     "options": [
+      "Assam",
+      "Odisha",
+      "Manipur",
+      "Andhra Pradesh"
+     ],
+     "answer": 0,
+     "explain": ""
+    }
+   ]
+  },
+  {
+   "id": "d-sports",
+   "levels": [
+    "degree"
+   ],
+   "subject": "Arts, Sports and Literature",
+   "marks": {
+    "degree": 10
+   },
+   "icon": "sports",
+   "title": "Sports",
+   "sub": "Games, trophies, champions",
+   "body": "## Olympics\n- Modern Games: **Athens, 1896**. Father: **Pierre de Coubertin**. IOC headquarters: Lausanne, Switzerland.\n- Motto: **Faster, Higher, Stronger – Together**. Rings: blue, yellow, black, green, red.\n- Summer Games: Paris 2024, Los Angeles **2028**, Brisbane **2032**.\n|Indian achievement|Person|\n|First individual medal after Independence (bronze, 1952)|K. D. Jadhav, wrestling|\n|First woman medallist (bronze, 2000)|Karnam Malleswari, weightlifting|\n|First individual gold (2008)|Abhinav Bindra, shooting|\n|First athletics gold (Tokyo)|Neeraj Chopra, javelin|\n|Two medals at one Games (Paris 2024)|Manu Bhaker, shooting|\n- India won **8** hockey golds; the first at Amsterdam 1928.\n## Asian and Commonwealth Games\n- First Asian Games: **New Delhi, 1951**. First Commonwealth Games: **Hamilton, Canada, 1930**. India hosted the CWG in 2010.\n! **2026 Asian Games**, Aichi-Nagoya, Japan: India finished **4th** with 85 medals (21 gold). **2026 Commonwealth Games**, Glasgow: India **4th** with 39 medals (13 gold).\n## Football\n- First FIFA World Cup: **Uruguay, 1930**. Most titles: **Brazil, 5**.\n- **2026** (USA, Canada, Mexico; 48 teams): **Spain** beat Argentina 1–0 in the final.\n- Kerala's Santosh Trophy win of 1973 was its first.\n## Cups and trophies\n|Trophy|Sport|\n|Santosh Trophy, Durand Cup, Subroto Cup|Football|\n|Ranji, Duleep, Irani, Vijay Hazare|Cricket|\n|Rangaswami Cup, Azlan Shah, Agha Khan|Hockey|\n|Thomas Cup, Uber Cup, Sudirman Cup|Badminton|\n|Davis Cup, Billie Jean King Cup|Tennis|\n|Ryder Cup|Golf|\n## Number of players in a team\n|Game|Players|\n|Football, hockey, cricket|11|\n|Kabaddi, water polo, handball|7|\n|Volleyball|6|\n|Basketball|5|\n|Kho-kho|9 on the field|\n## Kerala stars\n- **P. T. Usha**: \"Payyoli Express\"; 4th in the 400 m hurdles at Los Angeles 1984 by 1/100 second.\n- **Anju Bobby George**: long jump bronze, World Championships, Paris 2003.\n- **P. R. Sreejesh**: hockey goalkeeper; bronze at Tokyo and Paris. **Manuel Frederick**: first Keralite with an Olympic medal (hockey bronze, 1972).\n- **G. V. Raja**: father of Kerala sports; his birthday, 13 October, is Kerala Sports Day.\n## Awards\n- **Major Dhyan Chand Khel Ratna** is the highest; first winner Viswanathan Anand (1991–92). **Arjuna** since 1961; **Dronacharya** for coaches since 1985.\n- National Sports Day: **29 August**, birthday of Dhyan Chand.",
+   "quiz": [
+    {
+     "id": "study-d-sports-1",
+     "cat": "study",
+     "q": "Who was the first Indian to win an individual Olympic gold medal?",
+     "options": [
+      "Abhinav Bindra",
+      "Neeraj Chopra",
+      "K. D. Jadhav",
+      "Rajyavardhan Singh Rathore"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-d-sports-2",
+     "cat": "study",
+     "q": "Which country won the 2026 FIFA World Cup?",
+     "options": [
+      "Spain",
+      "Argentina",
+      "Brazil",
+      "France"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-d-sports-3",
+     "cat": "study",
+     "q": "The Ryder Cup belongs to",
+     "options": [
+      "golf",
+      "tennis",
+      "badminton",
+      "hockey"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-d-sports-4",
+     "cat": "study",
+     "q": "The Dronacharya Award is given to",
+     "options": [
+      "coaches",
+      "players",
+      "umpires",
+      "sports writers"
+     ],
+     "answer": 0,
+     "explain": ""
+    }
+   ]
+  },
+  {
+   "id": "d-science",
+   "levels": [
+    "degree"
+   ],
+   "subject": "Science and Technology",
+   "marks": {
+    "degree": 5
+   },
+   "icon": "science",
+   "title": "Science and technology",
+   "sub": "Space, defence, energy, environment",
+   "body": "## Institutions\n|Body|Place|Founder / first head|\n|ISRO (1969)|Bengaluru|Vikram Sarabhai|\n|DRDO (1958)|New Delhi|–|\n|BARC|Trombay, Mumbai|Homi J. Bhabha|\n|CSIR (1942)|New Delhi|S. S. Bhatnagar|\n|ICAR|New Delhi|–|\n|VSSC, LPSC, IIST|Thiruvananthapuram|–|\n|CUSAT|Kochi|–|\n- Science Policy Resolution **1958**; National Science Day **28 February** (Raman Effect, 1928).\n## Space\n|Mission|Year|Remember|\n|Aryabhata|1975|First satellite, launched by the USSR|\n|SLV-3 / Rohini|1980|First Indian launch vehicle success|\n|Chandrayaan-1|2008|Found evidence of water on the Moon|\n|Mars Orbiter Mission|2013|Reached Mars orbit on the first attempt, 2014|\n|Astrosat|2015|First space observatory|\n|Chandrayaan-3|2023|Soft landing near the lunar south pole, 23 August|\n|Aditya-L1|2023|Sun; Lagrange point L1, about 15 lakh km away|\n|XPoSat|2024|X-ray polarimetry; black holes|\n- India was the **fourth** country to land softly on the Moon and the first near its south pole. Shiv Shakti Point; National Space Day 23 August.\n- **Launch centre**: Satish Dhawan Space Centre, Sriharikota. A second spaceport is coming up at **Kulasekarapattinam**, Tamil Nadu.\n- **Gaganyaan**: India's human spaceflight programme. **Vyommitra** is its half-humanoid robot. **Shubhanshu Shukla** became the first Indian on the International Space Station (Axiom-4, 2025).\n- Navigation system: **NavIC**.\n## Defence\n|Missile|Type|\n|Agni|Surface to surface, ballistic|\n|Prithvi|Surface to surface, short range|\n|Akash|Surface to air|\n|Nag|Anti-tank|\n|Trishul|Surface to air, short range|\n|BrahMos|Supersonic cruise; India and Russia|\n- **A. P. J. Abdul Kalam**: Missile Man of India. **Tessy Thomas**: Missile Woman (Agni).\n- **INS Vikrant**: first aircraft carrier built in India, at Cochin Shipyard; commissioned 2022. **Tejas**: light combat aircraft.\n- Nuclear tests at Pokhran: **1974** (Smiling Buddha) and **1998** (Operation Shakti).\n## Energy\n- Renewable: solar, wind, tidal, geothermal, biomass. Non-renewable: coal, petroleum, natural gas, nuclear minerals.\n- **Fission**: atom bomb, nuclear reactor. **Fusion**: Sun, hydrogen bomb. Biogas is mainly **methane**.\n- Kudankulam nuclear plant (Tamil Nadu): with Russia. Tarapur: the first, 1969. **International Solar Alliance**: headquarters at Gurugram.\n## Environment\n- **Eutrophication**: excess nutrients cause algal growth and loss of oxygen in water. **Biomagnification**: poison such as DDT builds up along the food chain.\n- **Ecosystem**: term by A. G. Tansley. **Ecology**: Ernst Haeckel. A food chain starts with producers; **10% law**: Lindeman.\n|Agreement|Subject|\n|Ramsar 1971|Wetlands|\n|Vienna 1985, Montreal 1987|Ozone layer|\n|Rio Earth Summit 1992|Climate and biodiversity|\n|Kyoto 1997|Greenhouse gases|\n|Paris 2015|Limit warming well below 2°C|\n|Kigali 2016|Phasing down HFCs|\n- Wildlife Protection Act **1972**; Forest Conservation Act **1980**; Environment Protection Act **1986**; Biological Diversity Act **2002**; National Green Tribunal **2010**.\n- **Western Ghats** panels: Madhav Gadgil (2011) and K. Kasturirangan (2013). Biodiversity hotspots in India: Himalaya, Western Ghats, Indo-Burma, Sundaland.\n! IUCN **Red Data Book** lists species at risk. Kerala's Ramsar sites: Vembanad-Kol, Ashtamudi, Sasthamkotta.",
+   "quiz": [
+    {
+     "id": "study-d-science-1",
+     "cat": "study",
+     "q": "The Montreal Protocol deals with",
+     "options": [
+      "protection of the ozone layer",
+      "wetlands",
+      "greenhouse gases",
+      "movement of hazardous waste"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-d-science-2",
+     "cat": "study",
+     "q": "Excess nutrients in a lake causing algal growth is called",
+     "options": [
+      "eutrophication",
+      "biomagnification",
+      "desertification",
+      "salinisation"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-d-science-3",
+     "cat": "study",
+     "q": "India's first space observatory is",
+     "options": [
+      "Astrosat",
+      "XPoSat",
+      "Aditya-L1",
+      "Aryabhata"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-d-science-4",
+     "cat": "study",
+     "q": "Which missile is an anti-tank missile?",
+     "options": [
+      "Nag",
+      "Akash",
+      "Prithvi",
+      "Trishul"
+     ],
+     "answer": 0,
+     "explain": ""
+    }
+   ]
+  },
+  {
+   "id": "p-kerala",
+   "levels": [
+    "plus2"
+   ],
+   "subject": "History",
+   "marks": {
+    "plus2": 5
+   },
+   "icon": "kerala",
+   "title": "കേരള ചരിത്രം",
+   "sub": "Kerala history",
+   "body": "## യൂറോപ്യന്മാരുടെ വരവ്\n|ശക്തി|ഓർക്കേണ്ടത്|\n|പോർച്ചുഗീസ്|വാസ്കോ ഡ ഗാമ 1498-ൽ കാപ്പാട്; കൊച്ചിയിൽ മാനുവൽ കോട്ട (1503)|\n|ഡച്ച്|1663-ൽ കൊച്ചി പിടിച്ചു; ഹോർത്തൂസ് മലബാറിക്കസ്|\n|ഇംഗ്ലീഷ്|അഞ്ചുതെങ്ങ് കോട്ട; 1792 മുതൽ മലബാർ|\n|ഫ്രഞ്ച്|മാഹി|\n- കുഞ്ഞാലി മരയ്ക്കാർമാർ **സാമൂതിരിയുടെ** നാവികസേനാ തലവന്മാരായിരുന്നു.\n- **കൂനൻ കുരിശ് സത്യം** (1653, മട്ടാഞ്ചേരി) പോർച്ചുഗീസ് മതമേധാവിത്വത്തിനെതിരെ.\n- **ഹോർത്തൂസ് മലബാറിക്കസ്**: 12 വാല്യം; തയ്യാറാക്കിയത് ഡച്ച് ഗവർണർ വാൻ റീഡ്; സഹായിച്ച വൈദ്യൻ **ഇട്ടി അച്യുതൻ**. പ്രസിദ്ധീകരിച്ചത് ആംസ്റ്റർഡാമിൽ.\n! **കുളച്ചൽ യുദ്ധം, 1741**: മാർത്താണ്ഡവർമ ഡച്ചുകാരെ തോൽപ്പിച്ചു. കീഴടങ്ങിയ **ഡിലനോയ്** പിന്നീട് തിരുവിതാംകൂർ സൈന്യത്തെ പരിശീലിപ്പിച്ചു.\n## തിരുവിതാംകൂർ ഭരണാധികാരികൾ\n|ഭരണാധികാരി|സംഭാവന|\n|മാർത്താണ്ഡവർമ (1729–58)|ആധുനിക തിരുവിതാംകൂറിന്റെ ശില്പി; തൃപ്പടിദാനം 1750|\n|ധർമരാജ (1758–98)|തലസ്ഥാനം തിരുവനന്തപുരത്തേക്ക് മാറ്റി; ടിപ്പുവിനെ ചെറുത്തു|\n|ഗൗരി ലക്ഷ്മിഭായി|1812-ൽ അടിമക്കച്ചവടം നിരോധിച്ചു|\n|ഗൗരി പാർവതിഭായി|1817-ലെ വിദ്യാഭ്യാസ വിളംബരം|\n|സ്വാതി തിരുനാൾ|സംഗീതം; ഇംഗ്ലീഷ് വിദ്യാഭ്യാസം; നക്ഷത്രബംഗ്ലാവ്|\n|ശ്രീമൂലം തിരുനാൾ|1888-ൽ ലെജിസ്ലേറ്റീവ് കൗൺസിൽ; 1904-ൽ പ്രജാസഭ|\n|ശ്രീചിത്തിര തിരുനാൾ|ക്ഷേത്രപ്രവേശന വിളംബരം 1936; തിരുവിതാംകൂർ സർവകലാശാല 1937|\n## ബ്രിട്ടീഷ് വിരുദ്ധ സമരങ്ങൾ\n- ആറ്റിങ്ങൽ കലാപം **1721**; കുണ്ടറ വിളംബരം **1809**; കുറിച്യ കലാപം **1812**.\n- പഴശ്ശിരാജ: ഒന്നാം സമരം നികുതിപ്രശ്നത്തിൽ, രണ്ടാം സമരം **വയനാടിനുവേണ്ടി**. \"കേരള സിംഹം\" എന്നു വിളിച്ചത് **കെ.എം. പണിക്കർ**.\n- വാഗൺ ട്രാജഡി **1921**: തിരൂരിൽ നിന്ന് കോയമ്പത്തൂരിലേക്ക് അയച്ച തടവുകാർ ശ്വാസംമുട്ടി മരിച്ചു.\n## ഐക്യകേരളം\n- **1949**: തിരു-കൊച്ചി. **1956**: കേരള സംസ്ഥാനം (തിരു-കൊച്ചി + മലബാർ + കാസർകോട്; തെക്കൻ താലൂക്കുകൾ മദ്രാസിന്).\n- **1957**: ആദ്യ ഇ.എം.എസ്. മന്ത്രിസഭ; ഭൂപരിഷ്കരണ, വിദ്യാഭ്യാസ ബില്ലുകൾ.\n- **1959**: വിമോചന സമരം; അനുച്ഛേദം 356 പ്രകാരം മന്ത്രിസഭയെ പിരിച്ചുവിട്ടു.",
+   "quiz": [
+    {
+     "id": "study-p-kerala-1",
+     "cat": "study",
+     "q": "കുളച്ചൽ യുദ്ധം നടന്ന വർഷം?",
+     "options": [
+      "1741",
+      "1729",
+      "1750",
+      "1792"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-p-kerala-2",
+     "cat": "study",
+     "q": "അടിമക്കച്ചവടം നിരോധിച്ച തിരുവിതാംകൂർ ഭരണാധികാരി?",
+     "options": [
+      "ഗൗരി ലക്ഷ്മിഭായി",
+      "ഗൗരി പാർവതിഭായി",
+      "സ്വാതി തിരുനാൾ",
+      "ധർമരാജ"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-p-kerala-3",
+     "cat": "study",
+     "q": "ഹോർത്തൂസ് മലബാറിക്കസ് തയ്യാറാക്കാൻ സഹായിച്ച വൈദ്യൻ?",
+     "options": [
+      "ഇട്ടി അച്യുതൻ",
+      "ഡിലനോയ്",
+      "തയ്ക്കാട് അയ്യ",
+      "ഹെർമൻ ഗുണ്ടർട്ട്"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-p-kerala-4",
+     "cat": "study",
+     "q": "തിരുവിതാംകൂറിൽ ലെജിസ്ലേറ്റീവ് കൗൺസിൽ തുടങ്ങിയ വർഷം?",
+     "options": [
+      "1888",
+      "1904",
+      "1936",
+      "1817"
+     ],
+     "answer": 0,
+     "explain": ""
+    }
+   ]
+  },
+  {
+   "id": "p-india",
+   "levels": [
+    "plus2"
+   ],
+   "subject": "History",
+   "marks": {
+    "plus2": 5
+   },
+   "icon": "history",
+   "title": "ആധുനിക ഇന്ത്യയും ദേശീയ പ്രസ്ഥാനവും",
+   "sub": "Modern India and the national movement",
+   "body": "## ബ്രിട്ടീഷ് ആധിപത്യം\n|വർഷം|സംഭവം|\n|1757|പ്ലാസി യുദ്ധം: സിറാജ് ഉദ് ദൗള തോറ്റു; റോബർട്ട് ക്ലൈവ്|\n|1764|ബക്സർ യുദ്ധം|\n|1793|ശാശ്വത ഭൂനികുതി വ്യവസ്ഥ (കോൺവാലിസ്)|\n|1798|സൈനിക സഹായ വ്യവസ്ഥ (വെല്ലസ്ലി)|\n|1829|സതി നിരോധനം (വില്യം ബെന്റിക്)|\n|1848–56|ദത്തവകാശ നിരോധന നയം (ഡൽഹൗസി)|\n|1858|ഭരണം ഈസ്റ്റ് ഇന്ത്യാ കമ്പനിയിൽ നിന്ന് ബ്രിട്ടീഷ് രാജ്ഞിക്ക്|\n## 1857-ലെ നേതാക്കൾ\n|സ്ഥലം|നേതാവ്|\n|ഡൽഹി|ബഹദൂർഷാ സഫർ, ജനറൽ ബക്ത് ഖാൻ|\n|കാൺപൂർ|നാനാസാഹിബ്, താന്തിയാതോപ്പി|\n|ഝാൻസി|റാണി ലക്ഷ്മിഭായി|\n|ലഖ്നൗ|ബീഗം ഹസ്രത്ത് മഹൽ|\n|ബിഹാർ (ആര)|കൻവർ സിംഗ്|\n## സാമൂഹിക പരിഷ്കർത്താക്കൾ\n|സംഘടന|സ്ഥാപകൻ|\n|ബ്രഹ്മസമാജം|രാജാറാം മോഹൻ റോയ്|\n|ആര്യസമാജം|സ്വാമി ദയാനന്ദ സരസ്വതി|\n|രാമകൃഷ്ണ മിഷൻ|സ്വാമി വിവേകാനന്ദൻ|\n|സത്യശോധക് സമാജം|ജ്യോതിറാവു ഫുലെ|\n|അലിഗഢ് പ്രസ്ഥാനം|സർ സയ്യിദ് അഹമ്മദ് ഖാൻ|\n## ദേശീയ പ്രസ്ഥാനം\n- ചോർച്ചാ സിദ്ധാന്തം (Drain theory): **ദാദാഭായ് നവറോജി**.\n- **1907** സൂറത്ത് പിളർപ്പ്; **1916** ലഖ്നൗ ഉടമ്പടി.\n- **1919**: റൗലറ്റ് നിയമം, ജാലിയൻ വാലാബാഗ്. പ്രതിഷേധിച്ച് ടാഗോർ **സർ** പദവി ഉപേക്ഷിച്ചു.\n- **1924**: ഗാന്ധിജി അധ്യക്ഷനായ ഏക കോൺഗ്രസ് സമ്മേളനം, **ബെൽഗാം**.\n- **1928**: ബർദോളി സത്യഗ്രഹം; പട്ടേലിന് \"സർദാർ\" എന്ന പേര്.\n- **1930**: ദണ്ഡി യാത്ര, സബർമതിയിൽ നിന്ന് **78** അനുയായികളുമായി. ഒന്നാം വട്ടമേശ സമ്മേളനം.\n- **1932**: പൂനാ കരാർ (ഗാന്ധി – അംബേദ്കർ).\n- **1943**: സുഭാഷ് ചന്ദ്രബോസ് INA നേതൃത്വം ഏറ്റെടുത്തു. **1946**: നാവിക കലാപം (ബോംബെ).\n! ഇന്ത്യ സ്വതന്ത്രമാകുമ്പോൾ ബ്രിട്ടീഷ് പ്രധാനമന്ത്രി **ക്ലെമന്റ് ആറ്റ്ലി**; അവസാന വൈസ്രോയി **മൗണ്ട്ബാറ്റൺ പ്രഭു**.\n## പത്രങ്ങൾ\n|പത്രം|വ്യക്തി|\n|കേസരി, മറാത്ത|തിലകൻ|\n|യങ് ഇന്ത്യ, ഹരിജൻ|ഗാന്ധിജി|\n|അൽ ഹിലാൽ|അബുൽ കലാം ആസാദ്|\n|സംവാദ് കൗമുദി|രാജാറാം മോഹൻ റോയ്|\n|ന്യൂ ഇന്ത്യ|ആനി ബസന്റ്|",
+   "quiz": [
+    {
+     "id": "study-p-india-1",
+     "cat": "study",
+     "q": "സതി നിരോധിച്ച ഗവർണർ ജനറൽ?",
+     "options": [
+      "വില്യം ബെന്റിക്",
+      "ഡൽഹൗസി",
+      "കോൺവാലിസ്",
+      "വെല്ലസ്ലി"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-p-india-2",
+     "cat": "study",
+     "q": "ഗാന്ധിജി അധ്യക്ഷനായ ഏക കോൺഗ്രസ് സമ്മേളനം നടന്നത് എവിടെ?",
+     "options": [
+      "ബെൽഗാം",
+      "ലാഹോർ",
+      "കൊൽക്കത്ത",
+      "സൂറത്ത്"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-p-india-3",
+     "cat": "study",
+     "q": "1857-ൽ കാൺപൂരിൽ കലാപം നയിച്ചത്?",
+     "options": [
+      "നാനാസാഹിബ്",
+      "കൻവർ സിംഗ്",
+      "ബീഗം ഹസ്രത്ത് മഹൽ",
+      "ബഹദൂർഷാ സഫർ"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-p-india-4",
+     "cat": "study",
+     "q": "\"അൽ ഹിലാൽ\" പത്രം ആരുടേതാണ്?",
+     "options": [
+      "അബുൽ കലാം ആസാദ്",
+      "മുഹമ്മദലി ജിന്ന",
+      "സർ സയ്യിദ് അഹമ്മദ് ഖാൻ",
+      "തിലകൻ"
+     ],
+     "answer": 0,
+     "explain": ""
+    }
+   ]
+  },
+  {
+   "id": "p-world",
+   "levels": [
+    "plus2"
+   ],
+   "subject": "History",
+   "marks": {
+    "plus2": 5
+   },
+   "icon": "history",
+   "title": "ലോക വിപ്ലവങ്ങളും ലോകയുദ്ധങ്ങളും",
+   "sub": "World revolutions and wars",
+   "body": "## വിപ്ലവങ്ങൾ\n|വിപ്ലവം|വർഷം|ഓർക്കേണ്ടത്|\n|മഹത്തായ വിപ്ലവം (ഇംഗ്ലണ്ട്)|1688|രക്തരഹിത വിപ്ലവം; 1689-ൽ അവകാശ ബിൽ|\n|അമേരിക്കൻ|1775–83|ബോസ്റ്റൺ ടീ പാർട്ടി (1773)|\n|ഫ്രഞ്ച്|1789|സ്വാതന്ത്ര്യം, സമത്വം, സാഹോദര്യം|\n|റഷ്യൻ|1917|ഫെബ്രുവരി, ഒക്ടോബർ വിപ്ലവങ്ങൾ; ലെനിൻ|\n|ചൈനീസ്|1911, 1949|സൺ യാത് സെൻ; മാവോ സേതുങ്|\n## അമേരിക്കൻ വിപ്ലവം\n- മുദ്രാവാക്യം: **പ്രാതിനിധ്യമില്ലാതെ നികുതിയില്ല**.\n- സ്വാതന്ത്ര്യ പ്രഖ്യാപനം **1776 ജൂലൈ 4**; തയ്യാറാക്കിയത് പ്രധാനമായും **തോമസ് ജെഫേഴ്സൺ**.\n- സൈന്യത്തെ നയിച്ചത് **ജോർജ് വാഷിങ്ടൺ**; യുദ്ധം അവസാനിപ്പിച്ചത് **1783-ലെ പാരിസ് ഉടമ്പടി**.\n## ഫ്രഞ്ച് വിപ്ലവം\n- ബാസ്റ്റീൽ ജയിൽ തകർത്തത് **1789 ജൂലൈ 14**. അന്നത്തെ രാജാവ് **ലൂയി പതിനാറാമൻ**.\n- ചിന്തകർ: **റൂസ്സോ** (സോഷ്യൽ കോൺട്രാക്ട്), **വോൾട്ടയർ**, **മൊണ്ടെസ്ക്യു** (അധികാര വിഭജനം).\n- **നെപ്പോളിയൻ** അന്തിമമായി തോറ്റത് **വാട്ടർലൂ** (1815).\n## റഷ്യൻ വിപ്ലവം\n- അവസാനത്തെ സാർ ചക്രവർത്തി **നിക്കോളാസ് രണ്ടാമൻ**. രക്തപങ്കില ഞായർ **1905**.\n- ബോൾഷെവിക് നേതാവ് **ലെനിൻ**; മുദ്രാവാക്യം **സമാധാനം, ഭൂമി, ഭക്ഷണം**.\n## ലോകയുദ്ധങ്ങൾ\n- **ഒന്നാം ലോകയുദ്ധം 1914–18**: പെട്ടെന്നുള്ള കാരണം ഓസ്ട്രിയൻ കിരീടാവകാശി ഫ്രാൻസ് ഫെർഡിനാൻഡിന്റെ വധം. സമാധാന ഉടമ്പടി **വെഴ്സായ് (1919)**.\n- **രണ്ടാം ലോകയുദ്ധം 1939–45**: ജർമനി പോളണ്ടിനെ ആക്രമിച്ചതോടെ തുടങ്ങി.\n- ഹിരോഷിമയിൽ അണുബോംബ് **1945 ഓഗസ്റ്റ് 6**; നാഗസാക്കിയിൽ **ഓഗസ്റ്റ് 9**.\n## ഐക്യരാഷ്ട്രസഭ\n! നിലവിൽ വന്നത് **1945 ഒക്ടോബർ 24**; ആസ്ഥാനം ന്യൂയോർക്ക്; അംഗങ്ങൾ **193**.\n- രക്ഷാസമിതി സ്ഥിരാംഗങ്ങൾ: അമേരിക്ക, റഷ്യ, ചൈന, ബ്രിട്ടൻ, ഫ്രാൻസ്.\n- അന്താരാഷ്ട്ര നീതിന്യായ കോടതി **ഹേഗിൽ**.",
+   "quiz": [
+    {
+     "id": "study-p-world-1",
+     "cat": "study",
+     "q": "\"പ്രാതിനിധ്യമില്ലാതെ നികുതിയില്ല\" ഏത് വിപ്ലവവുമായി ബന്ധപ്പെട്ട മുദ്രാവാക്യം?",
+     "options": [
+      "അമേരിക്കൻ വിപ്ലവം",
+      "ഫ്രഞ്ച് വിപ്ലവം",
+      "റഷ്യൻ വിപ്ലവം",
+      "ചൈനീസ് വിപ്ലവം"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-p-world-2",
+     "cat": "study",
+     "q": "ബാസ്റ്റീൽ ജയിൽ തകർത്ത വർഷം?",
+     "options": [
+      "1789",
+      "1776",
+      "1799",
+      "1815"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-p-world-3",
+     "cat": "study",
+     "q": "\"സോഷ്യൽ കോൺട്രാക്ട്\" എഴുതിയത്?",
+     "options": [
+      "റൂസ്സോ",
+      "വോൾട്ടയർ",
+      "മൊണ്ടെസ്ക്യു",
+      "ജോൺ ലോക്ക്"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-p-world-4",
+     "cat": "study",
+     "q": "ഐക്യരാഷ്ട്ര ദിനം?",
+     "options": [
+      "ഒക്ടോബർ 24",
+      "ഡിസംബർ 10",
+      "ജൂൺ 26",
+      "ഓഗസ്റ്റ് 6"
+     ],
+     "answer": 0,
+     "explain": ""
+    }
+   ]
+  },
+  {
+   "id": "p-geo",
+   "levels": [
+    "plus2"
+   ],
+   "subject": "Geography",
+   "marks": {
+    "plus2": 5
+   },
+   "icon": "geography",
+   "title": "ഭൂമിശാസ്ത്രം",
+   "sub": "Earth, atmosphere and India",
+   "body": "## ഭൂമിയുടെ ഘടന\n- മൂന്ന് പാളികൾ: **ഭൂവൽക്കം, മാന്റിൽ, കാമ്പ്**. ഭൂവൽക്കത്തെയും മാന്റിലിനെയും വേർതിരിക്കുന്നത് **മൊഹോ**; മാന്റിലിനെയും കാമ്പിനെയും വേർതിരിക്കുന്നത് **ഗുട്ടൻബർഗ്**.\n- കാമ്പിലെ പ്രധാന ലോഹങ്ങൾ **നിക്കൽ, ഇരുമ്പ്** (NIFE).\n- വൻകരാ വിസ്ഥാപന സിദ്ധാന്തം: **ആൽഫ്രഡ് വെഗ്നർ**. മാതൃവൻകര **പാൻജിയ**; ചുറ്റുമുള്ള സമുദ്രം **പന്തലാസ**.\n## ശിലകൾ\n|ഇനം|ഉദാഹരണം|\n|ആഗ്നേയശില|ഗ്രാനൈറ്റ്, ബസാൾട്ട്|\n|അവസാദശില|ചുണ്ണാമ്പുകല്ല്, മണൽക്കല്ല്, കൽക്കരി|\n|കായാന്തരിതശില|മാർബിൾ, സ്ലേറ്റ്, നയ്സ്|\n## അന്തരീക്ഷം\n|പാളി (താഴെ നിന്ന് മുകളിലേക്ക്)|പ്രത്യേകത|\n|ട്രോപോസ്ഫിയർ|കാലാവസ്ഥാ മാറ്റങ്ങൾ|\n|സ്ട്രാറ്റോസ്ഫിയർ|ഓസോൺ പാളി; ജെറ്റ് വിമാനങ്ങൾ|\n|മീസോസ്ഫിയർ|ഉൽക്കകൾ കത്തുന്നു; ഏറ്റവും തണുപ്പ്|\n|തെർമോസ്ഫിയർ|അയണോസ്ഫിയർ; റേഡിയോ തരംഗങ്ങൾ|\n|എക്സോസ്ഫിയർ|ഏറ്റവും പുറമെ|\n- ഉയരം കൂടുമ്പോൾ ഓരോ **165 മീറ്ററിനും 1°C** താപനില കുറയുന്നു.\n- **കൊറിയോലിസ് ബലം**: കാറ്റുകൾ ഉത്തരാർധഗോളത്തിൽ വലത്തോട്ടും ദക്ഷിണാർധഗോളത്തിൽ ഇടത്തോട്ടും വളയുന്നു.\n- പ്രാദേശിക വാതങ്ങൾ: **ലൂ** (വടക്കേ ഇന്ത്യ), **ചിനൂക്ക്** (വടക്കേ അമേരിക്ക), **ഫൊൻ** (ആൽപ്സ്), **ഹർമാറ്റൻ** (ആഫ്രിക്ക).\n## രേഖകൾ\n|രേഖ|സ്ഥാനം|\n|ഭൂമധ്യരേഖ|0°|\n|ഉത്തരായനരേഖ|23½° വടക്ക്|\n|ദക്ഷിണായനരേഖ|23½° തെക്ക്|\n|അന്താരാഷ്ട്ര ദിനാങ്കരേഖ|180°|\n- ഉത്തരായനരേഖ ഇന്ത്യയിൽ **8 സംസ്ഥാനങ്ങളിലൂടെ** കടന്നുപോകുന്നു.\n! ഐസോബാർ = തുല്യ മർദം; ഐസോതേം = തുല്യ താപനില; ഐസോഹയറ്റ് = തുല്യ മഴ; കോണ്ടൂർ = തുല്യ ഉയരം.\n## ഇന്ത്യ\n- തെക്കുപടിഞ്ഞാറൻ മൺസൂൺ ആദ്യമെത്തുന്ന സംസ്ഥാനം **കേരളം** (ജൂൺ ആദ്യം).\n- ഏറ്റവും കൂടുതൽ മഴ ലഭിക്കുന്ന സ്ഥലം **മൗസിൻറം** (മേഘാലയ).\n- ചുരങ്ങൾ: **നാഥുലാ** (സിക്കിം), **ഷിപ്കിലാ** (ഹിമാചൽ പ്രദേശ്), **ബനിഹാൽ** (ജമ്മു കശ്മീർ), **പാലക്കാട് ചുരം** (പശ്ചിമഘട്ടം).\n- ദ്വീപുകൾ: ആൻഡമാൻ നിക്കോബാറിലെ ഏറ്റവും തെക്കേ അറ്റം **ഇന്ദിരാ പോയിന്റ്**. ലക്ഷദ്വീപിന്റെ തലസ്ഥാനം **കവരത്തി**.\n- ഇന്ത്യയിലെ ഏക സജീവ അഗ്നിപർവതം **ബാരൻ ദ്വീപ്**.",
+   "quiz": [
+    {
+     "id": "study-p-geo-1",
+     "cat": "study",
+     "q": "ഓസോൺ പാളി കാണപ്പെടുന്നത് ഏത് പാളിയിൽ?",
+     "options": [
+      "സ്ട്രാറ്റോസ്ഫിയർ",
+      "ട്രോപോസ്ഫിയർ",
+      "മീസോസ്ഫിയർ",
+      "തെർമോസ്ഫിയർ"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-p-geo-2",
+     "cat": "study",
+     "q": "മാർബിൾ ഏത് തരം ശിലയാണ്?",
+     "options": [
+      "കായാന്തരിതശില",
+      "ആഗ്നേയശില",
+      "അവസാദശില",
+      "അഗ്നിപർവത ശില"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-p-geo-3",
+     "cat": "study",
+     "q": "തുല്യ മഴ ലഭിക്കുന്ന സ്ഥലങ്ങളെ യോജിപ്പിക്കുന്ന രേഖ?",
+     "options": [
+      "ഐസോഹയറ്റ്",
+      "ഐസോബാർ",
+      "ഐസോതേം",
+      "കോണ്ടൂർ"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-p-geo-4",
+     "cat": "study",
+     "q": "വൻകരാ വിസ്ഥാപന സിദ്ധാന്തം ആവിഷ്കരിച്ചത്?",
+     "options": [
+      "ആൽഫ്രഡ് വെഗ്നർ",
+      "ഗുട്ടൻബർഗ്",
+      "മൊഹോറോവിസിക്",
+      "കോപ്പൻ"
+     ],
+     "answer": 0,
+     "explain": ""
+    }
+   ]
+  },
+  {
+   "id": "p-economics",
+   "levels": [
+    "plus2"
+   ],
+   "subject": "Economics and Civics",
+   "marks": {
+    "plus2": 10
+   },
+   "icon": "economy",
+   "title": "സാമ്പത്തികശാസ്ത്രം",
+   "sub": "Planning, banking, tax",
+   "body": "## അടിസ്ഥാന ആശയങ്ങൾ\n- ഉൽപ്പാദന ഘടകങ്ങളും പ്രതിഫലവും: ഭൂമി – **പാട്ടം**, തൊഴിൽ – **വേതനം**, മൂലധനം – **പലിശ**, സംരംഭകത്വം – **ലാഭം**.\n|മേഖല|ഉദാഹരണം|\n|പ്രാഥമികം|കൃഷി, മത്സ്യബന്ധനം, ഖനനം|\n|ദ്വിതീയം|വ്യവസായം, നിർമാണം|\n|തൃതീയം|ബാങ്കിങ്, ഗതാഗതം, വിദ്യാഭ്യാസം|\n- സാമ്പത്തികശാസ്ത്രത്തിന്റെ പിതാവ് **ആഡം സ്മിത്ത്**; കൃതി *Wealth of Nations* (1776).\n- ഇന്ത്യയിൽ ആദ്യമായി ദേശീയ വരുമാനം കണക്കാക്കിയത് **ദാദാഭായ് നവറോജി**.\n- പ്രതിശീർഷ വരുമാനം = ദേശീയ വരുമാനം ÷ ജനസംഖ്യ.\n## ആസൂത്രണം\n|പദ്ധതി|ഊന്നൽ|\n|ഒന്നാം (1951–56)|കൃഷി|\n|രണ്ടാം (1956–61)|വൻകിട വ്യവസായം (മഹലനോബിസ് മാതൃക)|\n|അഞ്ചാം (1974–78)|ദാരിദ്ര്യ നിർമാർജനം|\n|പന്ത്രണ്ടാം (2012–17)|അവസാനത്തെ പഞ്ചവത്സര പദ്ധതി|\n- ആസൂത്രണ കമ്മിഷൻ **1950**; അതിനു പകരം **നീതി ആയോഗ്** 2015 ജനുവരി 1. അധ്യക്ഷൻ **പ്രധാനമന്ത്രി**.\n- പുത്തൻ സാമ്പത്തിക നയം **1991**: ഉദാരവൽക്കരണം, സ്വകാര്യവൽക്കരണം, ആഗോളവൽക്കരണം.\n## ബാങ്കിങ്\n- റിസർവ് ബാങ്ക് **1935 ഏപ്രിൽ 1**-ന് തുടങ്ങി; ദേശസാൽക്കരണം **1949**; ആസ്ഥാനം മുംബൈ.\n- 14 ബാങ്കുകളുടെ ദേശസാൽക്കരണം **1969**; 6 എണ്ണം **1980**.\n- കാർഷിക, ഗ്രാമവികസന ബാങ്ക് **നബാർഡ്** (1982).\n- റിസർവ് ബാങ്ക് ബാങ്കുകൾക്ക് ഹ്രസ്വകാല വായ്പ നൽകുന്ന നിരക്ക് **റിപ്പോ നിരക്ക്**.\n! ഒരു രൂപ നോട്ടിൽ ഒപ്പിടുന്നത് **ധനകാര്യ സെക്രട്ടറി**; മറ്റു നോട്ടുകളിൽ **റിസർവ് ബാങ്ക് ഗവർണർ**.\n## നികുതി\n|പ്രത്യക്ഷ നികുതി|പരോക്ഷ നികുതി|\n|ആദായനികുതി|ജി.എസ്.ടി.|\n|കോർപ്പറേറ്റ് നികുതി|കസ്റ്റംസ് തീരുവ|\n- ജി.എസ്.ടി. തുടങ്ങിയത് **2017 ജൂലൈ 1**; **101-ാം ഭേദഗതി**.\n- 2025 സെപ്റ്റംബർ 22 മുതൽ പ്രധാന നിരക്കുകൾ **5%, 18%**; ആഡംബര, ഹാനികര വസ്തുക്കൾക്ക് **40%**.\n## ഉപഭോക്തൃ സംരക്ഷണം\n- നിലവിലെ നിയമം **2019**-ലേത് (1986-ലേതിനു പകരം). ദേശീയ ഉപഭോക്തൃ ദിനം **ഡിസംബർ 24**.\n|മുദ്ര|ഉൽപ്പന്നം|\n|ISI|വ്യാവസായിക ഉൽപ്പന്നങ്ങൾ|\n|ഹാൾമാർക്ക്|സ്വർണം|\n|അഗ്മാർക്ക്|കാർഷിക ഉൽപ്പന്നങ്ങൾ|\n|FSSAI|ഭക്ഷ്യവസ്തുക്കൾ|",
+   "quiz": [
+    {
+     "id": "study-p-economics-1",
+     "cat": "study",
+     "q": "രണ്ടാം പഞ്ചവത്സര പദ്ധതി ഊന്നൽ നൽകിയത്?",
+     "options": [
+      "വൻകിട വ്യവസായം",
+      "കൃഷി",
+      "ദാരിദ്ര്യ നിർമാർജനം",
+      "വിദ്യാഭ്യാസം"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-p-economics-2",
+     "cat": "study",
+     "q": "നീതി ആയോഗിന്റെ അധ്യക്ഷൻ ആര്?",
+     "options": [
+      "പ്രധാനമന്ത്രി",
+      "രാഷ്ട്രപതി",
+      "ധനമന്ത്രി",
+      "റിസർവ് ബാങ്ക് ഗവർണർ"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-p-economics-3",
+     "cat": "study",
+     "q": "താഴെ പറയുന്നവയിൽ പ്രത്യക്ഷ നികുതി ഏത്?",
+     "options": [
+      "ആദായനികുതി",
+      "ജി.എസ്.ടി.",
+      "കസ്റ്റംസ് തീരുവ",
+      "എക്സൈസ് തീരുവ"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-p-economics-4",
+     "cat": "study",
+     "q": "അഗ്മാർക്ക് ഏത് ഉൽപ്പന്നങ്ങളുടെ ഗുണമേന്മാ മുദ്രയാണ്?",
+     "options": [
+      "കാർഷിക ഉൽപ്പന്നങ്ങൾ",
+      "സ്വർണം",
+      "വൈദ്യുതോപകരണങ്ങൾ",
+      "മരുന്നുകൾ"
+     ],
+     "answer": 0,
+     "explain": ""
+    }
+   ]
+  },
+  {
+   "id": "p-civics",
+   "levels": [
+    "plus2"
+   ],
+   "subject": "Economics and Civics",
+   "marks": {
+    "plus2": 10
+   },
+   "icon": "law",
+   "title": "പൗരധർമവും ക്ഷേമപദ്ധതികളും",
+   "sub": "Administration, rights and welfare",
+   "body": "## പൊതുഭരണം\n- പൊതുഭരണത്തിന്റെ പിതാവ് **വുഡ്രോ വിൽസൺ**.\n- ഇന്ത്യൻ സിവിൽ സർവീസിന്റെ പിതാവ് **കോൺവാലിസ് പ്രഭു**; അഖിലേന്ത്യാ സർവീസിന്റെ ശില്പി **സർദാർ പട്ടേൽ**.\n- അഖിലേന്ത്യാ സർവീസുകൾ: **IAS, IPS, IFoS (വനം)**. അനുച്ഛേദം **312**.\n- UPSC, സംസ്ഥാന PSC: അനുച്ഛേദം **315**. ദേശീയ സിവിൽ സർവീസ് ദിനം **ഏപ്രിൽ 21**.\n- ഇ-ഗവേണൻസ്: സേവനങ്ങൾ വിവരസാങ്കേതികവിദ്യ വഴി നൽകൽ. കേരളത്തിൽ **അക്ഷയ കേന്ദ്രങ്ങൾ** (തുടക്കം മലപ്പുറം, 2002).\n## അഴിമതി തടയൽ\n- **ലോക്പാൽ** കേന്ദ്രത്തിൽ, **ലോകായുക്ത** സംസ്ഥാനത്ത്. നിയമം **2013**. ആദ്യ ലോക്പാൽ അധ്യക്ഷൻ **പിനാകി ചന്ദ്ര ഘോഷ്** (2019).\n- ലോകായുക്ത ആദ്യം സ്ഥാപിച്ച സംസ്ഥാനം **മഹാരാഷ്ട്ര**.\n- **കേന്ദ്ര വിജിലൻസ് കമ്മിഷൻ** 1964; ശുപാർശ സന്താനം കമ്മിറ്റി.\n- **ഓംബുഡ്സ്മാൻ** എന്ന ആശയം തുടങ്ങിയ രാജ്യം **സ്വീഡൻ**.\n## വിവരാവകാശവും മനുഷ്യാവകാശവും\n- വിവരാവകാശ നിയമം **2005**; ആദ്യം വിവരാവകാശ നിയമം പാസാക്കിയ സംസ്ഥാനം **തമിഴ്നാട്** (1997).\n- നിയമത്തിന് വഴിയൊരുക്കിയ സംഘടന **MKSS** (രാജസ്ഥാൻ, അരുണ റോയ്).\n- ദേശീയ മനുഷ്യാവകാശ കമ്മിഷൻ 1993; ദേശീയ വനിതാ കമ്മിഷൻ **1992**.\n## തിരഞ്ഞെടുപ്പ്\n- തിരഞ്ഞെടുപ്പ് കമ്മിഷൻ: അനുച്ഛേദം **324**; നിലവിൽ വന്നത് 1950 ജനുവരി 25 (**ദേശീയ സമ്മതിദായക ദിനം**).\n- വോട്ടിങ് പ്രായം 21-ൽ നിന്ന് 18 ആക്കിയത് **61-ാം ഭേദഗതി**. ആദ്യ പൊതുതിരഞ്ഞെടുപ്പ് **1951–52**.\n- ഇലക്ട്രോണിക് വോട്ടിങ് യന്ത്രം ഇന്ത്യയിൽ ആദ്യം പരീക്ഷിച്ചത് **പറവൂർ** (1982, കേരളം).\n## തൊഴിലും ക്ഷേമവും\n! ഗ്രാമീണ തൊഴിലുറപ്പ്: MGNREGA (2005, 100 ദിവസം) മാറ്റി **VB-G RAM G നിയമം, 2025** വന്നു; **125 ദിവസം**; പ്രാബല്യം **2026 ജൂലൈ 1**.\n- കേരളത്തിലെ ദാരിദ്ര്യ നിർമാർജന മിഷൻ **കുടുംബശ്രീ** (1998, മലപ്പുറം).\n- കേരളത്തിൽ ജന്മിത്തം അവസാനിപ്പിച്ച ഭൂപരിഷ്കരണ ഭേദഗതി നിലവിൽ വന്നത് **1970 ജനുവരി 1**.\n- നാല് തൊഴിൽ കോഡുകൾ (വേതനം, വ്യവസായബന്ധം, സാമൂഹ്യസുരക്ഷ, തൊഴിൽ സുരക്ഷ) പ്രാബല്യത്തിൽ വന്നത് **2025 നവംബർ 21**.",
+   "quiz": [
+    {
+     "id": "study-p-civics-1",
+     "cat": "study",
+     "q": "ഓംബുഡ്സ്മാൻ സമ്പ്രദായം ആദ്യം തുടങ്ങിയ രാജ്യം?",
+     "options": [
+      "സ്വീഡൻ",
+      "ബ്രിട്ടൻ",
+      "നോർവേ",
+      "അമേരിക്ക"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-p-civics-2",
+     "cat": "study",
+     "q": "ഇലക്ട്രോണിക് വോട്ടിങ് യന്ത്രം ഇന്ത്യയിൽ ആദ്യം പരീക്ഷിച്ച മണ്ഡലം?",
+     "options": [
+      "പറവൂർ",
+      "തിരുവനന്തപുരം",
+      "വടകര",
+      "നേമം"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-p-civics-3",
+     "cat": "study",
+     "q": "വോട്ടിങ് പ്രായം 18 ആക്കിയ ഭേദഗതി?",
+     "options": [
+      "61",
+      "42",
+      "73",
+      "86"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-p-civics-4",
+     "cat": "study",
+     "q": "കുടുംബശ്രീ നിലവിൽ വന്ന വർഷം?",
+     "options": [
+      "1998",
+      "1996",
+      "2002",
+      "2005"
+     ],
+     "answer": 0,
+     "explain": ""
+    }
+   ]
+  },
+  {
+   "id": "p-constitution",
+   "levels": [
+    "plus2"
+   ],
+   "subject": "Indian Constitution",
+   "marks": {
+    "plus2": 5
+   },
+   "icon": "law",
+   "title": "ഇന്ത്യൻ ഭരണഘടന",
+   "sub": "Making, rights, amendments",
+   "body": "## നിർമാണം\n- ഭരണഘടനാ നിർമാണസഭയുടെ ആദ്യ സമ്മേളനം **1946 ഡിസംബർ 9**. താൽക്കാലിക അധ്യക്ഷൻ സച്ചിദാനന്ദ സിൻഹ; സ്ഥിരം അധ്യക്ഷൻ **ഡോ. രാജേന്ദ്രപ്രസാദ്**.\n- ഡ്രാഫ്റ്റിങ് കമ്മിറ്റി അധ്യക്ഷൻ **ഡോ. ബി.ആർ. അംബേദ്കർ**; ഭരണഘടനാ ഉപദേഷ്ടാവ് **ബി.എൻ. റാവു**.\n- അംഗീകരിച്ചത് **1949 നവംബർ 26** (ഭരണഘടനാ ദിനം); നിലവിൽ വന്നത് **1950 ജനുവരി 26**.\n- എടുത്ത സമയം **2 വർഷം 11 മാസം 18 ദിവസം**.\n## കടമെടുത്ത ആശയങ്ങൾ\n|ആശയം|രാജ്യം|\n|മൗലികാവകാശങ്ങൾ|അമേരിക്ക|\n|പാർലമെന്ററി സമ്പ്രദായം, നിയമവാഴ്ച|ബ്രിട്ടൻ|\n|നിർദേശക തത്വങ്ങൾ|അയർലൻഡ്|\n|മൗലിക കടമകൾ|സോവിയറ്റ് യൂണിയൻ|\n|കൺകറന്റ് ലിസ്റ്റ്|ഓസ്ട്രേലിയ|\n|ഭേദഗതി രീതി|ദക്ഷിണാഫ്രിക്ക|\n|അടിയന്തരാവസ്ഥയിൽ മൗലികാവകാശം മരവിപ്പിക്കൽ|ജർമനി|\n## ആമുഖം\n- ആദ്യ വാക്കുകൾ: **നാം, ഇന്ത്യയിലെ ജനങ്ങൾ**. ഒരിക്കൽ മാത്രം ഭേദഗതി ചെയ്തു (1976, 42-ാം ഭേദഗതി).\n- അന്ന് ചേർത്ത വാക്കുകൾ: **സോഷ്യലിസ്റ്റ്, സെക്കുലർ, ഇന്റഗ്രിറ്റി (അഖണ്ഡത)**.\n## റിട്ടുകൾ (അനുച്ഛേദം 32, 226)\n|റിട്ട്|അർഥം|\n|ഹേബിയസ് കോർപ്പസ്|ശരീരം ഹാജരാക്കുക|\n|മാൻഡമസ്|ഞങ്ങൾ കൽപ്പിക്കുന്നു|\n|പ്രൊഹിബിഷൻ|വിലക്കുക|\n|സെർഷ്യോററി|സാക്ഷ്യപ്പെടുത്തുക|\n|ക്വോ വാറന്റോ|എന്ത് അധികാരത്തിൽ|\n## പ്രധാന ഭേദഗതികൾ\n|ഭേദഗതി|വിഷയം|\n|1 (1951)|ഒമ്പതാം പട്ടിക|\n|42 (1976)|ചെറുഭരണഘടന|\n|44 (1978)|സ്വത്തവകാശം മൗലികാവകാശമല്ലാതായി|\n|52 (1985)|കൂറുമാറ്റ നിരോധനം; പത്താം പട്ടിക|\n|61 (1988)|വോട്ടിങ് പ്രായം 18|\n|73, 74 (1992)|പഞ്ചായത്ത് രാജ്, നഗരപാലിക|\n|86 (2002)|വിദ്യാഭ്യാസ അവകാശം|\n|101 (2016)|ജി.എസ്.ടി.|\n|103 (2019)|സാമ്പത്തിക പിന്നാക്ക സംവരണം (10%)|\n|106 (2023)|വനിതാ സംവരണം|\n! അടിസ്ഥാന ഘടനാ സിദ്ധാന്തം: **കേശവാനന്ദ ഭാരതി കേസ്, 1973**. ഹർജിക്കാരൻ കാസർകോട്ടെ എടനീർ മഠാധിപതി.\n## അടിയന്തരാവസ്ഥ\n- ദേശീയ **352**; സംസ്ഥാന (രാഷ്ട്രപതി ഭരണം) **356**; സാമ്പത്തിക **360** (ഇതുവരെ പ്രഖ്യാപിച്ചിട്ടില്ല).\n## ലിസ്റ്റുകൾ (ഏഴാം പട്ടിക)\n- യൂണിയൻ: പ്രതിരോധം, വിദേശകാര്യം, റെയിൽവേ. സ്റ്റേറ്റ്: പൊലീസ്, കൃഷി, പൊതുജനാരോഗ്യം. കൺകറന്റ്: വിദ്യാഭ്യാസം, വനം, വിവാഹം.",
+   "quiz": [
+    {
+     "id": "study-p-constitution-1",
+     "cat": "study",
+     "q": "ഭരണഘടനാ നിർമാണസഭയുടെ സ്ഥിരം അധ്യക്ഷൻ?",
+     "options": [
+      "ഡോ. രാജേന്ദ്രപ്രസാദ്",
+      "ഡോ. ബി.ആർ. അംബേദ്കർ",
+      "ജവഹർലാൽ നെഹ്റു",
+      "സച്ചിദാനന്ദ സിൻഹ"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-p-constitution-2",
+     "cat": "study",
+     "q": "നിർദേശക തത്വങ്ങൾ എന്ന ആശയം സ്വീകരിച്ച രാജ്യം?",
+     "options": [
+      "അയർലൻഡ്",
+      "അമേരിക്ക",
+      "ഓസ്ട്രേലിയ",
+      "കാനഡ"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-p-constitution-3",
+     "cat": "study",
+     "q": "\"ചെറുഭരണഘടന\" എന്നറിയപ്പെടുന്ന ഭേദഗതി?",
+     "options": [
+      "42",
+      "44",
+      "52",
+      "73"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-p-constitution-4",
+     "cat": "study",
+     "q": "സാമ്പത്തിക അടിയന്തരാവസ്ഥ പ്രതിപാദിക്കുന്ന അനുച്ഛേദം?",
+     "options": [
+      "360",
+      "352",
+      "356",
+      "368"
+     ],
+     "answer": 0,
+     "explain": ""
+    }
+   ]
+  },
+  {
+   "id": "p-biology",
+   "levels": [
+    "plus2"
+   ],
+   "subject": "Biology",
+   "marks": {
+    "plus2": 5
+   },
+   "icon": "body",
+   "title": "ജീവശാസ്ത്രവും പൊതുജനാരോഗ്യവും",
+   "sub": "Body, health, crops, environment",
+   "body": "## മനുഷ്യശരീരം\n|ഗ്രന്ഥി|ഹോർമോൺ|കുറവോ കൂടുതലോ|\n|ആഗ്നേയഗ്രന്ഥി|ഇൻസുലിൻ|കുറഞ്ഞാൽ പ്രമേഹം|\n|തൈറോയ്ഡ്|തൈറോക്സിൻ|അയഡിൻ കുറഞ്ഞാൽ ഗോയിറ്റർ|\n|പിറ്റ്യൂട്ടറി|വളർച്ചാ ഹോർമോൺ|ഭീമാകാരത്വം, വാമനത്വം|\n|അഡ്രീനൽ|അഡ്രിനാലിൻ|അടിയന്തര ഹോർമോൺ|\n|പീനിയൽ|മെലടോണിൻ|ഉറക്കം|\n- മസ്തിഷ്കത്തിന്റെ ഏറ്റവും വലിയ ഭാഗം **സെറിബ്രം**; ശരീര തുലനനില **സെറിബെല്ലം**; ഹൃദയമിടിപ്പ്, ശ്വസനം **മെഡുല്ല ഒബ്ലാംഗേറ്റ**.\n- വൃക്കയുടെ അടിസ്ഥാന ഘടകം **നെഫ്രോൺ**; നാഡീവ്യവസ്ഥയുടേത് **ന്യൂറോൺ**.\n- കോശത്തിന്റെ ഊർജനിലയം **മൈറ്റോകോൺഡ്രിയ**; മാംസ്യ നിർമാണം **റൈബോസോം**; ആത്മഹത്യാ സഞ്ചികൾ **ലൈസോസോം**.\n- മനുഷ്യകോശത്തിൽ **46** ക്രോമസോമുകൾ (23 ജോഡി).\n## വിറ്റാമിനുകൾ: രാസനാമം\n|വിറ്റാമിൻ|രാസനാമം|കുറവുരോഗം|\n|A|റെറ്റിനോൾ|നിശാന്ധത|\n|B1|തയാമിൻ|ബെറിബെറി|\n|B3|നിയാസിൻ|പെല്ലഗ്ര|\n|B9|ഫോളിക് ആസിഡ്|മെഗലോബ്ലാസ്റ്റിക് അനീമിയ|\n|B12|സയനോകൊബാലമിൻ|പെർനീഷ്യസ് അനീമിയ|\n|C|അസ്കോർബിക് ആസിഡ്|സ്കർവി|\n|D|കാൽസിഫെറോൾ|കണ|\n|E|ടോക്കോഫെറോൾ|വന്ധ്യത|\n|K|ഫില്ലോക്വിനോൺ|രക്തം കട്ടപിടിക്കാൻ താമസം|\n## രോഗങ്ങൾ\n- **വൈറസ്**: ഡെങ്കി, പോളിയോ, പേവിഷബാധ, അഞ്ചാംപനി, നിപ, എയ്ഡ്സ്.\n- **ബാക്ടീരിയ**: ക്ഷയം, കുഷ്ഠം, കോളറ, ടൈഫോയ്ഡ്, എലിപ്പനി, ടെറ്റനസ്.\n- **ജീവിതശൈലീ രോഗങ്ങൾ**: പ്രമേഹം, അമിത രക്തസമ്മർദം, പൊണ്ണത്തടി, ഹൃദ്രോഗം.\n- എയ്ഡ്സ് നിർണയത്തിന് **ELISA**; സ്ഥിരീകരണത്തിന് **വെസ്റ്റേൺ ബ്ലോട്ട്**. ക്ഷയത്തിന് എതിരെ വാക്സിൻ **BCG**.\n- ഇന്ത്യയെ പോളിയോ വിമുക്തമായി പ്രഖ്യാപിച്ചത് **2014 മാർച്ച് 27**.\n## കേരളത്തിന്റെ ആരോഗ്യപ്രവർത്തനം\n- **ആർദ്രം മിഷൻ**: പ്രാഥമികാരോഗ്യ കേന്ദ്രങ്ങളെ കുടുംബാരോഗ്യ കേന്ദ്രങ്ങളാക്കൽ (2017).\n- **മൃതസഞ്ജീവനി**: മരണാനന്തര അവയവദാനം. **ഹൃദ്യം**: കുട്ടികളിലെ ഹൃദ്രോഗ ചികിത്സ. **ആരോഗ്യകിരണം**: 18 വയസ്സുവരെയുള്ളവർക്ക് സൗജന്യ ചികിത്സ.\n## കാർഷിക ഗവേഷണ കേന്ദ്രങ്ങൾ\n|സ്ഥാപനം|സ്ഥലം|\n|കേന്ദ്ര തോട്ടവിള ഗവേഷണ കേന്ദ്രം (CPCRI)|കാസർകോട്|\n|ഇന്ത്യൻ സുഗന്ധവിള ഗവേഷണ കേന്ദ്രം|കോഴിക്കോട്|\n|കേന്ദ്ര കിഴങ്ങുവിള ഗവേഷണ കേന്ദ്രം|ശ്രീകാര്യം, തിരുവനന്തപുരം|\n|റബ്ബർ ഗവേഷണ കേന്ദ്രം|കോട്ടയം|\n|ഏലം ഗവേഷണ കേന്ദ്രം|പാമ്പാടുംപാറ, ഇടുക്കി|\n|കേരള കാർഷിക സർവകലാശാല|മണ്ണുത്തി (വെള്ളാനിക്കര), തൃശൂർ|\n|കേരള വന ഗവേഷണ കേന്ദ്രം (KFRI)|പീച്ചി, തൃശൂർ|\n## പരിസ്ഥിതി\n- വനസംരക്ഷണ പ്രസ്ഥാനം **ചിപ്കോ** (ഉത്തരാഖണ്ഡ്, സുന്ദർലാൽ ബഹുഗുണ); കർണാടകത്തിൽ **അപ്പിക്കോ**.\n- ഓസോൺ സംരക്ഷണം **മോൺട്രിയൽ പ്രോട്ടോക്കോൾ** (1987); ഹരിതഗൃഹ വാതകങ്ങൾ **ക്യോട്ടോ പ്രോട്ടോക്കോൾ** (1997).\n! ഹരിതഗൃഹ വാതകങ്ങൾ: കാർബൺ ഡൈ ഓക്സൈഡ്, മീഥെയ്ൻ, നൈട്രസ് ഓക്സൈഡ്, നീരാവി, CFC.",
+   "quiz": [
+    {
+     "id": "study-p-biology-1",
+     "cat": "study",
+     "q": "ശരീരത്തിന്റെ തുലനനില പാലിക്കുന്ന മസ്തിഷ്ക ഭാഗം?",
+     "options": [
+      "സെറിബെല്ലം",
+      "സെറിബ്രം",
+      "മെഡുല്ല ഒബ്ലാംഗേറ്റ",
+      "ഹൈപ്പോതലാമസ്"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-p-biology-2",
+     "cat": "study",
+     "q": "വിറ്റാമിൻ C-യുടെ രാസനാമം?",
+     "options": [
+      "അസ്കോർബിക് ആസിഡ്",
+      "തയാമിൻ",
+      "റെറ്റിനോൾ",
+      "ഫോളിക് ആസിഡ്"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-p-biology-3",
+     "cat": "study",
+     "q": "കേന്ദ്ര കിഴങ്ങുവിള ഗവേഷണ കേന്ദ്രം എവിടെ?",
+     "options": [
+      "ശ്രീകാര്യം",
+      "കാസർകോട്",
+      "പീച്ചി",
+      "പാമ്പാടുംപാറ"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-p-biology-4",
+     "cat": "study",
+     "q": "മരണാനന്തര അവയവദാനവുമായി ബന്ധപ്പെട്ട കേരള പദ്ധതി?",
+     "options": [
+      "മൃതസഞ്ജീവനി",
+      "ഹൃദ്യം",
+      "ആർദ്രം",
+      "ആരോഗ്യകിരണം"
+     ],
+     "answer": 0,
+     "explain": ""
+    }
+   ]
+  },
+  {
+   "id": "p-arts",
+   "levels": [
+    "plus2"
+   ],
+   "subject": "Arts, Sports and Literature",
+   "marks": {
+    "plus2": 5
+   },
+   "icon": "arts",
+   "title": "കല, സാഹിത്യം, കായികം",
+   "sub": "Arts, literature and sports",
+   "body": "## കേരളീയ കലകൾ\n- **കഥകളി**: ആദിരൂപം രാമനാട്ടം; ഉപജ്ഞാതാവ് കൊട്ടാരക്കര തമ്പുരാൻ. വേഷങ്ങൾ: പച്ച, കത്തി, കരി, താടി, മിനുക്ക്.\n- **തുള്ളൽ**: ഉപജ്ഞാതാവ് **കുഞ്ചൻ നമ്പ്യാർ** (ഓട്ടൻ, ശീതങ്കൻ, പറയൻ).\n- **കൂടിയാട്ടം**: യുനെസ്കോ അംഗീകരിച്ച ആദ്യ ഇന്ത്യൻ കലാരൂപം (2001). **മുടിയേറ്റ്** 2010-ൽ.\n- **മോഹിനിയാട്ടം** ലാസ്യപ്രധാനം. **കേരള കലാമണ്ഡലം** സ്ഥാപിച്ചത് വള്ളത്തോൾ (1930), ചെറുതുരുത്തി.\n## മലയാള സാഹിത്യം\n|വിശേഷണം|വ്യക്തി|\n|മലയാള ഭാഷയുടെ പിതാവ്|എഴുത്തച്ഛൻ|\n|കേരള വാൽമീകി|വള്ളത്തോൾ|\n|കേരള കാളിദാസൻ|കേരളവർമ വലിയകോയിത്തമ്പുരാൻ|\n|കേരള പാണിനി|എ.ആർ. രാജരാജവർമ|\n|ബേപ്പൂർ സുൽത്താൻ|വൈക്കം മുഹമ്മദ് ബഷീർ|\n|കേരള മോപ്പസാങ്|തകഴി|\n- ആദ്യ ലക്ഷണമൊത്ത നോവൽ **ഇന്ദുലേഖ** (ഒ. ചന്തുമേനോൻ, 1889). ആദ്യ മഹാകാവ്യം **രാമചന്ദ്രവിലാസം**.\n- ആദ്യ മലയാള പത്രം **രാജ്യസമാചാരം** (1847, ഹെർമൻ ഗുണ്ടർട്ട്).\n- മലയാളത്തിന് ശ്രേഷ്ഠഭാഷാ പദവി **2013**.\n|ജ്ഞാനപീഠം നേടിയ മലയാളി|വർഷം|\n|ജി. ശങ്കരക്കുറുപ്പ് (ആദ്യ ജ്ഞാനപീഠം)|1965|\n|എസ്.കെ. പൊറ്റെക്കാട്ട്|1980|\n|തകഴി|1984|\n|എം.ടി. വാസുദേവൻ നായർ|1995|\n|ഒ.എൻ.വി. കുറുപ്പ്|2007|\n|അക്കിത്തം|2019|\n- കേരള സർക്കാരിന്റെ പരമോന്നത സാഹിത്യ പുരസ്കാരം **എഴുത്തച്ഛൻ പുരസ്കാരം**.\n## സിനിമ\n- ആദ്യ മലയാള സിനിമ **വിഗതകുമാരൻ** (ജെ.സി. ഡാനിയേൽ); ആദ്യ ശബ്ദചിത്രം **ബാലൻ** (1938).\n- രാഷ്ട്രപതിയുടെ സ്വർണമെഡൽ നേടിയ ആദ്യ മലയാള ചിത്രം **ചെമ്മീൻ** (1965).\n## കായികം\n|കപ്പ്|കായിക ഇനം|\n|സന്തോഷ് ട്രോഫി, ഡ്യൂറന്റ് കപ്പ്|ഫുട്ബോൾ|\n|രഞ്ജി, ദുലീപ് ട്രോഫി|ക്രിക്കറ്റ്|\n|തോമസ് കപ്പ്, യൂബർ കപ്പ്|ബാഡ്മിന്റൺ|\n|ഡേവിസ് കപ്പ്|ടെന്നിസ്|\n- ആധുനിക ഒളിമ്പിക്സ് **1896**, ഏഥൻസ്; പിതാവ് **പിയറി ഡി കുബർട്ടിൻ**. 5 വളയങ്ങൾ 5 വൻകരകൾ.\n- ഒളിമ്പിക് മെഡൽ നേടിയ ആദ്യ ഇന്ത്യൻ വനിത **കർണം മല്ലേശ്വരി** (2000). വ്യക്തിഗത സ്വർണം നേടിയ ആദ്യ ഇന്ത്യക്കാരൻ **അഭിനവ് ബിന്ദ്ര** (2008).\n- അത്‌ലറ്റിക്സിൽ സ്വർണം **നീരജ് ചോപ്ര** (ടോക്കിയോ).\n- ദേശീയ കായിക ദിനം **ഓഗസ്റ്റ് 29** (ധ്യാൻ ചന്ദിന്റെ ജന്മദിനം).\n! 2026: ഫിഫ ലോകകപ്പ് **സ്പെയിൻ**; ഏഷ്യൻ ഗെയിംസ് **ഐച്ചി-നഗോയ (ജപ്പാൻ)**, ഇന്ത്യ 85 മെഡലുമായി നാലാമത്.",
+   "quiz": [
+    {
+     "id": "study-p-arts-1",
+     "cat": "study",
+     "q": "ജ്ഞാനപീഠം നേടിയ ആദ്യ മലയാളി?",
+     "options": [
+      "ജി. ശങ്കരക്കുറുപ്പ്",
+      "തകഴി",
+      "എസ്.കെ. പൊറ്റെക്കാട്ട്",
+      "ഒ.എൻ.വി. കുറുപ്പ്"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-p-arts-2",
+     "cat": "study",
+     "q": "\"കേരള പാണിനി\" എന്നറിയപ്പെടുന്നത്?",
+     "options": [
+      "എ.ആർ. രാജരാജവർമ",
+      "വള്ളത്തോൾ",
+      "ഉള്ളൂർ",
+      "കേരളവർമ വലിയകോയിത്തമ്പുരാൻ"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-p-arts-3",
+     "cat": "study",
+     "q": "യൂബർ കപ്പ് ഏത് കളിയുമായി ബന്ധപ്പെട്ടതാണ്?",
+     "options": [
+      "ബാഡ്മിന്റൺ",
+      "ടെന്നിസ്",
+      "ഹോക്കി",
+      "ക്രിക്കറ്റ്"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-p-arts-4",
+     "cat": "study",
+     "q": "തുള്ളൽ പ്രസ്ഥാനത്തിന്റെ ഉപജ്ഞാതാവ്?",
+     "options": [
+      "കുഞ്ചൻ നമ്പ്യാർ",
+      "കൊട്ടാരക്കര തമ്പുരാൻ",
+      "ഉണ്ണായിവാര്യർ",
+      "ഇരയിമ്മൻ തമ്പി"
+     ],
+     "answer": 0,
+     "explain": ""
+    }
+   ]
+  },
+  {
+   "id": "t-kerala",
+   "levels": [
+    "tenth"
+   ],
+   "subject": "General Knowledge",
+   "marks": {
+    "tenth": 60
+   },
+   "icon": "kerala",
+   "title": "കേരളം: അടിസ്ഥാന വിവരങ്ങൾ",
+   "sub": "Kerala basics",
+   "body": "## രൂപീകരണം\n- കേരള സംസ്ഥാനം നിലവിൽ വന്നത് **1956 നവംബർ 1**.\n- തിരുവിതാംകൂറും കൊച്ചിയും ചേർന്ന് തിരു-കൊച്ചി ഉണ്ടായത് **1949 ജൂലൈ 1**.\n- ആദ്യ മുഖ്യമന്ത്രി **ഇ.എം.എസ്. നമ്പൂതിരിപ്പാട്** (1957 ഏപ്രിൽ 5). ആദ്യ ഗവർണർ **ബി. രാമകൃഷ്ണ റാവു**.\n- സമ്പൂർണ സാക്ഷരത പ്രഖ്യാപിച്ചത് **1991 ഏപ്രിൽ 18**.\n! ഇംഗ്ലീഷിലെ ഔദ്യോഗിക പേര് 2026-ൽ Kerala എന്നതിൽ നിന്ന് **Keralam** എന്നാക്കി. Kerala (Alteration of Name) Act, 2026 ആണ് നിയമം.\n## കണക്കുകൾ (2011 സെൻസസ്)\n|വിവരം|കണക്ക്|\n|വിസ്തീർണം|38,863 ച.കി.മീ.|\n|ജില്ലകൾ|14|\n|ജനസംഖ്യ|3.34 കോടി|\n|ജനസാന്ദ്രത|860|\n|സ്ത്രീപുരുഷ അനുപാതം|1084|\n|സാക്ഷരത|94%|\n## ജില്ലകൾ\n- ഏറ്റവും വലിയ ജില്ല **ഇടുക്കി**. 2023-ൽ അതിർത്തി മാറുന്നതിനു മുമ്പ് പാലക്കാട് ആയിരുന്നു; പഴയ ചോദ്യപേപ്പറുകളിൽ ഉത്തരം പാലക്കാട് എന്നു കാണാം.\n- ഏറ്റവും ചെറിയ ജില്ല **ആലപ്പുഴ**.\n- ജനസംഖ്യ കൂടുതൽ **മലപ്പുറം**, കുറവ് **വയനാട്**.\n- ജനസാന്ദ്രത കൂടുതൽ **തിരുവനന്തപുരം**, കുറവ് **ഇടുക്കി**.\n- കടൽത്തീരമില്ലാത്ത ജില്ലകൾ 5: പത്തനംതിട്ട, കോട്ടയം, ഇടുക്കി, പാലക്കാട്, വയനാട്.\n|രൂപീകരണ വർഷം|ജില്ല|\n|1957|ആലപ്പുഴ, പാലക്കാട്, കോഴിക്കോട്, കണ്ണൂർ|\n|1958|എറണാകുളം|\n|1969|മലപ്പുറം|\n|1972|ഇടുക്കി|\n|1980|വയനാട്|\n|1982|പത്തനംതിട്ട|\n|1984|കാസർകോട് (അവസാനം രൂപംകൊണ്ടത്)|\n## ഔദ്യോഗിക ചിഹ്നങ്ങൾ\n|ഇനം|പേര്|\n|പക്ഷി|മലമുഴക്കി വേഴാമ്പൽ|\n|മൃഗം|ആന|\n|പുഷ്പം|കണിക്കൊന്ന|\n|വൃക്ഷം|തെങ്ങ്|\n|മത്സ്യം|കരിമീൻ|\n|ഫലം|ചക്ക|\n|ശലഭം|ബുദ്ധമയൂരി|\n! ഏറ്റവും ഉയരമുള്ള കൊടുമുടി **ആനമുടി** (2695 മീ.), ഇടുക്കി ജില്ലയിൽ.",
+   "quiz": [
+    {
+     "id": "study-t-kerala-1",
+     "cat": "study",
+     "q": "കേരളത്തിൽ ഏറ്റവും അവസാനം രൂപംകൊണ്ട ജില്ല ഏത്?",
+     "options": [
+      "കാസർകോട്",
+      "പത്തനംതിട്ട",
+      "വയനാട്",
+      "ഇടുക്കി"
+     ],
+     "answer": 0,
+     "explain": "1984-ലാണ് കാസർകോട് ജില്ല രൂപംകൊണ്ടത്."
+    },
+    {
+     "id": "study-t-kerala-2",
+     "cat": "study",
+     "q": "കടൽത്തീരമില്ലാത്ത ജില്ല ഏത്?",
+     "options": [
+      "കോട്ടയം",
+      "കൊല്ലം",
+      "തൃശൂർ",
+      "കാസർകോട്"
+     ],
+     "answer": 0,
+     "explain": "പത്തനംതിട്ട, കോട്ടയം, ഇടുക്കി, പാലക്കാട്, വയനാട് എന്നിവയ്ക്ക് കടൽത്തീരമില്ല."
+    },
+    {
+     "id": "study-t-kerala-3",
+     "cat": "study",
+     "q": "കേരളത്തിന്റെ ഔദ്യോഗിക ഫലം ഏത്?",
+     "options": [
+      "ചക്ക",
+      "മാങ്ങ",
+      "വാഴപ്പഴം",
+      "തേങ്ങ"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-t-kerala-4",
+     "cat": "study",
+     "q": "2011 സെൻസസ് പ്രകാരം ജനസംഖ്യ ഏറ്റവും കൂടുതലുള്ള ജില്ല ഏത്?",
+     "options": [
+      "മലപ്പുറം",
+      "തിരുവനന്തപുരം",
+      "എറണാകുളം",
+      "തൃശൂർ"
+     ],
+     "answer": 0,
+     "explain": ""
+    }
+   ]
+  },
+  {
+   "id": "t-rivers",
+   "levels": [
+    "tenth"
+   ],
+   "subject": "General Knowledge",
+   "marks": {
+    "tenth": 60
+   },
+   "icon": "geography",
+   "title": "നദികൾ, കായലുകൾ, വൈദ്യുത പദ്ധതികൾ",
+   "sub": "Rivers, backwaters and power",
+   "body": "## നദികൾ\n- ആകെ **44** നദികൾ: 41 പടിഞ്ഞാറോട്ട്, 3 കിഴക്കോട്ട്.\n- കിഴക്കോട്ട് ഒഴുകുന്നവ: **കബനി, ഭവാനി, പാമ്പാർ**.\n- ഏറ്റവും നീളം കൂടിയത് **പെരിയാർ** (244 കി.മീ.). ഏറ്റവും ചെറുത് **മഞ്ചേശ്വരം പുഴ** (16 കി.മീ.).\n|നദി|ഓർക്കേണ്ടത്|\n|പെരിയാർ|244 കി.മീ.; \"കേരളത്തിന്റെ ജീവരേഖ\"|\n|ഭാരതപ്പുഴ|209 കി.മീ.; നിള എന്നും പേര്|\n|പമ്പ|176 കി.മീ.; ദക്ഷിണ ഭഗീരഥി|\n|ചാലിയാർ|169 കി.മീ.; ബേപ്പൂർ പുഴ|\n|നെയ്യാർ|തെക്കേ അറ്റത്തെ നദി|\n|കുന്തിപ്പുഴ|സൈലന്റ് വാലിയിലൂടെ ഒഴുകുന്നു|\n## കായലുകൾ\n- ഏറ്റവും വലിയ കായൽ **വേമ്പനാട്**. ആലപ്പുഴ, കോട്ടയം, എറണാകുളം ജില്ലകളിൽ വ്യാപിച്ചുകിടക്കുന്നു.\n- ഏറ്റവും വലിയ ശുദ്ധജല തടാകം **ശാസ്താംകോട്ട** (കൊല്ലം).\n- ഇന്ത്യയുടെ ഭൂപടത്തിന്റെ ആകൃതിയുള്ള തടാകം **പൂക്കോട്** (വയനാട്).\n- നെഹ്റു ട്രോഫി വള്ളംകളി നടക്കുന്നത് **പുന്നമടക്കായലിൽ**.\n- വേമ്പനാട്ടിൽ ഉപ്പുവെള്ളം കയറുന്നത് തടയാനാണ് **തണ്ണീർമുക്കം ബണ്ട്**.\n! റാംസർ പട്ടികയിലുള്ള മൂന്ന് തണ്ണീർത്തടങ്ങൾ: **വേമ്പനാട്, അഷ്ടമുടി, ശാസ്താംകോട്ട** (2002).\n## വൈദ്യുത പദ്ധതികൾ\n- ആദ്യ ജലവൈദ്യുത പദ്ധതി **പള്ളിവാസൽ** (1940), മുതിരപ്പുഴയിൽ.\n- ഏറ്റവും വലിയ ജലവൈദ്യുത പദ്ധതി **ഇടുക്കി** (1976), പെരിയാറിൽ. സഹായിച്ച രാജ്യം **കാനഡ**.\n- ഇടുക്കി ഒരു **കമാന (arch) അണക്കെട്ടാണ്**; കുറവൻ, കുറത്തി മലകൾക്കിടയിൽ.\n- **ശബരിഗിരി** പദ്ധതി പത്തനംതിട്ടയിൽ, പമ്പാ നദീതടത്തിൽ.\n- **ബാണാസുര സാഗർ** (വയനാട്): ഇന്ത്യയിലെ ഏറ്റവും വലിയ മണ്ണ് അണക്കെട്ട്.\n- മുല്ലപ്പെരിയാർ അണക്കെട്ട് പൂർത്തിയായത് **1895**.\n- കാറ്റാടി നിലയം: **കഞ്ചിക്കോട്** (പാലക്കാട്). താപനിലയം: **കായംകുളം**. ഡീസൽ നിലയം: **ബ്രഹ്മപുരം**.\n- പൂർണമായി സൗരോർജത്തിൽ പ്രവർത്തിക്കുന്ന ലോകത്തെ ആദ്യ വിമാനത്താവളം **കൊച്ചി** (2015).\n## വെള്ളച്ചാട്ടങ്ങൾ\n|വെള്ളച്ചാട്ടം|ജില്ല|\n|അതിരപ്പിള്ളി|തൃശൂർ|\n|പാലരുവി|കൊല്ലം|\n|തുഷാരഗിരി|കോഴിക്കോട്|\n|സൂചിപ്പാറ|വയനാട്|",
+   "quiz": [
+    {
+     "id": "study-t-rivers-1",
+     "cat": "study",
+     "q": "കിഴക്കോട്ട് ഒഴുകുന്ന നദി ഏത്?",
+     "options": [
+      "കബനി",
+      "ചാലിയാർ",
+      "പമ്പ",
+      "നെയ്യാർ"
+     ],
+     "answer": 0,
+     "explain": "കബനി, ഭവാനി, പാമ്പാർ എന്നിവയാണ് കിഴക്കോട്ട് ഒഴുകുന്ന നദികൾ."
+    },
+    {
+     "id": "study-t-rivers-2",
+     "cat": "study",
+     "q": "കേരളത്തിലെ ആദ്യ ജലവൈദ്യുത പദ്ധതി ഏത്?",
+     "options": [
+      "പള്ളിവാസൽ",
+      "ഇടുക്കി",
+      "ശബരിഗിരി",
+      "കുറ്റ്യാടി"
+     ],
+     "answer": 0,
+     "explain": "1940-ൽ മുതിരപ്പുഴയിലാണ് പള്ളിവാസൽ പദ്ധതി തുടങ്ങിയത്."
+    },
+    {
+     "id": "study-t-rivers-3",
+     "cat": "study",
+     "q": "കേരളത്തിലെ ഏറ്റവും വലിയ ശുദ്ധജല തടാകം ഏത്?",
+     "options": [
+      "ശാസ്താംകോട്ട",
+      "വെള്ളായണി",
+      "പൂക്കോട്",
+      "അഷ്ടമുടി"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-t-rivers-4",
+     "cat": "study",
+     "q": "ഇടുക്കി പദ്ധതിയുമായി സഹകരിച്ച രാജ്യം ഏത്?",
+     "options": [
+      "കാനഡ",
+      "റഷ്യ",
+      "ജർമനി",
+      "ബ്രിട്ടൻ"
+     ],
+     "answer": 0,
+     "explain": ""
+    }
+   ]
+  },
+  {
+   "id": "t-wildlife",
+   "levels": [
+    "tenth"
+   ],
+   "subject": "General Knowledge",
+   "marks": {
+    "tenth": 60
+   },
+   "icon": "kerala",
+   "title": "വന്യജീവി സങ്കേതങ്ങളും ദേശീയോദ്യാനങ്ങളും",
+   "sub": "Sanctuaries and national parks",
+   "body": "## ദേശീയോദ്യാനങ്ങൾ\n|ദേശീയോദ്യാനം|ജില്ല|ഓർക്കേണ്ടത്|\n|ഇരവികുളം|ഇടുക്കി|കേരളത്തിലെ ആദ്യത്തേത് (1978); വരയാട്|\n|സൈലന്റ് വാലി|പാലക്കാട്|സിംഹവാലൻ കുരങ്ങ്; കുന്തിപ്പുഴ|\n|ആനമുടി ചോല|ഇടുക്കി|2003|\n|മതികെട്ടാൻ ചോല|ഇടുക്കി|2003|\n|പാമ്പാടും ചോല|ഇടുക്കി|ഏറ്റവും ചെറുത്|\n! സൈലന്റ് വാലി ഒഴികെ ഈ ദേശീയോദ്യാനങ്ങളെല്ലാം **ഇടുക്കി** ജില്ലയിലാണ്.\n## പ്രധാന വന്യജീവി സങ്കേതങ്ങൾ\n|സങ്കേതം|ജില്ല|\n|പെരിയാർ (തേക്കടി)|ഇടുക്കി|\n|നെയ്യാർ, പേപ്പാറ|തിരുവനന്തപുരം|\n|ചെന്തുരുണി|കൊല്ലം|\n|ചിന്നാർ|ഇടുക്കി|\n|പീച്ചി-വാഴാനി, ചിമ്മിനി|തൃശൂർ|\n|പറമ്പിക്കുളം|പാലക്കാട്|\n|വയനാട് (മുത്തങ്ങ)|വയനാട്|\n|ആറളം, കൊട്ടിയൂർ|കണ്ണൂർ|\n|മലബാർ|കോഴിക്കോട്|\n|കരിമ്പുഴ|മലപ്പുറം|\n- ഏറ്റവും പഴയതും വലുതുമായ സങ്കേതം **പെരിയാർ**. 1934-ൽ നെല്ലിക്കാംപെട്ടി എന്ന പേരിൽ തുടങ്ങി.\n- **ചെന്തുരുണി** ഒരു മരത്തിന്റെ പേരിൽ അറിയപ്പെടുന്ന സങ്കേതമാണ്.\n- **ചിന്നാർ** മഴനിഴൽ പ്രദേശത്താണ്; നക്ഷത്ര ആമയ്ക്ക് പ്രസിദ്ധം.\n- **കുറിഞ്ഞിമല** സങ്കേതം നീലക്കുറിഞ്ഞിയെ സംരക്ഷിക്കുന്നു. നീലക്കുറിഞ്ഞി പൂക്കുന്നത് 12 വർഷത്തിലൊരിക്കൽ.\n## പക്ഷിസങ്കേതങ്ങൾ\n- **തട്ടേക്കാട്** (എറണാകുളം): കേരളത്തിലെ ആദ്യ പക്ഷിസങ്കേതം. സാലിം അലിയുടെ പേരിൽ അറിയപ്പെടുന്നു.\n- **മംഗളവനം** (കൊച്ചി നഗരത്തിൽ).\n- **ചൂലന്നൂർ** (പാലക്കാട്): മയിലുകൾക്കുള്ള സങ്കേതം.\n- **കടലുണ്ടി-വള്ളിക്കുന്ന്**: കേരളത്തിലെ ആദ്യ കമ്യൂണിറ്റി റിസർവ്.\n## കടുവാ സങ്കേതങ്ങളും ജൈവമണ്ഡലങ്ങളും\n- കടുവാ സങ്കേതങ്ങൾ രണ്ട്: **പെരിയാർ** (1978), **പറമ്പിക്കുളം** (2010).\n- ജൈവമണ്ഡലങ്ങൾ രണ്ട്: **നീലഗിരി** (1986, ഇന്ത്യയിലെ ആദ്യത്തേത്), **അഗസ്ത്യമല** (2001).",
+   "quiz": [
+    {
+     "id": "study-t-wildlife-1",
+     "cat": "study",
+     "q": "കേരളത്തിലെ ആദ്യ ദേശീയോദ്യാനം ഏത്?",
+     "options": [
+      "ഇരവികുളം",
+      "സൈലന്റ് വാലി",
+      "മതികെട്ടാൻ ചോല",
+      "പാമ്പാടും ചോല"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-t-wildlife-2",
+     "cat": "study",
+     "q": "സൈലന്റ് വാലി ഏത് ജില്ലയിലാണ്?",
+     "options": [
+      "പാലക്കാട്",
+      "ഇടുക്കി",
+      "വയനാട്",
+      "തൃശൂർ"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-t-wildlife-3",
+     "cat": "study",
+     "q": "സാലിം അലിയുടെ പേരിലുള്ള പക്ഷിസങ്കേതം ഏത്?",
+     "options": [
+      "തട്ടേക്കാട്",
+      "മംഗളവനം",
+      "ചൂലന്നൂർ",
+      "കുമരകം"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-t-wildlife-4",
+     "cat": "study",
+     "q": "മയിലുകളുടെ സംരക്ഷണത്തിനുള്ള സങ്കേതം ഏത്?",
+     "options": [
+      "ചൂലന്നൂർ",
+      "ആറളം",
+      "ചിന്നാർ",
+      "പേപ്പാറ"
+     ],
+     "answer": 0,
+     "explain": ""
+    }
+   ]
+  },
+  {
+   "id": "t-reformers",
+   "levels": [
+    "tenth"
+   ],
+   "subject": "General Knowledge",
+   "marks": {
+    "tenth": 60
+   },
+   "icon": "history",
+   "title": "നവോത്ഥാന നായകർ",
+   "sub": "Reformers of Kerala",
+   "body": "## ശ്രീനാരായണ ഗുരു (1856–1928)\n- ജനനം **ചെമ്പഴന്തി**; സമാധി **ശിവഗിരി**.\n- **1888**-ൽ അരുവിപ്പുറത്ത് ശിവപ്രതിഷ്ഠ നടത്തി.\n- **1903**-ൽ എസ്.എൻ.ഡി.പി. യോഗം. ആദ്യ സെക്രട്ടറി **കുമാരനാശാൻ**.\n- **1924**-ൽ ആലുവയിൽ സർവമത സമ്മേളനം.\n- കൃതികൾ: ആത്മോപദേശശതകം, ദൈവദശകം, ദർശനമാല, ജാതിനിർണയം.\n! \"ഒരു ജാതി, ഒരു മതം, ഒരു ദൈവം മനുഷ്യന്\" എന്ന വരി **ജാതിനിർണയത്തിലേതാണ്**.\n## ചട്ടമ്പിസ്വാമികൾ (1853–1924)\n- യഥാർഥ പേര് **അയ്യപ്പൻ**; കുഞ്ഞൻപിള്ള എന്ന് വിളിച്ചിരുന്നു. സമാധി **പന്മന**.\n- കൃതികൾ: പ്രാചീന മലയാളം, വേദാധികാര നിരൂപണം, ക്രിസ്തുമതച്ഛേദനം.\n## അയ്യങ്കാളി (1863–1941)\n- ജനനം **വെങ്ങാനൂർ**.\n- **1893**-ൽ വില്ലുവണ്ടി യാത്ര; **1907**-ൽ സാധുജന പരിപാലന സംഘം.\n- **1915**-ൽ കല്ലുമാല സമരം (പെരിനാട്).\n- അധഃസ്ഥിത വിഭാഗത്തിൽ നിന്ന് ശ്രീമൂലം പ്രജാസഭയിലെത്തിയ ആദ്യ അംഗം.\n## പണ്ഡിറ്റ് കറുപ്പൻ (1885–1938)\n- ജനനം **ചേരാനല്ലൂർ**. പ്രധാന കൃതി **ജാതിക്കുമ്മി**.\n- **1913**-ലെ കായൽ സമ്മേളനം; അരയസമാജം. \"കേരള ലിങ്കൺ\" എന്ന് അറിയപ്പെടുന്നു.\n## വി.ടി. ഭട്ടതിരിപ്പാട് (1896–1982)\n- നാടകം **അടുക്കളയിൽ നിന്ന് അരങ്ങത്തേക്ക്** (1929).\n- ആത്മകഥ **കണ്ണീരും കിനാവും**.\n- യോഗക്ഷേമ സഭയിലൂടെ നമ്പൂതിരി സമുദായ പരിഷ്കരണം; വിധവാ വിവാഹത്തെ പ്രോത്സാഹിപ്പിച്ചു.\n## പൊയ്കയിൽ കുമാരഗുരുദേവൻ (1879–1939)\n- പൊയ്കയിൽ യോഹന്നാൻ എന്നും അറിയപ്പെടുന്നു.\n- **പ്രത്യക്ഷ രക്ഷാ ദൈവസഭ** (PRDS) സ്ഥാപിച്ചു; ആസ്ഥാനം **ഇരവിപേരൂർ**.\n## മന്നത്ത് പത്മനാഭൻ (1878–1970)\n- ജനനം **പെരുന്ന**. **1914 ഒക്ടോബർ 31**-ന് എൻ.എസ്.എസ്. സ്ഥാപിച്ചു.\n- വൈക്കം സത്യഗ്രഹത്തെ പിന്തുണച്ച് **സവർണ ജാഥ** (1924) നയിച്ചു.\n- 1959-ലെ വിമോചന സമരത്തിന് നേതൃത്വം നൽകി.\n## മറ്റുള്ളവർ\n|വ്യക്തി|സംഘടന / സംഭാവന|\n|വൈകുണ്ഠസ്വാമികൾ|സമത്വ സമാജം (1836)|\n|വാഗ്ഭടാനന്ദൻ|ആത്മവിദ്യാ സംഘം|\n|സഹോദരൻ അയ്യപ്പൻ|മിശ്രഭോജനം (ചെറായി, 1917)|\n|ബ്രഹ്മാനന്ദ ശിവയോഗി|ആനന്ദ മഹാസഭ|\n|ഡോ. പൽപ്പു|ഈഴവ മെമ്മോറിയൽ (1896)|\n|വക്കം മൗലവി|സ്വദേശാഭിമാനി പത്രം (1905)|",
+   "quiz": [
+    {
+     "id": "study-t-reformers-1",
+     "cat": "study",
+     "q": "എസ്.എൻ.ഡി.പി. യോഗത്തിന്റെ ആദ്യ സെക്രട്ടറി ആര്?",
+     "options": [
+      "കുമാരനാശാൻ",
+      "ഡോ. പൽപ്പു",
+      "ടി.കെ. മാധവൻ",
+      "സഹോദരൻ അയ്യപ്പൻ"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-t-reformers-2",
+     "cat": "study",
+     "q": "\"ജാതിക്കുമ്മി\" എഴുതിയത് ആര്?",
+     "options": [
+      "പണ്ഡിറ്റ് കറുപ്പൻ",
+      "അയ്യങ്കാളി",
+      "വാഗ്ഭടാനന്ദൻ",
+      "ചട്ടമ്പിസ്വാമികൾ"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-t-reformers-3",
+     "cat": "study",
+     "q": "വില്ലുവണ്ടി യാത്ര നടത്തിയ നവോത്ഥാന നായകൻ ആര്?",
+     "options": [
+      "അയ്യങ്കാളി",
+      "കുമാരഗുരുദേവൻ",
+      "മന്നത്ത് പത്മനാഭൻ",
+      "വൈകുണ്ഠസ്വാമികൾ"
+     ],
+     "answer": 0,
+     "explain": "1893-ലായിരുന്നു പൊതുവഴിയിലൂടെയുള്ള വില്ലുവണ്ടി യാത്ര."
+    },
+    {
+     "id": "study-t-reformers-4",
+     "cat": "study",
+     "q": "\"കണ്ണീരും കിനാവും\" ആരുടെ ആത്മകഥയാണ്?",
+     "options": [
+      "വി.ടി. ഭട്ടതിരിപ്പാട്",
+      "മന്നത്ത് പത്മനാഭൻ",
+      "കെ. കേളപ്പൻ",
+      "സി. കേശവൻ"
+     ],
+     "answer": 0,
+     "explain": ""
+    }
+   ]
+  },
+  {
+   "id": "t-kerala-freedom",
+   "levels": [
+    "tenth"
+   ],
+   "subject": "General Knowledge",
+   "marks": {
+    "tenth": 60
+   },
+   "icon": "history",
+   "title": "കേരളത്തിലെ സ്വാതന്ത്ര്യസമരം",
+   "sub": "Freedom struggle in Kerala",
+   "body": "## ആദ്യകാല ചെറുത്തുനിൽപ്പുകൾ\n|വർഷം|സംഭവം|\n|1721|ആറ്റിങ്ങൽ കലാപം: ബ്രിട്ടീഷുകാർക്കെതിരെ കേരളത്തിലെ ആദ്യ സംഘടിത കലാപം|\n|1793–1805|പഴശ്ശി സമരങ്ങൾ|\n|1809|വേലുത്തമ്പി ദളവയുടെ കുണ്ടറ വിളംബരം|\n|1812|കുറിച്യ കലാപം|\n- പഴശ്ശിരാജ വീരമൃത്യു വരിച്ചത് **1805 നവംബർ 30**.\n- കുറിച്യ കലാപത്തിന്റെ നേതാവ് **രാമൻ നമ്പി**.\n## അവകാശ സമരങ്ങൾ\n- **മലയാളി മെമ്മോറിയൽ (1891)**: സർക്കാർ ജോലികളിൽ തിരുവിതാംകൂറുകാർക്ക് അവസരം തേടി ശ്രീമൂലം തിരുനാളിന് നൽകിയ നിവേദനം.\n- **നിവർത്തന പ്രക്ഷോഭം (1932)**: നിയമസഭയിൽ ജനസംഖ്യാനുപാതിക പ്രാതിനിധ്യത്തിന്.\n- **വൈക്കം സത്യഗ്രഹം (1924–25)**: ക്ഷേത്രത്തിനു ചുറ്റുമുള്ള വഴിയിൽ നടക്കാനുള്ള അവകാശം. പ്രധാന നേതാവ് **ടി.കെ. മാധവൻ**.\n- **ഗുരുവായൂർ സത്യഗ്രഹം (1931)**: നേതാവ് **കെ. കേളപ്പൻ**; വളണ്ടിയർ ക്യാപ്റ്റൻ **എ.കെ. ഗോപാലൻ**.\n! ക്ഷേത്രപ്രവേശന വിളംബരം: **1936 നവംബർ 12**, ശ്രീചിത്തിര തിരുനാൾ ബാലരാമവർമ.\n## ദേശീയ പ്രസ്ഥാനം കേരളത്തിൽ\n- ഗാന്ധിജി ആദ്യമായി കേരളത്തിലെത്തിയത് **1920**-ൽ, കോഴിക്കോട്ട്.\n- **1921**: മലബാർ കലാപം; അതേ വർഷം നവംബറിൽ **വാഗൺ ട്രാജഡി**.\n- **1930**: ഉപ്പുസത്യഗ്രഹം പയ്യന്നൂരിൽ. നേതാവ് **കെ. കേളപ്പൻ** (കേരള ഗാന്ധി).\n- **1942**: ക്വിറ്റ് ഇന്ത്യാ സമരകാലത്തെ **കീഴരിയൂർ ബോംബ് കേസ്**.\n## തൊഴിലാളി, കർഷക സമരങ്ങൾ\n- **കയ്യൂർ സമരം** 1941 (കാസർകോട്).\n- **പുന്നപ്ര-വയലാർ സമരം** 1946 (ആലപ്പുഴ); ദിവാൻ സി.പി. രാമസ്വാമി അയ്യർക്കെതിരെ.\n## പത്രങ്ങൾ\n- **സ്വദേശാഭിമാനി** പത്രാധിപർ കെ. രാമകൃഷ്ണപിള്ളയെ നാടുകടത്തിയത് **1910**.\n- **മാതൃഭൂമി** 1923; **അൽ അമീൻ** 1924 (മുഹമ്മദ് അബ്ദുറഹ്മാൻ സാഹിബ്).",
+   "quiz": [
+    {
+     "id": "study-t-kerala-freedom-1",
+     "cat": "study",
+     "q": "കുണ്ടറ വിളംബരം നടത്തിയത് ആര്?",
+     "options": [
+      "വേലുത്തമ്പി ദളവ",
+      "പഴശ്ശിരാജ",
+      "പാലിയത്തച്ചൻ",
+      "രാജാ കേശവദാസ്"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-t-kerala-freedom-2",
+     "cat": "study",
+     "q": "ഗുരുവായൂർ സത്യഗ്രഹത്തിന്റെ വളണ്ടിയർ ക്യാപ്റ്റൻ ആര്?",
+     "options": [
+      "എ.കെ. ഗോപാലൻ",
+      "കെ. കേളപ്പൻ",
+      "പി. കൃഷ്ണപിള്ള",
+      "ടി.കെ. മാധവൻ"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-t-kerala-freedom-3",
+     "cat": "study",
+     "q": "ക്ഷേത്രപ്രവേശന വിളംബരം നടന്ന വർഷം?",
+     "options": [
+      "1936",
+      "1924",
+      "1931",
+      "1947"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-t-kerala-freedom-4",
+     "cat": "study",
+     "q": "കേരളത്തിൽ ഉപ്പുസത്യഗ്രഹത്തിന്റെ പ്രധാന വേദി ഏത്?",
+     "options": [
+      "പയ്യന്നൂർ",
+      "വൈക്കം",
+      "ഗുരുവായൂർ",
+      "കയ്യൂർ"
+     ],
+     "answer": 0,
+     "explain": ""
+    }
+   ]
+  },
+  {
+   "id": "t-india-freedom",
+   "levels": [
+    "tenth"
+   ],
+   "subject": "General Knowledge",
+   "marks": {
+    "tenth": 60
+   },
+   "icon": "history",
+   "title": "ഇന്ത്യൻ സ്വാതന്ത്ര്യസമരം",
+   "sub": "Indian freedom movement",
+   "body": "## 1857 മുതൽ 1915 വരെ\n- **1857**-ലെ കലാപം തുടങ്ങിയത് **മീററ്റിൽ** (മേയ് 10). കലാപകാരികൾ ഡൽഹിയിൽ ബഹദൂർഷാ സഫറിനെ ചക്രവർത്തിയാക്കി.\n- **1885**: ഇന്ത്യൻ നാഷണൽ കോൺഗ്രസ്. സ്ഥാപകൻ **എ.ഒ. ഹ്യൂം**; ആദ്യ അധ്യക്ഷൻ **ഡബ്ല്യു.സി. ബാനർജി**.\n- **1905**: ബംഗാൾ വിഭജനം (കഴ്സൺ പ്രഭു); തുടർന്ന് സ്വദേശി പ്രസ്ഥാനം. 1911-ൽ വിഭജനം റദ്ദാക്കി.\n- **1906**: മുസ്ലിം ലീഗ്, ധാക്ക.\n- **1915 ജനുവരി 9**: ഗാന്ധിജി ദക്ഷിണാഫ്രിക്കയിൽ നിന്ന് മടങ്ങിയെത്തി.\n## ഗാന്ധിയൻ കാലഘട്ടം\n|വർഷം|സംഭവം|\n|1917|ചമ്പാരൻ സത്യഗ്രഹം (നീലം കർഷകർ, ബിഹാർ)|\n|1918|ഖേഡ, അഹമ്മദാബാദ് സമരങ്ങൾ|\n|1919|റൗലറ്റ് നിയമം; ജാലിയൻ വാലാബാഗ് (ഏപ്രിൽ 13)|\n|1920|നിസ്സഹകരണ പ്രസ്ഥാനം|\n|1922|ചൗരിചൗരാ സംഭവം; നിസ്സഹകരണം നിർത്തിവെച്ചു|\n|1928|സൈമൺ കമ്മിഷൻ ഇന്ത്യയിൽ|\n|1929|ലാഹോർ സമ്മേളനം: പൂർണ സ്വരാജ്|\n|1930|ദണ്ഡി യാത്ര (മാർച്ച് 12 – ഏപ്രിൽ 6)|\n|1931|ഗാന്ധി-ഇർവിൻ ഉടമ്പടി|\n|1942|ക്വിറ്റ് ഇന്ത്യ (ഓഗസ്റ്റ് 8)|\n|1947|സ്വാതന്ത്ര്യം (ഓഗസ്റ്റ് 15)|\n! ക്വിറ്റ് ഇന്ത്യാ സമരത്തിന്റെ മുദ്രാവാക്യം: **പ്രവർത്തിക്കുക അല്ലെങ്കിൽ മരിക്കുക** (Do or Die).\n## ആര് പറഞ്ഞു?\n|വാക്കുകൾ|വ്യക്തി|\n|സ്വരാജ്യം എന്റെ ജന്മാവകാശമാണ്|ബാലഗംഗാധര തിലകൻ|\n|എനിക്ക് രക്തം തരൂ, ഞാൻ സ്വാതന്ത്ര്യം തരാം|സുഭാഷ് ചന്ദ്രബോസ്|\n|ജയ് ജവാൻ ജയ് കിസാൻ|ലാൽ ബഹാദൂർ ശാസ്ത്രി|\n## സ്വാതന്ത്ര്യത്തിനു ശേഷം\n- നാട്ടുരാജ്യങ്ങളെ ഇന്ത്യൻ യൂണിയനിൽ ചേർത്തത് **സർദാർ പട്ടേലും വി.പി. മേനോനും**.\n- ഭാഷാടിസ്ഥാനത്തിൽ രൂപീകരിച്ച ആദ്യ സംസ്ഥാനം **ആന്ധ്ര** (1953).\n- സംസ്ഥാന പുനഃസംഘടനാ കമ്മിഷൻ അധ്യക്ഷൻ **ഫസൽ അലി**; അംഗമായ മലയാളി **കെ.എം. പണിക്കർ**. നിയമം **1956**.",
+   "quiz": [
+    {
+     "id": "study-t-india-freedom-1",
+     "cat": "study",
+     "q": "ഇന്ത്യൻ നാഷണൽ കോൺഗ്രസിന്റെ ആദ്യ അധ്യക്ഷൻ ആര്?",
+     "options": [
+      "ഡബ്ല്യു.സി. ബാനർജി",
+      "എ.ഒ. ഹ്യൂം",
+      "ദാദാഭായ് നവറോജി",
+      "ഗോപാലകൃഷ്ണ ഗോഖലെ"
+     ],
+     "answer": 0,
+     "explain": "എ.ഒ. ഹ്യൂം സ്ഥാപകനാണ്; ആദ്യ അധ്യക്ഷൻ ഡബ്ല്യു.സി. ബാനർജി."
+    },
+    {
+     "id": "study-t-india-freedom-2",
+     "cat": "study",
+     "q": "ഗാന്ധിജി ഇന്ത്യയിൽ നടത്തിയ ആദ്യ സത്യഗ്രഹം ഏത്?",
+     "options": [
+      "ചമ്പാരൻ",
+      "ഖേഡ",
+      "ബർദോളി",
+      "ദണ്ഡി"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-t-india-freedom-3",
+     "cat": "study",
+     "q": "നിസ്സഹകരണ പ്രസ്ഥാനം നിർത്തിവെക്കാൻ കാരണമായ സംഭവം?",
+     "options": [
+      "ചൗരിചൗരാ സംഭവം",
+      "ജാലിയൻ വാലാബാഗ്",
+      "സൈമൺ കമ്മിഷൻ",
+      "ബംഗാൾ വിഭജനം"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-t-india-freedom-4",
+     "cat": "study",
+     "q": "ഭാഷാടിസ്ഥാനത്തിൽ രൂപംകൊണ്ട ആദ്യ സംസ്ഥാനം ഏത്?",
+     "options": [
+      "ആന്ധ്ര",
+      "കേരളം",
+      "കർണാടക",
+      "തമിഴ്നാട്"
+     ],
+     "answer": 0,
+     "explain": ""
+    }
+   ]
+  },
+  {
+   "id": "t-india-geo",
+   "levels": [
+    "tenth"
+   ],
+   "subject": "General Knowledge",
+   "marks": {
+    "tenth": 60
+   },
+   "icon": "geography",
+   "title": "ഇന്ത്യയുടെ ഭൂമിശാസ്ത്രം",
+   "sub": "Geography of India",
+   "body": "## സ്ഥാനവും അതിർത്തിയും\n- വിസ്തീർണത്തിൽ ലോകത്ത് **ഏഴാം** സ്ഥാനം (ഏകദേശം 32.87 ലക്ഷം ച.കി.മീ.).\n- **28** സംസ്ഥാനങ്ങൾ, **8** കേന്ദ്രഭരണ പ്രദേശങ്ങൾ.\n- മാനക രേഖാംശം **82½° കിഴക്ക്**; ഗ്രീനിച്ച് സമയത്തേക്കാൾ **5½ മണിക്കൂർ** മുന്നിൽ.\n- കരയതിർത്തി പങ്കിടുന്ന രാജ്യങ്ങൾ **7**. കൂടുതൽ **ബംഗ്ലാദേശുമായി**, കുറവ് **അഫ്ഗാനിസ്ഥാനുമായി**.\n|അതിർത്തി|രാജ്യങ്ങൾ|\n|റാഡ്ക്ലിഫ് രേഖ|ഇന്ത്യ – പാകിസ്ഥാൻ|\n|മക്മഹോൻ രേഖ|ഇന്ത്യ – ചൈന|\n|പാക് കടലിടുക്ക്|ഇന്ത്യ – ശ്രീലങ്ക|\n## പർവതങ്ങൾ\n- ഹിമാലയത്തിന്റെ മൂന്ന് നിരകൾ: **ഹിമാദ്രി, ഹിമാചൽ, സിവാലിക്**.\n- ഇന്ത്യയിലെ ഏറ്റവും ഉയരമുള്ള കൊടുമുടി **ഗോഡ്വിൻ ഓസ്റ്റിൻ (K2)**; ഇത് പാക് അധീന കശ്മീരിലാണ്. രണ്ടാമത് **കാഞ്ചൻജംഗ**.\n- ഏറ്റവും പഴക്കമുള്ള മടക്കുപർവതം **ആരവല്ലി**.\n## നദികൾ\n- ഇന്ത്യയിലെ ഏറ്റവും നീളം കൂടിയ നദി **ഗംഗ** (2525 കി.മീ.).\n- ഉപദ്വീപിലെ ഏറ്റവും നീളം കൂടിയ നദി **ഗോദാവരി** (ദക്ഷിണ ഗംഗ).\n- പടിഞ്ഞാറോട്ട് ഒഴുകുന്ന പ്രധാന ഉപദ്വീപീയ നദികൾ: **നർമദ, താപ്തി**.\n- ബ്രഹ്മപുത്ര ടിബറ്റിൽ **സാങ്പോ**, ബംഗ്ലാദേശിൽ **ജമുന**.\n## മണ്ണും കൃഷിയും\n- **എക്കൽ മണ്ണ്**: നെല്ല്, ഗോതമ്പ്. ഏറ്റവും വ്യാപകമായ മണ്ണ്.\n- **കറുത്ത മണ്ണ് (റിഗർ)**: പരുത്തി.\n- **ലാറ്ററൈറ്റ്**: തേയില, കാപ്പി, കശുവണ്ടി.\n- ഖാരിഫ് വിളകൾ: നെല്ല്, ചോളം, പരുത്തി (ജൂൺ–നവംബർ). റാബി: ഗോതമ്പ്, കടുക്, പയർ (നവംബർ–മാർച്ച്).\n## ഊർജം, വ്യവസായം, ഗതാഗതം\n- ആദ്യ ആണവനിലയം **താരാപൂർ** (1969, മഹാരാഷ്ട്ര).\n- ആദ്യ എണ്ണക്കിണർ **ദിഗ്ബോയ്** (അസം). ഏറ്റവും വലിയ എണ്ണപ്പാടം **മുംബൈ ഹൈ**.\n|ഉരുക്കുശാല|സഹായിച്ച രാജ്യം|\n|ഭിലായ്|സോവിയറ്റ് യൂണിയൻ|\n|റൂർക്കേല|ജർമനി|\n|ദുർഗാപൂർ|ബ്രിട്ടൻ|\n|ബൊക്കാറോ|സോവിയറ്റ് യൂണിയൻ|\n- ആദ്യ തീവണ്ടി **1853 ഏപ്രിൽ 16**, ബോംബെ–താനെ (34 കി.മീ.).\n- ഏറ്റവും നീളം കൂടിയ ദേശീയപാത **NH 44** (ശ്രീനഗർ–കന്യാകുമാരി).\n! ഏറ്റവും വലിയ സംസ്ഥാനം **രാജസ്ഥാൻ**, ചെറുത് **ഗോവ**. ജനസംഖ്യ കൂടുതൽ **ഉത്തർപ്രദേശ്**, കുറവ് **സിക്കിം**.",
+   "quiz": [
+    {
+     "id": "study-t-india-geo-1",
+     "cat": "study",
+     "q": "ഇന്ത്യയും ചൈനയും തമ്മിലുള്ള അതിർത്തി രേഖ ഏത്?",
+     "options": [
+      "മക്മഹോൻ രേഖ",
+      "റാഡ്ക്ലിഫ് രേഖ",
+      "ഡ്യൂറന്റ് രേഖ",
+      "പാക് കടലിടുക്ക്"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-t-india-geo-2",
+     "cat": "study",
+     "q": "പരുത്തിക്കൃഷിക്ക് ഏറ്റവും അനുയോജ്യമായ മണ്ണ്?",
+     "options": [
+      "കറുത്ത മണ്ണ്",
+      "എക്കൽ മണ്ണ്",
+      "ലാറ്ററൈറ്റ് മണ്ണ്",
+      "മരുഭൂമി മണ്ണ്"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-t-india-geo-3",
+     "cat": "study",
+     "q": "ഭിലായ് ഉരുക്കുശാലയ്ക്ക് സഹായം നൽകിയ രാജ്യം?",
+     "options": [
+      "സോവിയറ്റ് യൂണിയൻ",
+      "ജർമനി",
+      "ബ്രിട്ടൻ",
+      "അമേരിക്ക"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-t-india-geo-4",
+     "cat": "study",
+     "q": "\"ദക്ഷിണ ഗംഗ\" എന്നറിയപ്പെടുന്ന നദി?",
+     "options": [
+      "ഗോദാവരി",
+      "കാവേരി",
+      "കൃഷ്ണ",
+      "നർമദ"
+     ],
+     "answer": 0,
+     "explain": ""
+    }
+   ]
+  },
+  {
+   "id": "t-rights",
+   "levels": [
+    "tenth"
+   ],
+   "subject": "General Knowledge",
+   "marks": {
+    "tenth": 60
+   },
+   "icon": "law",
+   "title": "ദേശീയ ചിഹ്നങ്ങൾ, അവകാശങ്ങൾ, കമ്മിഷനുകൾ",
+   "sub": "Symbols, rights, duties, commissions",
+   "body": "## ദേശീയ ചിഹ്നങ്ങൾ\n- **ദേശീയ പതാക**: അംഗീകരിച്ചത് 1947 ജൂലൈ 22. അനുപാതം 3:2. രൂപകൽപ്പന പിംഗലി വെങ്കയ്യ. അശോകചക്രത്തിന് 24 ആരക്കാലുകൾ.\n- **ദേശീയ ഗാനം** ജനഗണമന: രചന ടാഗോർ; അംഗീകരിച്ചത് 1950 ജനുവരി 24; പാടാനുള്ള സമയം ഏകദേശം 52 സെക്കൻഡ്. ആദ്യം പാടിയത് 1911-ലെ കൊൽക്കത്ത കോൺഗ്രസ് സമ്മേളനത്തിൽ.\n- **ദേശീയ ഗീതം** വന്ദേമാതരം: ബങ്കിം ചന്ദ്ര ചാറ്റർജി; **ആനന്ദമഠം** എന്ന നോവലിൽ നിന്ന്.\n- **ദേശീയ മുദ്ര**: സാരനാഥിലെ അശോകസ്തംഭം. \"സത്യമേവ ജയതേ\" **മുണ്ഡകോപനിഷത്തിൽ** നിന്ന്.\n- **ദേശീയ കലണ്ടർ**: ശകവർഷം (1957).\n|ഇനം|ദേശീയ ചിഹ്നം|\n|മൃഗം|കടുവ|\n|പക്ഷി|മയിൽ|\n|വൃക്ഷം|പേരാൽ|\n|പുഷ്പം|താമര|\n|ഫലം|മാമ്പഴം|\n|ജലജീവി|ഗംഗാ ഡോൾഫിൻ|\n|പൈതൃക മൃഗം|ആന|\n## മൗലികാവകാശങ്ങൾ (ഭാഗം III)\n|അവകാശം|അനുച്ഛേദം|\n|സമത്വം|14–18|\n|സ്വാതന്ത്ര്യം|19–22|\n|ചൂഷണത്തിനെതിരെ|23–24|\n|മതസ്വാതന്ത്ര്യം|25–28|\n|സാംസ്കാരികം, വിദ്യാഭ്യാസം|29–30|\n|ഭരണഘടനാപരമായ പരിഹാരം|32|\n- അനുച്ഛേദം 17 **അയിത്തം** നിരോധിക്കുന്നു. 21A **വിദ്യാഭ്യാസ അവകാശം** (6–14 വയസ്സ്).\n- അനുച്ഛേദം 32-നെ അംബേദ്കർ ഭരണഘടനയുടെ **ഹൃദയവും ആത്മാവും** എന്നു വിളിച്ചു.\n- സ്വത്തവകാശം ഇന്ന് മൗലികാവകാശമല്ല (44-ാം ഭേദഗതി, 1978); അനുച്ഛേദം 300A പ്രകാരം നിയമപരമായ അവകാശം.\n## മൗലിക കടമകൾ\n- ഭാഗം **IV A**, അനുച്ഛേദം **51A**. ചേർത്തത് **42-ാം ഭേദഗതി (1976)**; ശുപാർശ സ്വരൺ സിംഗ് കമ്മിറ്റി.\n- ഇപ്പോൾ **11** കടമകൾ. 11-ാമത്തേത് 86-ാം ഭേദഗതി (2002) ചേർത്തു.\n## മനുഷ്യാവകാശ കമ്മിഷൻ\n- ദേശീയ കമ്മിഷൻ നിലവിൽ വന്നത് **1993 ഒക്ടോബർ 12**; ആസ്ഥാനം ന്യൂഡൽഹി. ആദ്യ അധ്യക്ഷൻ **രംഗനാഥ് മിശ്ര**.\n- കേരള കമ്മിഷൻ **1998**-ൽ; ആസ്ഥാനം തിരുവനന്തപുരം.\n- ലോക മനുഷ്യാവകാശ ദിനം **ഡിസംബർ 10**.\n## വിവരാവകാശം\n! വിവരാവകാശ നിയമം **2005**; പ്രാബല്യത്തിൽ വന്നത് **2005 ഒക്ടോബർ 12**.\n! മറുപടി നൽകേണ്ടത് **30 ദിവസത്തിനകം**; ജീവനും സ്വാതന്ത്ര്യവും സംബന്ധിച്ചതെങ്കിൽ **48 മണിക്കൂറിനകം**.\n- അപേക്ഷാ ഫീസ് 10 രൂപ. ദാരിദ്ര്യരേഖയ്ക്ക് താഴെയുള്ളവർ ഫീസ് നൽകേണ്ടതില്ല.",
+   "quiz": [
+    {
+     "id": "study-t-rights-1",
+     "cat": "study",
+     "q": "അയിത്ത നിർമാർജനം പ്രതിപാദിക്കുന്ന അനുച്ഛേദം?",
+     "options": [
+      "17",
+      "14",
+      "21",
+      "32"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-t-rights-2",
+     "cat": "study",
+     "q": "മൗലിക കടമകൾ ഭരണഘടനയിൽ ചേർത്ത ഭേദഗതി?",
+     "options": [
+      "42-ാം ഭേദഗതി",
+      "44-ാം ഭേദഗതി",
+      "73-ാം ഭേദഗതി",
+      "86-ാം ഭേദഗതി"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-t-rights-3",
+     "cat": "study",
+     "q": "\"സത്യമേവ ജയതേ\" എടുത്തിരിക്കുന്നത് എവിടെ നിന്ന്?",
+     "options": [
+      "മുണ്ഡകോപനിഷത്ത്",
+      "ഋഗ്വേദം",
+      "ഭഗവദ്ഗീത",
+      "അർഥശാസ്ത്രം"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-t-rights-4",
+     "cat": "study",
+     "q": "വിവരാവകാശ അപേക്ഷയ്ക്ക് സാധാരണ എത്ര ദിവസത്തിനകം മറുപടി നൽകണം?",
+     "options": [
+      "30",
+      "15",
+      "45",
+      "60"
+     ],
+     "answer": 0,
+     "explain": ""
+    }
+   ]
+  },
+  {
+   "id": "t-body",
+   "levels": [
+    "tenth"
+   ],
+   "subject": "Natural Science",
+   "marks": {
+    "tenth": 10
+   },
+   "icon": "body",
+   "title": "മനുഷ്യശരീരം, വിറ്റാമിനുകൾ, രോഗങ്ങൾ",
+   "sub": "Body, vitamins and diseases",
+   "body": "## ശരീരം: ഒറ്റനോട്ടത്തിൽ\n|ചോദ്യം|ഉത്തരം|\n|മുതിർന്നവരിലെ അസ്ഥികൾ|206|\n|ഏറ്റവും നീളമുള്ള അസ്ഥി|തുടയെല്ല് (Femur)|\n|ഏറ്റവും ചെറിയ അസ്ഥി|സ്റ്റേപിസ് (ചെവി)|\n|ഏറ്റവും വലിയ അവയവം|ത്വക്ക്|\n|ഏറ്റവും വലിയ ഗ്രന്ഥി|കരൾ|\n|ഏറ്റവും കടുപ്പമുള്ള ഭാഗം|പല്ലിന്റെ ഇനാമൽ|\n|ഹൃദയ അറകൾ|4|\n|സാധാരണ ഹൃദയമിടിപ്പ്|മിനിറ്റിൽ 72|\n|ശരാശരി ശരീര താപനില|37°C|\n## രക്തം\n- രക്തഗ്രൂപ്പുകൾ കണ്ടെത്തിയത് **കാൾ ലാൻഡ്സ്റ്റെയ്നർ**.\n- സാർവത്രിക ദാതാവ് **O**; സാർവത്രിക സ്വീകർത്താവ് **AB**.\n- ചുവന്ന രക്താണുക്കളുടെ ആയുസ്സ് ഏകദേശം **120 ദിവസം**.\n- ഓക്സിജൻ വഹിക്കുന്നത് **ഹീമോഗ്ലോബിൻ**; അതിലെ ലോഹം **ഇരുമ്പ്**.\n- രക്തം കട്ടപിടിക്കാൻ സഹായിക്കുന്നത് **പ്ലേറ്റ്‌ലെറ്റുകൾ**.\n- **ഇൻസുലിൻ** ഉൽപ്പാദിപ്പിക്കുന്നത് ആഗ്നേയഗ്രന്ഥി (Pancreas). കുറഞ്ഞാൽ പ്രമേഹം.\n## വിറ്റാമിനുകളും കുറവുമൂലമുള്ള രോഗങ്ങളും\n|വിറ്റാമിൻ|രോഗം|\n|A|നിശാന്ധത|\n|B1|ബെറിബെറി|\n|B3|പെല്ലഗ്ര|\n|B12|പെർനീഷ്യസ് അനീമിയ|\n|C|സ്കർവി|\n|D|കണ (Rickets)|\n|K|രക്തം കട്ടപിടിക്കാൻ താമസം|\n! കൊഴുപ്പിൽ ലയിക്കുന്നവ **A, D, E, K**. വെള്ളത്തിൽ ലയിക്കുന്നവ **B, C**.\n- സൂര്യപ്രകാശത്തിൽ ശരീരം നിർമിക്കുന്നത് **വിറ്റാമിൻ D**.\n- അയഡിന്റെ കുറവ് **ഗോയിറ്റർ**; ഇരുമ്പിന്റെ കുറവ് **വിളർച്ച**.\n## രോഗങ്ങളും രോഗകാരികളും\n|രോഗം|രോഗകാരി|പകരുന്നത്|\n|മലമ്പനി|പ്രോട്ടോസോവ (പ്ലാസ്മോഡിയം)|പെൺ അനോഫിലസ് കൊതുക്|\n|ഡെങ്കി, ചിക്കുൻഗുനിയ|വൈറസ്|ഈഡിസ് കൊതുക്|\n|മന്ത്|വിര|ക്യൂലക്സ് കൊതുക്|\n|എലിപ്പനി|ബാക്ടീരിയ (ലെപ്റ്റോസ്പൈറ)|എലിയുടെ മൂത്രം കലർന്ന വെള്ളം|\n|ക്ഷയം|ബാക്ടീരിയ|വായു|\n|കോളറ, ടൈഫോയ്ഡ്|ബാക്ടീരിയ|മലിനജലം|\n|നിപ|വൈറസ്|പഴംതീനി വവ്വാൽ|\n- കേരളത്തിൽ നിപ ആദ്യം സ്ഥിരീകരിച്ചത് **2018**-ൽ, കോഴിക്കോട്ട്.\n- ലോകത്തുനിന്ന് നിർമാർജനം ചെയ്ത രോഗം **വസൂരി** (1980).\n- ആദ്യ വാക്സിൻ (വസൂരി) കണ്ടെത്തിയത് **എഡ്വേർഡ് ജെന്നർ**.\n## വിളകളും പരിസ്ഥിതിയും\n- പ്രകാശസംശ്ലേഷണത്തിൽ സസ്യങ്ങൾ സ്വീകരിക്കുന്നത് **കാർബൺ ഡൈ ഓക്സൈഡ്**, പുറത്തുവിടുന്നത് **ഓക്സിജൻ**.\n- സങ്കരയിനം തെങ്ങുകൾ: **ലക്ഷഗംഗ, കേരഗംഗ, ചന്ദ്രസങ്കര**. നെല്ല്: **ജ്യോതി, ഉമ, പവിത്ര**.\n- ലോക പരിസ്ഥിതി ദിനം **ജൂൺ 5**. ഓസോൺ ദിനം **സെപ്റ്റംബർ 16**.",
+   "quiz": [
+    {
+     "id": "study-t-body-1",
+     "cat": "study",
+     "q": "സ്കർവി രോഗത്തിന് കാരണം ഏത് വിറ്റാമിന്റെ കുറവ്?",
+     "options": [
+      "വിറ്റാമിൻ C",
+      "വിറ്റാമിൻ A",
+      "വിറ്റാമിൻ D",
+      "വിറ്റാമിൻ K"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-t-body-2",
+     "cat": "study",
+     "q": "എലിപ്പനിക്ക് കാരണമാകുന്ന സൂക്ഷ്മജീവി ഏത് വിഭാഗമാണ്?",
+     "options": [
+      "ബാക്ടീരിയ",
+      "വൈറസ്",
+      "ഫംഗസ്",
+      "പ്രോട്ടോസോവ"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-t-body-3",
+     "cat": "study",
+     "q": "മനുഷ്യശരീരത്തിലെ ഏറ്റവും വലിയ ഗ്രന്ഥി?",
+     "options": [
+      "കരൾ",
+      "ആഗ്നേയഗ്രന്ഥി",
+      "തൈറോയ്ഡ്",
+      "പിറ്റ്യൂട്ടറി"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-t-body-4",
+     "cat": "study",
+     "q": "വെള്ളത്തിൽ ലയിക്കുന്ന വിറ്റാമിൻ ഏത്?",
+     "options": [
+      "C",
+      "A",
+      "D",
+      "K"
+     ],
+     "answer": 0,
+     "explain": ""
+    }
+   ]
+  },
+  {
+   "id": "t-physics",
+   "levels": [
+    "tenth",
+    "plus2"
+   ],
+   "subject": "Physical Science",
+   "marks": {
+    "tenth": 10,
+    "plus2": 5
+   },
+   "icon": "atom",
+   "title": "ഭൗതികശാസ്ത്രം",
+   "sub": "Motion, energy, heat, sound, light",
+   "body": "## അളവുകളും യൂണിറ്റുകളും\n|അളവ്|SI യൂണിറ്റ്|\n|നീളം|മീറ്റർ|\n|മാസ്|കിലോഗ്രാം|\n|താപനില|കെൽവിൻ|\n|ബലം|ന്യൂട്ടൺ|\n|പ്രവൃത്തി, ഊർജം|ജൂൾ|\n|പവർ|വാട്ട്|\n|മർദം|പാസ്കൽ|\n|ആവൃത്തി|ഹെർട്സ്|\n|വൈദ്യുത പ്രതിരോധം|ഓം|\n## ചലനവും ബലവും\n- **ഒന്നാം നിയമം (ജഡത്വം)**: ഓടുന്ന ബസ് പെട്ടെന്ന് നിർത്തുമ്പോൾ യാത്രക്കാർ മുന്നോട്ട് ആയുന്നു.\n- **രണ്ടാം നിയമം**: ബലം = മാസ് × ത്വരണം (F = ma).\n- **മൂന്നാം നിയമം**: ഓരോ പ്രവർത്തനത്തിനും തുല്യവും വിപരീതവുമായ പ്രതിപ്രവർത്തനം. ഉദാ: റോക്കറ്റ്, തോണി തുഴയൽ.\n- മാസ് എല്ലായിടത്തും ഒന്നുതന്നെ; **ഭാരം** ഗുരുത്വാകർഷണമനുസരിച്ച് മാറും. ചന്ദ്രനിൽ ഭാരം ഭൂമിയിലേതിന്റെ **1/6**.\n- ഭൂമിയിലെ പലായന പ്രവേഗം **11.2 കി.മീ./സെ.**\n## പ്രവൃത്തിയും ഊർജവും\n- പ്രവൃത്തി = ബലം × സ്ഥാനാന്തരം. ഗതികോർജം = ½mv². സ്ഥിതികോർജം = mgh.\n- ഊർജം നിർമിക്കാനോ നശിപ്പിക്കാനോ കഴിയില്ല; രൂപം മാറ്റാം.\n- **1 കുതിരശക്തി = 746 വാട്ട്**.\n|ഉപകരണം|ഊർജമാറ്റം|\n|ഡൈനാമോ|യാന്ത്രികോർജം → വൈദ്യുതോർജം|\n|മോട്ടോർ, ഫാൻ|വൈദ്യുതോർജം → യാന്ത്രികോർജം|\n|ബാറ്ററി|രാസോർജം → വൈദ്യുതോർജം|\n|സോളാർ സെൽ|പ്രകാശോർജം → വൈദ്യുതോർജം|\n|മൈക്രോഫോൺ|ശബ്ദോർജം → വൈദ്യുതോർജം|\n|ഇസ്തിരിപ്പെട്ടി|വൈദ്യുതോർജം → താപോർജം|\n## താപം\n- താപപ്രസരണം മൂന്നു വിധം: **ചാലനം** (ഖരം), **സംവഹനം** (ദ്രാവകം, വാതകം), **വികിരണം** (മാധ്യമം വേണ്ട; സൂര്യതാപം).\n- ജലത്തിന്റെ സാന്ദ്രത ഏറ്റവും കൂടുതൽ **4°C**-ൽ.\n- സെൽഷ്യസും ഫാരൻഹീറ്റും തുല്യമാകുന്നത് **−40°**.\n- കേവലപൂജ്യം **−273.15°C**.\n## ശബ്ദം\n- സഞ്ചരിക്കാൻ മാധ്യമം വേണം; ശൂന്യതയിൽ സഞ്ചരിക്കില്ല.\n- വേഗം വായുവിൽ ഏകദേശം **340 മീ./സെ.**; ഏറ്റവും കൂടുതൽ **ഖരവസ്തുക്കളിൽ**.\n- മനുഷ്യന്റെ ശ്രവണപരിധി **20 Hz – 20,000 Hz**. വവ്വാൽ ഉപയോഗിക്കുന്നത് **അൾട്രാസോണിക്**.\n- ശബ്ദത്തിന്റെ ഉച്ചത അളക്കുന്ന യൂണിറ്റ് **ഡെസിബെൽ**.\n## പ്രകാശം\n! പ്രകാശവേഗം ശൂന്യതയിൽ സെക്കൻഡിൽ **3 ലക്ഷം കി.മീ.** സൂര്യപ്രകാശം ഭൂമിയിലെത്താൻ ഏകദേശം **8 മിനിറ്റ് 20 സെക്കൻഡ്**.\n|പ്രതിഭാസം|ഉദാഹരണം|\n|വിസരണം (Scattering)|ആകാശത്തിന്റെ നീലനിറം|\n|പ്രകീർണനം (Dispersion)|മഴവില്ല്|\n|അപവർത്തനം (Refraction)|വെള്ളത്തിലെ പെൻസിൽ വളഞ്ഞതായി തോന്നൽ|\n|പൂർണാന്തര പ്രതിഫലനം|വജ്രത്തിളക്കം, ഒപ്റ്റിക്കൽ ഫൈബർ|\n- തരംഗദൈർഘ്യം കൂടിയ നിറം **ചുവപ്പ്**, കുറഞ്ഞത് **വയലറ്റ്**.\n- വാഹനങ്ങളിലെ റിയർവ്യൂ മിറർ **കോൺവെക്സ്**; ഷേവിങ് മിറർ **കോൺകേവ്**.\n- ഹ്രസ്വദൃഷ്ടിക്ക് **കോൺകേവ് ലെൻസ്**; ദീർഘദൃഷ്ടിക്ക് **കോൺവെക്സ് ലെൻസ്**.",
+   "quiz": [
+    {
+     "id": "study-t-physics-1",
+     "cat": "study",
+     "q": "ആകാശം നീലനിറത്തിൽ കാണാൻ കാരണം?",
+     "options": [
+      "വിസരണം",
+      "അപവർത്തനം",
+      "പ്രതിഫലനം",
+      "പ്രകീർണനം"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-t-physics-2",
+     "cat": "study",
+     "q": "മർദത്തിന്റെ SI യൂണിറ്റ്?",
+     "options": [
+      "പാസ്കൽ",
+      "ന്യൂട്ടൺ",
+      "ജൂൾ",
+      "വാട്ട്"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-t-physics-3",
+     "cat": "study",
+     "q": "മാധ്യമമില്ലാതെ താപം പ്രസരിക്കുന്ന രീതി?",
+     "options": [
+      "വികിരണം",
+      "ചാലനം",
+      "സംവഹനം",
+      "ബാഷ്പീകരണം"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-t-physics-4",
+     "cat": "study",
+     "q": "വാഹനങ്ങളിൽ റിയർവ്യൂ മിററായി ഉപയോഗിക്കുന്നത്?",
+     "options": [
+      "കോൺവെക്സ് ദർപ്പണം",
+      "കോൺകേവ് ദർപ്പണം",
+      "സമതല ദർപ്പണം",
+      "കോൺവെക്സ് ലെൻസ്"
+     ],
+     "answer": 0,
+     "explain": ""
+    }
+   ]
+  },
+  {
+   "id": "t-chemistry",
+   "levels": [
+    "tenth",
+    "plus2"
+   ],
+   "subject": "Physical Science",
+   "marks": {
+    "tenth": 10,
+    "plus2": 5
+   },
+   "icon": "science",
+   "title": "രസതന്ത്രം",
+   "sub": "Atoms, elements and everyday chemistry",
+   "body": "## ആറ്റം\n|കണം|കണ്ടെത്തിയത്|ചാർജ്|\n|ഇലക്ട്രോൺ|ജെ.ജെ. തോംസൺ|നെഗറ്റീവ്|\n|പ്രോട്ടോൺ|റഥർഫോർഡ്|പോസിറ്റീവ്|\n|ന്യൂട്രോൺ|ജെയിംസ് ചാഡ്‌വിക്|ഇല്ല|\n- ന്യൂക്ലിയസ് കണ്ടെത്തിയത് **റഥർഫോർഡ്**. ന്യൂക്ലിയസിൽ പ്രോട്ടോണും ന്യൂട്രോണും.\n- **അറ്റോമിക നമ്പർ** = പ്രോട്ടോണുകളുടെ എണ്ണം. **മാസ് നമ്പർ** = പ്രോട്ടോൺ + ന്യൂട്രോൺ.\n- ഒരേ അറ്റോമിക നമ്പറും വ്യത്യസ്ത മാസ് നമ്പറും ഉള്ളവ **ഐസോടോപ്പുകൾ**. ഉദാ: പ്രോട്ടിയം, ഡ്യൂട്ടീരിയം, ട്രിഷിയം.\n- ആവർത്തനപ്പട്ടികയുടെ പിതാവ് **മെൻഡലിയേവ്**; ആധുനിക പട്ടിക **മോസ്‌ലി**.\n## മൂലകങ്ങളിൽ ഒന്നാമൻ\n|പ്രത്യേകത|മൂലകം|\n|ഏറ്റവും ഭാരം കുറഞ്ഞത്|ഹൈഡ്രജൻ|\n|പ്രപഞ്ചത്തിൽ കൂടുതൽ|ഹൈഡ്രജൻ|\n|ഭൂവൽക്കത്തിൽ കൂടുതൽ|ഓക്സിജൻ|\n|ഭൂവൽക്കത്തിൽ കൂടുതലുള്ള ലോഹം|അലുമിനിയം|\n|അന്തരീക്ഷത്തിൽ കൂടുതൽ|നൈട്രജൻ (78%)|\n|ദ്രാവകാവസ്ഥയിലുള്ള ലോഹം|മെർക്കുറി|\n|ദ്രാവകാവസ്ഥയിലുള്ള അലോഹം|ബ്രോമിൻ|\n|ഏറ്റവും നല്ല വൈദ്യുത ചാലകം|വെള്ളി|\n## ഹൈഡ്രജനും ഓക്സിജനും\n- ഹൈഡ്രജൻ കണ്ടെത്തിയത് **ഹെൻറി കാവൻഡിഷ്**; പേര് നൽകിയത് **ലാവോസിയ**. സ്വയം കത്തുന്ന വാതകം.\n- ഓക്സിജൻ വേർതിരിച്ചത് **ജോസഫ് പ്രീസ്റ്റ്ലി**. കത്താൻ സഹായിക്കുന്നു, സ്വയം കത്തില്ല.\n- ഘനജലം **D₂O**: ആണവ റിയാക്ടറുകളിൽ മോഡറേറ്റർ. ഓസോൺ **O₃**.\n## അയിരുകൾ\n|ലോഹം|അയിര്|\n|ഇരുമ്പ്|ഹേമറ്റൈറ്റ്, മാഗ്നറ്റൈറ്റ്|\n|അലുമിനിയം|ബോക്സൈറ്റ്|\n|ലെഡ്|ഗലീന|\n|മെർക്കുറി|സിന്നബാർ|\n|സിങ്ക്|സിങ്ക് ബ്ലെൻഡ്|\n|കോപ്പർ|മാലകൈറ്റ്, കോപ്പർ പൈറൈറ്റ്സ്|\n|തോറിയം|മോണസൈറ്റ്|\n## ലോഹസങ്കരങ്ങൾ\n- പിത്തള = കോപ്പർ + സിങ്ക്. വെങ്കലം = കോപ്പർ + ടിൻ.\n- സ്റ്റെയിൻലെസ് സ്റ്റീൽ = ഇരുമ്പ് + ക്രോമിയം + നിക്കൽ + കാർബൺ.\n## നിത്യജീവിതത്തിലെ രസതന്ത്രം\n|വസ്തു|അടങ്ങിയ ആസിഡ്|\n|നാരങ്ങ, ഓറഞ്ച്|സിട്രിക് ആസിഡ്|\n|വിനാഗിരി|അസറ്റിക് ആസിഡ്|\n|പുളി|ടാർടാറിക് ആസിഡ്|\n|തൈര്, മോര്|ലാക്ടിക് ആസിഡ്|\n|ഉറുമ്പ്|ഫോമിക് ആസിഡ്|\n|ആപ്പിൾ|മാലിക് ആസിഡ്|\n|ആമാശയം|ഹൈഡ്രോക്ലോറിക് ആസിഡ്|\n- അപ്പക്കാരം: **സോഡിയം ബൈകാർബണേറ്റ്**. അലക്കുകാരം: **സോഡിയം കാർബണേറ്റ്**. കറിയുപ്പ്: **സോഡിയം ക്ലോറൈഡ്**.\n- പഴങ്ങൾ കൃത്രിമമായി പഴുപ്പിക്കാൻ ദുരുപയോഗം ചെയ്യുന്നത് **കാൽസ്യം കാർബൈഡ്**.\n- LPG-യിലെ പ്രധാന ഘടകം **ബ്യൂട്ടെയ്ൻ**; ചോർച്ച അറിയാൻ **ഈഥൈൽ മെർകാപ്റ്റൻ**. പ്രകൃതിവാതകത്തിൽ **മീഥെയ്ൻ**.\n! pH 7 നിർവീര്യം; 7-ൽ കുറവ് **ആസിഡ്**; 7-ൽ കൂടുതൽ **ബേസ്**. മനുഷ്യരക്തത്തിന്റെ pH ഏകദേശം **7.4**.",
+   "quiz": [
+    {
+     "id": "study-t-chemistry-1",
+     "cat": "study",
+     "q": "ന്യൂട്രോൺ കണ്ടെത്തിയത് ആര്?",
+     "options": [
+      "ജെയിംസ് ചാഡ്‌വിക്",
+      "റഥർഫോർഡ്",
+      "ജെ.ജെ. തോംസൺ",
+      "നീൽസ് ബോർ"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-t-chemistry-2",
+     "cat": "study",
+     "q": "അലുമിനിയത്തിന്റെ പ്രധാന അയിര്?",
+     "options": [
+      "ബോക്സൈറ്റ്",
+      "ഹേമറ്റൈറ്റ്",
+      "ഗലീന",
+      "സിന്നബാർ"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-t-chemistry-3",
+     "cat": "study",
+     "q": "പുളിയിൽ അടങ്ങിയ ആസിഡ്?",
+     "options": [
+      "ടാർടാറിക് ആസിഡ്",
+      "സിട്രിക് ആസിഡ്",
+      "ലാക്ടിക് ആസിഡ്",
+      "അസറ്റിക് ആസിഡ്"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-t-chemistry-4",
+     "cat": "study",
+     "q": "സാധാരണ താപനിലയിൽ ദ്രാവകാവസ്ഥയിലുള്ള അലോഹം?",
+     "options": [
+      "ബ്രോമിൻ",
+      "മെർക്കുറി",
+      "അയഡിൻ",
+      "ക്ലോറിൻ"
+     ],
+     "answer": 0,
+     "explain": ""
+    }
+   ]
+  },
+  {
+   "id": "t-solar",
+   "levels": [
+    "tenth"
+   ],
+   "subject": "Physical Science",
+   "marks": {
+    "tenth": 10
+   },
+   "icon": "atom",
+   "title": "സൗരയൂഥവും ബഹിരാകാശവും",
+   "sub": "Solar system and Indian space missions",
+   "body": "## ഗ്രഹങ്ങൾ\nക്രമം: ബുധൻ, ശുക്രൻ, ഭൂമി, ചൊവ്വ, വ്യാഴം, ശനി, യുറാനസ്, നെപ്റ്റ്യൂൺ.\n|പ്രത്യേകത|ഗ്രഹം|\n|ഏറ്റവും വലുത്|വ്യാഴം|\n|ഏറ്റവും ചെറുതും സൂര്യനോട് അടുത്തതും|ബുധൻ|\n|ഏറ്റവും ചൂടുള്ളത്|ശുക്രൻ|\n|പ്രഭാതനക്ഷത്രം, സന്ധ്യാനക്ഷത്രം|ശുക്രൻ|\n|ചുവന്ന ഗ്രഹം|ചൊവ്വ|\n|നീല ഗ്രഹം|ഭൂമി|\n|വലയങ്ങൾക്ക് പ്രസിദ്ധം|ശനി|\n|സൂര്യനിൽ നിന്ന് ഏറ്റവും അകലെ|നെപ്റ്റ്യൂൺ|\n- ഉപഗ്രഹങ്ങളില്ലാത്ത ഗ്രഹങ്ങൾ **ബുധൻ, ശുക്രൻ**.\n- കിഴക്കുനിന്ന് പടിഞ്ഞാറോട്ട് ഭ്രമണം ചെയ്യുന്നവ **ശുക്രൻ, യുറാനസ്**.\n- പ്ലൂട്ടോയെ **കുള്ളൻ ഗ്രഹമായി** മാറ്റിയത് **2006**.\n## ഭൂമി, ചന്ദ്രൻ, സൂര്യൻ\n- ഭ്രമണം (Rotation) രാവും പകലും ഉണ്ടാക്കുന്നു; പരിക്രമണം (Revolution) ഋതുക്കൾക്ക് കാരണമാകുന്നു.\n- **സൂര്യഗ്രഹണം** അമാവാസിയിൽ (ചന്ദ്രൻ ഇടയിൽ). **ചന്ദ്രഗ്രഹണം** പൗർണമിയിൽ (ഭൂമി ഇടയിൽ).\n- സൂര്യന്റെ പുറംപാളി **കൊറോണ**; നാം കാണുന്ന പ്രതലം **ഫോട്ടോസ്ഫിയർ**.\n- സൂര്യൻ കഴിഞ്ഞാൽ ഭൂമിയോട് ഏറ്റവും അടുത്ത നക്ഷത്രം **പ്രോക്സിമ സെന്റോറി**.\n- ഹാലി വാൽനക്ഷത്രം ഏകദേശം **76 വർഷത്തിലൊരിക്കൽ**; അവസാനം കണ്ടത് 1986.\n- ചന്ദ്രനിൽ ആദ്യം കാലുകുത്തിയത് **നീൽ ആംസ്ട്രോങ്** (1969, അപ്പോളോ 11).\n## ഇന്ത്യയുടെ ദൗത്യങ്ങൾ\n|ദൗത്യം|വർഷം|ഓർക്കേണ്ടത്|\n|ആര്യഭട്ട|1975|ആദ്യ ഉപഗ്രഹം|\n|ചന്ദ്രയാൻ-1|2008|ആദ്യ ചാന്ദ്രദൗത്യം|\n|മംഗൾയാൻ|2013|ആദ്യ ചൊവ്വാദൗത്യം|\n|ചന്ദ്രയാൻ-3|2023|ചന്ദ്രന്റെ ദക്ഷിണധ്രുവ മേഖലയിൽ ഇറങ്ങി|\n|ആദിത്യ-L1|2023|സൂര്യപഠന ദൗത്യം|\n! ചന്ദ്രയാൻ-3 ഇറങ്ങിയത് **2023 ഓഗസ്റ്റ് 23**. ആ ദിവസം **ദേശീയ ബഹിരാകാശ ദിനം**. ഇറങ്ങിയ സ്ഥലം **ശിവശക്തി പോയിന്റ്**; ലാൻഡർ വിക്രം, റോവർ പ്രഗ്യാൻ.\n- ബഹിരാകാശത്തെത്തിയ ആദ്യ ഇന്ത്യക്കാരൻ **രാകേഷ് ശർമ** (1984).\n- അന്താരാഷ്ട്ര ബഹിരാകാശ നിലയത്തിലെത്തിയ ആദ്യ ഇന്ത്യക്കാരൻ **ശുഭാംശു ശുക്ല** (2025).\n- ഇന്ത്യൻ ബഹിരാകാശ പദ്ധതിയുടെ പിതാവ് **വിക്രം സാരാഭായ്**.",
+   "quiz": [
+    {
+     "id": "study-t-solar-1",
+     "cat": "study",
+     "q": "സൗരയൂഥത്തിലെ ഏറ്റവും ചൂടുള്ള ഗ്രഹം?",
+     "options": [
+      "ശുക്രൻ",
+      "ബുധൻ",
+      "ചൊവ്വ",
+      "വ്യാഴം"
+     ],
+     "answer": 0,
+     "explain": "സൂര്യനോട് ഏറ്റവും അടുത്തത് ബുധനാണെങ്കിലും ശുക്രന്റെ കട്ടിയുള്ള CO₂ അന്തരീക്ഷം ചൂട് പിടിച്ചുനിർത്തുന്നു."
+    },
+    {
+     "id": "study-t-solar-2",
+     "cat": "study",
+     "q": "സൂര്യഗ്രഹണം ഉണ്ടാകുന്നത് എപ്പോൾ?",
+     "options": [
+      "അമാവാസി",
+      "പൗർണമി",
+      "അഷ്ടമി",
+      "ഏകാദശി"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-t-solar-3",
+     "cat": "study",
+     "q": "ദേശീയ ബഹിരാകാശ ദിനം എന്ന്?",
+     "options": [
+      "ഓഗസ്റ്റ് 23",
+      "ജൂലൈ 20",
+      "ഒക്ടോബർ 4",
+      "ഏപ്രിൽ 12"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-t-solar-4",
+     "cat": "study",
+     "q": "ഇന്ത്യയുടെ ആദ്യ ഉപഗ്രഹം?",
+     "options": [
+      "ആര്യഭട്ട",
+      "ഭാസ്കര",
+      "രോഹിണി",
+      "ആപ്പിൾ"
+     ],
+     "answer": 0,
+     "explain": ""
+    }
+   ]
+  },
+  {
+   "id": "t-arithmetic",
+   "levels": [
+    "tenth"
+   ],
+   "subject": "Arithmetic",
+   "marks": {
+    "tenth": 10
+   },
+   "icon": "maths",
+   "title": "ലഘുഗണിതം",
+   "sub": "Formulas and solved examples",
+   "body": "## ക്രിയകളുടെ ക്രമം\nBODMAS: ബ്രാക്കറ്റ് → ഘാതം (of) → ഹരണം → ഗുണനം → സങ്കലനം → വ്യവകലനം.\n> 12 + 6 ÷ 3 × 2 = 12 + 2 × 2 = 12 + 4 = **16**\n## ലസാഗുവും ഉസാഘയും (LCM, HCF)\n! രണ്ട് സംഖ്യകളുടെ ഗുണനഫലം = **ലസാഗു × ഉസാഘ**\n> 12, 18 എന്നിവയുടെ ഉസാഘ 6, ലസാഗു 36.\n> പരിശോധന: 12 × 18 = 216 = 6 × 36\n- ഒരുമിച്ച് മുഴങ്ങുന്ന മണികൾ വീണ്ടും ഒരുമിച്ച് മുഴങ്ങുന്ന സമയം: **ലസാഗു**.\n- തുല്യ ഭാഗങ്ങളാക്കാവുന്ന ഏറ്റവും വലിയ അളവ്: **ഉസാഘ**.\n## ഭിന്നസംഖ്യയും ദശാംശവും\n- ഹരണം = വ്യുൽക്രമം കൊണ്ട് ഗുണിക്കൽ: 3/4 ÷ 2/5 = 3/4 × 5/2 = 15/8.\n- വലുത് കണ്ടെത്താൻ കുറുകെ ഗുണിക്കുക: 5/7, 3/4 → 5×4 = 20, 3×7 = 21; അതിനാൽ **3/4 വലുത്**.\n- 0.2 × 0.03 = 0.006 (ദശാംശസ്ഥാനങ്ങൾ കൂട്ടുക: 1 + 2 = 3).\n|ഭിന്നം|ദശാംശം|ശതമാനം|\n|1/2|0.5|50%|\n|1/4|0.25|25%|\n|1/5|0.2|20%|\n|1/8|0.125|12.5%|\n|1/3|0.333…|33⅓%|\n## വർഗവും വർഗമൂലവും\n- 11² = 121, 12² = 144, 13² = 169, 14² = 196, 15² = 225, 16² = 256, 17² = 289, 18² = 324, 19² = 361.\n- 5-ൽ അവസാനിക്കുന്നവ: 35² → 3 × 4 = 12, പിന്നെ 25 → **1225**.\n- √0.0144 = 0.12\n## ശരാശരി\n! ശരാശരി = തുക ÷ എണ്ണം. ആദ്യ n എണ്ണൽസംഖ്യകളുടെ ശരാശരി = **(n + 1) ÷ 2**\n> 5 പേരുടെ ശരാശരി പ്രായം 20. ഒരാൾ കൂടി ചേർന്നപ്പോൾ 21. പുതിയ ആളുടെ പ്രായം = 6×21 − 5×20 = **26**\n## ലാഭവും നഷ്ടവും\n- ലാഭ% = ലാഭം ÷ **വാങ്ങിയ വില** × 100.\n- വിറ്റ വില = വാങ്ങിയ വില × (100 + ലാഭ%) ÷ 100.\n> 400 രൂപയ്ക്ക് വാങ്ങി 460 രൂപയ്ക്ക് വിറ്റു. ലാഭം 60; ലാഭ% = 60 ÷ 400 × 100 = **15%**\n## സമയവും ദൂരവും\n- ദൂരം = വേഗം × സമയം.\n! കി.മീ./മണിക്കൂർ → മീ./സെക്കൻഡ്: **× 5/18**. തിരിച്ച്: **× 18/5**\n> 72 കി.മീ./മ. = 72 × 5/18 = **20 മീ./സെ.**\n> 150 മീ. നീളമുള്ള തീവണ്ടി 54 കി.മീ./മ. (15 മീ./സെ.) വേഗത്തിൽ ഒരു പോസ്റ്റ് കടക്കാൻ 150 ÷ 15 = **10 സെക്കൻഡ്**",
+   "quiz": [
+    {
+     "id": "study-t-arithmetic-1",
+     "cat": "study",
+     "q": "രണ്ട് സംഖ്യകളുടെ ലസാഗു 60, ഉസാഘ 5. ഒരു സംഖ്യ 15 ആയാൽ മറ്റേത്?",
+     "options": [
+      "20",
+      "25",
+      "12",
+      "30"
+     ],
+     "answer": 0,
+     "explain": "60 × 5 ÷ 15 = 20."
+    },
+    {
+     "id": "study-t-arithmetic-2",
+     "cat": "study",
+     "q": "90 കി.മീ./മണിക്കൂർ എത്ര മീ./സെക്കൻഡ് ആണ്?",
+     "options": [
+      "25",
+      "20",
+      "30",
+      "15"
+     ],
+     "answer": 0,
+     "explain": "90 × 5/18 = 25."
+    },
+    {
+     "id": "study-t-arithmetic-3",
+     "cat": "study",
+     "q": "500 രൂപയ്ക്ക് വാങ്ങിയ സാധനം 450 രൂപയ്ക്ക് വിറ്റാൽ നഷ്ടശതമാനം?",
+     "options": [
+      "10%",
+      "5%",
+      "11%",
+      "50%"
+     ],
+     "answer": 0,
+     "explain": "നഷ്ടം 50; 50 ÷ 500 × 100 = 10%."
+    },
+    {
+     "id": "study-t-arithmetic-4",
+     "cat": "study",
+     "q": "ആദ്യത്തെ 9 എണ്ണൽസംഖ്യകളുടെ ശരാശരി?",
+     "options": [
+      "5",
+      "4.5",
+      "9",
+      "10"
+     ],
+     "answer": 0,
+     "explain": "(9 + 1) ÷ 2 = 5."
+    }
+   ]
+  },
+  {
+   "id": "t-mental",
+   "levels": [
+    "tenth"
+   ],
+   "subject": "Mental Ability",
+   "marks": {
+    "tenth": 10
+   },
+   "icon": "reasoning",
+   "title": "മാനസികശേഷി പരിശോധന",
+   "sub": "Series, codes, ages and position",
+   "body": "## ശ്രേണികൾ\nഅടുത്തടുത്ത സംഖ്യകളുടെ വ്യത്യാസം ആദ്യം നോക്കുക.\n> 3, 6, 11, 18, 27, ? → വ്യത്യാസം 3, 5, 7, 9; അടുത്തത് 11 → **38**\n> 2, 6, 18, 54, ? → ഓരോ തവണയും × 3 → **162**\n> 1, 4, 9, 16, 25, ? → വർഗങ്ങൾ → **36**\n> 1, 1, 2, 3, 5, 8, ? → മുൻ രണ്ടിന്റെ തുക → **13**\n## അക്ഷരങ്ങളുടെ സ്ഥാനം\n! ഓർക്കാൻ **EJOTY**: E = 5, J = 10, O = 15, T = 20, Y = 25\n- പിന്നിൽ നിന്നുള്ള സ്ഥാനം = 27 − മുന്നിൽ നിന്നുള്ള സ്ഥാനം. D മുന്നിൽ നിന്ന് 4; പിന്നിൽ നിന്ന് 23.\n> CAT → DBU ആയാൽ DOG → ? ഓരോ അക്ഷരവും +1 → **EPH**\n## ഗണിതചിഹ്നങ്ങൾ മാറ്റുമ്പോൾ\nചിഹ്നം മാറ്റിയെഴുതിയ ശേഷം BODMAS പ്രയോഗിക്കുക.\n> + എന്നാൽ ×, − എന്നാൽ + ആയാൽ 4 + 3 − 5 = 4 × 3 + 5 = **17**\n## സമാനബന്ധം, ഒറ്റയാൻ\n- ബന്ധം ഒരു വാക്യമാക്കി നോക്കുക. ഡോക്ടർ : ആശുപത്രി :: അധ്യാപകൻ : **വിദ്യാലയം** (ജോലി ചെയ്യുന്ന സ്ഥലം).\n- സംഖ്യകളിൽ ഒറ്റയാനെ കണ്ടെത്താൻ നോക്കേണ്ടത്: അഭാജ്യസംഖ്യ, വർഗം, ഘനം, ഇരട്ട/ഒറ്റ.\n> 16, 25, 36, 50 → മറ്റെല്ലാം പൂർണവർഗം; ഒറ്റയാൻ **50**\n## വയസ്സ്\n> അച്ഛന്റെ പ്രായം മകന്റെ 3 മടങ്ങ്. തുക 48. മകന്റെ പ്രായം x എങ്കിൽ 4x = 48; മകൻ **12**, അച്ഛൻ **36**\n## സ്ഥാനനിർണയം\n! ആകെ = മുന്നിൽ നിന്നുള്ള സ്ഥാനം + പിന്നിൽ നിന്നുള്ള സ്ഥാനം − **1**\n> മുന്നിൽ നിന്ന് 12-ാമതും പിന്നിൽ നിന്ന് 20-ാമതും ആയാൽ ആകെ 12 + 20 − 1 = **31**\n## നിഘണ്ടു ക്രമം\nആദ്യ അക്ഷരം ഒന്നായാൽ രണ്ടാമത്തേത്, അതും ഒന്നായാൽ മൂന്നാമത്തേത് താരതമ്യം ചെയ്യുക.\n> Place, Plane, Plant, Plate → **Place, Plane, Plant, Plate** (c, n-e, n-t, t)",
+   "quiz": [
+    {
+     "id": "study-t-mental-1",
+     "cat": "study",
+     "q": "5, 11, 23, 47, ? അടുത്ത സംഖ്യ?",
+     "options": [
+      "95",
+      "94",
+      "71",
+      "99"
+     ],
+     "answer": 0,
+     "explain": "ഓരോ സംഖ്യയും ഇരട്ടിയാക്കി 1 കൂട്ടുന്നു: 47 × 2 + 1 = 95."
+    },
+    {
+     "id": "study-t-mental-2",
+     "cat": "study",
+     "q": "ഒരു വരിയിൽ രാജു മുന്നിൽ നിന്ന് 9-ാമതും പിന്നിൽ നിന്ന് 16-ാമതും ആണ്. വരിയിൽ ആകെ എത്ര പേർ?",
+     "options": [
+      "24",
+      "25",
+      "26",
+      "23"
+     ],
+     "answer": 0,
+     "explain": "9 + 16 − 1 = 24."
+    },
+    {
+     "id": "study-t-mental-3",
+     "cat": "study",
+     "q": "ഒറ്റയാനെ കണ്ടെത്തുക: 11, 13, 15, 17",
+     "options": [
+      "15",
+      "11",
+      "13",
+      "17"
+     ],
+     "answer": 0,
+     "explain": "15 ഒഴികെ എല്ലാം അഭാജ്യസംഖ്യകളാണ്."
+    },
+    {
+     "id": "study-t-mental-4",
+     "cat": "study",
+     "q": "BAD → CBE ആയാൽ FAN → ?",
+     "options": [
+      "GBO",
+      "GBM",
+      "EZM",
+      "GCO"
+     ],
+     "answer": 0,
+     "explain": "ഓരോ അക്ഷരവും ഒന്നു മുന്നോട്ട് നീക്കുന്നു."
+    }
+   ]
+  },
+  {
+   "id": "s-computer",
+   "levels": [
+    "degree",
+    "plus2"
+   ],
+   "subject": "Basics of Computer",
+   "marks": {
+    "degree": 5,
+    "plus2": 5
+   },
+   "icon": "computer",
+   "title": "Computer basics",
+   "sub": "Hardware, software, internet, cyber law",
+   "body": "## Hardware\n- Father of the computer: **Charles Babbage**. First programmer: **Ada Lovelace**. First general electronic computer: **ENIAC** (1946).\n|Generation|Main part|\n|First|Vacuum tube|\n|Second|Transistor|\n|Third|Integrated circuit (IC)|\n|Fourth|Microprocessor (VLSI)|\n|Fifth|Artificial intelligence|\n- **CPU** = ALU + control unit + registers. Clock speed is measured in GHz.\n|Input|Output|Both|\n|Keyboard, mouse, scanner, joystick, OMR, barcode reader|Monitor, printer, plotter, speaker|Touch screen, modem|\n- Impact printers: dot matrix, daisy wheel. Non-impact: laser, inkjet, thermal.\n## Memory\n|Memory|Remember|\n|Register|Fastest, inside the CPU|\n|Cache|Between CPU and RAM; made of SRAM|\n|RAM|Volatile; main memory is DRAM|\n|ROM|Non-volatile; holds start-up instructions (BIOS)|\n|SSD, hard disk, pen drive|Secondary storage|\n- 4 bits = 1 nibble; 8 bits = 1 byte; 1024 bytes = 1 KB; then MB, GB, TB, PB.\n- PROM is written once; EPROM is erased by **ultraviolet light**; EEPROM is erased electrically. SRAM is faster and costlier; DRAM needs refreshing.\n! Speed, fastest first: **register, cache, RAM, SSD, hard disk**\n## Software\n- **System software**: operating system, language translators, utilities. **Application software**: word processor, spreadsheet, browser.\n- **Compiler** translates the whole program; **interpreter** goes line by line; **assembler** is for assembly language.\n- Operating systems: Windows, Linux, macOS, Android, iOS. Linux began with **Linus Torvalds**. Free software movement: **Richard Stallman**.\n- Utility software: antivirus, disk defragmenter, compression tool, backup.\n## Networks and internet\n- By size: **PAN, LAN, MAN, WAN**. Topologies: bus, star, ring, mesh, tree.\n|Device|Work|\n|Hub|Sends data to every port|\n|Switch|Sends data only to the right device|\n|Router|Joins different networks, picks the path|\n|Repeater|Strengthens the signal|\n|Gateway|Joins networks with different protocols|\n- Father of the internet: **Vint Cerf**. World Wide Web: **Tim Berners-Lee**. First network: **ARPANET** (1969).\n- Protocols: HTTP/HTTPS web pages; **SMTP** sends mail; **POP3, IMAP** receive mail; **FTP** files; **DNS** turns names into IP addresses.\n- IPv4 has **32** bits; IPv6 has **128** bits; a MAC address has **48** bits.\n## Cyber crime and cyber law\n|Term|Meaning|\n|Phishing|Fake mail or site to steal details|\n|Vishing|Phishing by phone call|\n|Spoofing|Pretending to be another source|\n|Ransomware|Locks files and asks for money|\n|Trojan|Looks useful but does harm|\n|Worm|Copies itself without a host file|\n|Denial of service|Floods a server so users cannot reach it|\n- **IT Act 2000** came into force on **17 October 2000**; amended in 2008.\n|Section|Subject|\n|43|Damage to a computer without permission|\n|65|Tampering with source code|\n|66C|Identity theft|\n|66D|Cheating by personation|\n|66E|Violation of privacy|\n|66F|Cyber terrorism (up to life imprisonment)|\n|67|Publishing obscene material|\n- Section **66A** was struck down in *Shreya Singhal v. Union of India* (2015). Cyber crime helpline: **1930**.\n## Handy shortcuts\n- Ctrl+C copy, Ctrl+X cut, Ctrl+V paste, Ctrl+Z undo, Ctrl+Y redo, Ctrl+S save, Ctrl+P print, Ctrl+F find, Ctrl+A select all, F5 refresh.",
+   "quiz": [
+    {
+     "id": "study-s-computer-1",
+     "cat": "study",
+     "q": "Which memory is the fastest?",
+     "options": [
+      "Register",
+      "Cache",
+      "RAM",
+      "Hard disk"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-s-computer-2",
+     "cat": "study",
+     "q": "Cache memory is usually made of",
+     "options": [
+      "SRAM",
+      "DRAM",
+      "EPROM",
+      "Flash memory"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-s-computer-3",
+     "cat": "study",
+     "q": "Which protocol is used to send e-mail?",
+     "options": [
+      "SMTP",
+      "FTP",
+      "POP3",
+      "HTTP"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-s-computer-4",
+     "cat": "study",
+     "q": "Which section of the IT Act was struck down by the Supreme Court in 2015?",
+     "options": [
+      "66A",
+      "66F",
+      "67",
+      "43"
+     ],
+     "answer": 0,
+     "explain": ""
+    }
+   ]
+  },
+  {
+   "id": "s-arith1",
+   "levels": [
+    "degree",
+    "plus2"
+   ],
+   "subject": "Arithmetic and Mental Ability",
+   "marks": {
+    "degree": 20,
+    "plus2": 20
+   },
+   "icon": "maths",
+   "title": "Arithmetic 1: numbers, percentage, profit, interest",
+   "sub": "Formulas with solved examples",
+   "body": "## Numbers\n- Sum of first n natural numbers = n(n + 1)/2. First n odd numbers = n². First n even numbers = n(n + 1).\n- Product of two numbers = **LCM × HCF**. HCF of fractions = HCF of numerators ÷ LCM of denominators.\n|Divisible by|Test|\n|3|Digit sum divisible by 3|\n|4|Last two digits divisible by 4|\n|8|Last three digits divisible by 8|\n|9|Digit sum divisible by 9|\n|11|Difference of alternate digit sums is 0 or a multiple of 11|\n> Unit digit of 7⁵³: powers of 7 end in 7, 9, 3, 1. 53 ÷ 4 leaves 1, so the unit digit is **7**.\n## Laws of exponents\n- aᵐ × aⁿ = aᵐ⁺ⁿ; aᵐ ÷ aⁿ = aᵐ⁻ⁿ; (aᵐ)ⁿ = aᵐⁿ; a⁰ = 1; a⁻ⁿ = 1/aⁿ\n> 2ˣ = 64, so 2ˣ = 2⁶ and x = **6**.\n## Percentage\n- x% of y = y% of x. So 16% of 25 = 25% of 16 = 4.\n- Two changes a% and b% together: **a + b + ab/100**.\n> Price goes up 20%, then down 20%: 20 − 20 − 4 = **4% fall**.\n> A gets 25% more than B. B gets 25/125 × 100 = **20% less** than A.\n## Profit and loss\n- Profit % and loss % are on the **cost price**. Discount is on the **marked price**.\n- SP = CP × (100 + profit%)/100.\n> Cost price of 12 pens = selling price of 10 pens. Profit = 2/10 × 100 = **20%**.\n! Two articles sold at the same price, one at x% profit and one at x% loss: always a loss of **x²/100 %**.\n> Marked ₹800, discount 10%, then 5%: 800 × 0.9 × 0.95 = **₹684**\n## Interest\n- Simple interest = PRT/100. Amount = P + SI.\n- Compound amount = P(1 + R/100)ᵀ.\n- Difference between CI and SI for **2 years** = P(R/100)².\n> ₹5000 at 10% for 2 years: SI = ₹1000; CI = ₹1050; difference = ₹50.\n> Money doubles at simple interest in 8 years: rate = 100/8 = **12.5%**.\n## Ratio, average, mixture\n- If A : B = 2 : 3 and B : C = 4 : 5, then A : B : C = 8 : 12 : 15.\n- Average = sum ÷ number. New value = new total − old total.\n> Average of 10 numbers is 15. Each is raised by 4: the average becomes **19**.\n> Average weight of 8 people rises by 2.5 kg when one of 65 kg is replaced. New person = 65 + 8 × 2.5 = **85 kg**.",
+   "quiz": [
+    {
+     "id": "study-s-arith1-1",
+     "cat": "study",
+     "q": "The price of an item is raised by 10% and then cut by 10%. The net change is",
+     "options": [
+      "1% decrease",
+      "1% increase",
+      "No change",
+      "10% decrease"
+     ],
+     "answer": 0,
+     "explain": "10 − 10 − 100/100 = −1, so a fall of 1%."
+    },
+    {
+     "id": "study-s-arith1-2",
+     "cat": "study",
+     "q": "The difference between compound and simple interest on ₹8000 at 5% for 2 years is",
+     "options": [
+      "₹20",
+      "₹40",
+      "₹10",
+      "₹200"
+     ],
+     "answer": 0,
+     "explain": "P(R/100)² = 8000 × 0.0025 = 20."
+    },
+    {
+     "id": "study-s-arith1-3",
+     "cat": "study",
+     "q": "The unit digit of 3⁴⁵ is",
+     "options": [
+      "3",
+      "9",
+      "7",
+      "1"
+     ],
+     "answer": 0,
+     "explain": "Powers of 3 end in 3, 9, 7, 1. 45 ÷ 4 leaves 1, so the unit digit is 3."
+    },
+    {
+     "id": "study-s-arith1-4",
+     "cat": "study",
+     "q": "If A : B = 3 : 4 and B : C = 8 : 9, then A : C is",
+     "options": [
+      "2 : 3",
+      "3 : 9",
+      "1 : 3",
+      "4 : 9"
+     ],
+     "answer": 0,
+     "explain": "A : B : C = 6 : 8 : 9, so A : C = 6 : 9 = 2 : 3."
+    }
+   ]
+  },
+  {
+   "id": "s-arith2",
+   "levels": [
+    "degree",
+    "plus2"
+   ],
+   "subject": "Arithmetic and Mental Ability",
+   "marks": {
+    "degree": 20,
+    "plus2": 20
+   },
+   "icon": "maths",
+   "title": "Arithmetic 2: time, work, distance, mensuration",
+   "sub": "Formulas with solved examples",
+   "body": "## Time and work\n- If A takes a days and B takes b days, together they take **ab/(a + b)** days.\n- M₁D₁H₁ = M₂D₂H₂ for the same work.\n> A 12 days, B 6 days: together 72/18 = **4 days**.\n> 15 men finish a job in 20 days. 25 men take 15 × 20 ÷ 25 = **12 days**.\n## Pipes\n- A filling pipe is plus, an emptying pipe is minus.\n> Fills in 6 h, empties in 9 h: 1/6 − 1/9 = 1/18, so **18 hours**.\n## Speed, time, distance\n! km/h to m/s: **× 5/18**. m/s to km/h: **× 18/5**.\n- Same distance at speeds x and y: average speed = **2xy/(x + y)**.\n> Going at 40 km/h and back at 60 km/h: 2 × 40 × 60 ÷ 100 = **48 km/h**.\n## Trains\n- Passing a pole: distance = length of the train. Passing a platform: train + platform.\n- Opposite directions: add the speeds. Same direction: subtract.\n> A 200 m train at 72 km/h (20 m/s) crosses a 300 m platform in 500 ÷ 20 = **25 s**.\n## Boats\n- Downstream = boat + stream. Upstream = boat − stream.\n- Boat = (down + up)/2. Stream = (down − up)/2.\n> Down 18 km/h, up 12 km/h: boat **15**, stream **3**.\n## Mensuration\n|Shape|Area / surface|Volume|\n|Rectangle|l × b; perimeter 2(l + b)|–|\n|Triangle|½ × base × height|–|\n|Circle|πr²; circumference 2πr|–|\n|Cube|6a²|a³|\n|Cuboid|2(lb + bh + hl)|l × b × h|\n|Cylinder|2πrh curved|πr²h|\n|Cone|πrl curved|⅓πr²h|\n|Sphere|4πr²|4/3 πr³|\n> Side of a square goes up 10%: area goes up 10 + 10 + 1 = **21%**.\n## Progressions\n- AP: nth term = a + (n − 1)d. Sum = n/2 × (first + last).\n- GP: nth term = arⁿ⁻¹.\n> 3 + 7 + 11 + … to 10 terms: last term 3 + 9 × 4 = 39; sum = 10/2 × 42 = **210**.",
+   "quiz": [
+    {
+     "id": "study-s-arith2-1",
+     "cat": "study",
+     "q": "A can do a work in 10 days and B in 15 days. Together they finish it in",
+     "options": [
+      "6 days",
+      "5 days",
+      "12.5 days",
+      "8 days"
+     ],
+     "answer": 0,
+     "explain": "10 × 15 ÷ 25 = 6."
+    },
+    {
+     "id": "study-s-arith2-2",
+     "cat": "study",
+     "q": "A 150 m train running at 54 km/h passes a pole in",
+     "options": [
+      "10 seconds",
+      "15 seconds",
+      "8 seconds",
+      "12 seconds"
+     ],
+     "answer": 0,
+     "explain": "54 km/h = 15 m/s; 150 ÷ 15 = 10."
+    },
+    {
+     "id": "study-s-arith2-3",
+     "cat": "study",
+     "q": "A boat goes 20 km/h downstream and 14 km/h upstream. The speed of the stream is",
+     "options": [
+      "3 km/h",
+      "6 km/h",
+      "17 km/h",
+      "34 km/h"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-s-arith2-4",
+     "cat": "study",
+     "q": "If the radius of a circle is doubled, its area becomes",
+     "options": [
+      "4 times",
+      "2 times",
+      "8 times",
+      "3 times"
+     ],
+     "answer": 0,
+     "explain": ""
+    }
+   ]
+  },
+  {
+   "id": "s-reasoning",
+   "levels": [
+    "degree",
+    "plus2"
+   ],
+   "subject": "Arithmetic and Mental Ability",
+   "marks": {
+    "degree": 20,
+    "plus2": 20
+   },
+   "icon": "reasoning",
+   "title": "Mental ability",
+   "sub": "Series, coding, directions, clock, calendar",
+   "body": "## Number series\nCheck in this order: difference, second difference, multiplication, squares and cubes, two mixed series.\n> 2, 5, 10, 17, 26, ? → n² + 1 → **37**\n> 4, 9, 19, 39, ? → × 2 + 1 → **79**\n> 1, 8, 27, 64, ? → cubes → **125**\n> 5, 10, 7, 14, 11, 22, ? → × 2, then − 3 → **19**\n## Letters and coding\n! **EJOTY** = 5, 10, 15, 20, 25. Position from the end = 27 − position from the start.\n- Opposite letters add up to 27: A–Z, B–Y, C–X, D–W.\n> MANGO → OCPIQ: every letter +2.\n> If CAT = 24 (3 + 1 + 20), then DOG = 4 + 15 + 7 = **26**.\n## Directions\n- Facing north: right is east, left is west. Use the Pythagoras rule for the shortest distance.\n> 3 km north, then 4 km east: distance from the start = √(9 + 16) = **5 km**, towards the north-east.\n- Morning shadow falls to the **west**; evening shadow to the **east**.\n## Blood relations\n- Start from the end of the sentence and draw a small tree.\n> \"She is the daughter of my grandfather's only son\": she is my **sister**.\n## Clock\n- Angle = |30H − 5.5M|.\n> At 3:30: |90 − 165| = **75°**\n- Hands meet **22** times and are opposite **22** times in a day; they are at right angles **44** times.\n- Mirror time = 11:60 − given time. Mirror of 4:20 is **7:40**.\n## Calendar\n- An ordinary year has **1** odd day; a leap year has **2**.\n- Century years are leap years only if divisible by **400**: 2000 yes, 1900 no.\n> 15 August 2026 is a Saturday. 15 August 2027 is a **Sunday** (one odd day).\n> 1 January and 31 December of an ordinary year fall on the **same** day.\n## Ranking and ages\n- Total = rank from top + rank from bottom − 1.\n> Ravi is 7th from the top and 28th from the bottom: 34 students.\n> Ratio of ages 4 : 3; sum 49 years. Ages 28 and 21. After 7 years: 35 : 28 = **5 : 4**.\n## Classification\n- Look for the property shared by three: prime numbers, squares, vowels, use, place, group.\n> 27, 64, 125, 144: all are cubes except **144**.",
+   "quiz": [
+    {
+     "id": "study-s-reasoning-1",
+     "cat": "study",
+     "q": "3, 8, 15, 24, 35, ?",
+     "options": [
+      "48",
+      "46",
+      "49",
+      "45"
+     ],
+     "answer": 0,
+     "explain": "Differences 5, 7, 9, 11, 13. So 35 + 13 = 48."
+    },
+    {
+     "id": "study-s-reasoning-2",
+     "cat": "study",
+     "q": "The angle between the hands of a clock at 4:00 is",
+     "options": [
+      "120°",
+      "90°",
+      "100°",
+      "110°"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-s-reasoning-3",
+     "cat": "study",
+     "q": "A man walks 6 km east and then 8 km south. How far is he from the start?",
+     "options": [
+      "10 km",
+      "14 km",
+      "12 km",
+      "2 km"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-s-reasoning-4",
+     "cat": "study",
+     "q": "Which of these was NOT a leap year?",
+     "options": [
+      "1900",
+      "2000",
+      "1996",
+      "2004"
+     ],
+     "answer": 0,
+     "explain": ""
+    }
+   ]
+  },
+  {
+   "id": "s-grammar",
+   "levels": [
+    "degree",
+    "plus2"
+   ],
+   "subject": "General English",
+   "marks": {
+    "degree": 20,
+    "plus2": 20
+   },
+   "icon": "language",
+   "title": "English grammar",
+   "sub": "Rules PSC asks again and again",
+   "body": "## Subject and verb\n- *Each, every, either, neither, everyone, one of* take a **singular** verb: One of the boys **is** absent.\n- With *either…or, neither…nor*, the verb follows the **nearer** subject: Neither he nor his friends **are** here.\n- With *as well as, along with, together with*, the verb follows the **first** subject: The captain, as well as the players, **was** late.\n- *A number of* + plural verb; *the number of* + singular verb.\n## Tenses\n|Clue|Tense|\n|every day, usually|Simple present|\n|now, look!|Present continuous|\n|since, for, just, already, yet|Present perfect|\n|yesterday, ago, last year|Simple past|\n|when a past action was going on|Past continuous|\n- *Since* + starting point (since 2010). *For* + length of time (for ten years).\n- Earlier of two past actions: **past perfect**. The train **had left** before we reached.\n## If clauses\n|If clause|Main clause|\n|If you study (present)|you will pass|\n|If you studied (past)|you would pass|\n|If you had studied (past perfect)|you would have passed|\n- \"If I **were** you, I would…\" Unreal wish: I wish I **knew** the answer.\n## Question tags\n! Positive statement → negative tag. Negative statement → positive tag.\n- He can swim, **can't he?** She never lies, **does she?** Let us go, **shall we?** I am right, **aren't I?** Open the door, **will you?**\n- *Few, little, hardly, seldom* are negative; *a few, a little* are positive.\n## Active and passive\n|Active|Passive|\n|He writes a letter|A letter is written by him|\n|He is writing a letter|A letter is being written by him|\n|He has written a letter|A letter has been written by him|\n|He wrote a letter|A letter was written by him|\n|He will write a letter|A letter will be written by him|\n- Open the window → **Let the window be opened.**\n## Reported speech\n- Present → past; past → past perfect; will → would; can → could; may → might.\n- today → that day; tomorrow → the next day; yesterday → the previous day; here → there; this → that.\n> He said, \"Where do you live?\" → He asked me **where I lived**.\n> She said, \"Are you ready?\" → She asked **if** I was ready.\n## Articles\n- Go by sound: **an** hour, **an** MLA, **an** honest man; **a** university, **a** European, **a** one-rupee coin.\n- **The** with superlatives, rivers, seas, mountain ranges, newspapers, unique things.\n## Comparison\n- *Senior, junior, superior, inferior, prefer* take **to**, not *than*.\n- Two people: *the taller of the two*. \"Kerala is **more literate than any other** state.\"\n## Prepositions\n|Phrase|Phrase|\n|good **at**|afraid **of**|\n|married **to**|interested **in**|\n|die **of** a disease|die **from** a wound|\n|accuse **of**|congratulate **on**|\n|abstain **from**|comply **with**|\n- **At** 5 o'clock, **on** Monday, **in** June. *Between* two, *among* many.\n## Gerund and infinitive\n- Gerund after *enjoy, avoid, mind, finish, look forward to, can't help*: I look forward to **meeting** you.\n- Bare infinitive after *make, let, had better*: She made him **wait**.\n- \"It is time we **left**.\"",
+   "quiz": [
+    {
+     "id": "study-s-grammar-1",
+     "cat": "study",
+     "q": "Neither the teacher nor the students ______ present.",
+     "options": [
+      "were",
+      "was",
+      "is",
+      "has been"
+     ],
+     "answer": 0,
+     "explain": "With neither…nor, the verb agrees with the nearer subject, students."
+    },
+    {
+     "id": "study-s-grammar-2",
+     "cat": "study",
+     "q": "He hardly speaks, ______?",
+     "options": [
+      "does he",
+      "doesn't he",
+      "is he",
+      "isn't he"
+     ],
+     "answer": 0,
+     "explain": "Hardly is negative, so the tag is positive."
+    },
+    {
+     "id": "study-s-grammar-3",
+     "cat": "study",
+     "q": "If I had known, I ______ you.",
+     "options": [
+      "would have told",
+      "will tell",
+      "would tell",
+      "had told"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-s-grammar-4",
+     "cat": "study",
+     "q": "She is senior ______ me.",
+     "options": [
+      "to",
+      "than",
+      "from",
+      "of"
+     ],
+     "answer": 0,
+     "explain": ""
+    }
+   ]
+  },
+  {
+   "id": "s-vocab",
+   "levels": [
+    "degree",
+    "plus2"
+   ],
+   "subject": "General English",
+   "marks": {
+    "degree": 20,
+    "plus2": 20
+   },
+   "icon": "language",
+   "title": "English vocabulary",
+   "sub": "Words, idioms, plurals, spelling",
+   "body": "## One-word substitutes\n|Meaning|Word|\n|One who loves books|Bibliophile|\n|One who knows everything|Omniscient|\n|One who is present everywhere|Omnipresent|\n|One who looks on the bright side|Optimist|\n|One who can use both hands well|Ambidextrous|\n|One who does not believe in God|Atheist|\n|One who eats human flesh|Cannibal|\n|One who walks in sleep|Somnambulist|\n|Life story written by oneself|Autobiography|\n|Government by the people|Democracy|\n|Government by a few|Oligarchy|\n|Killing of one's father|Patricide|\n|Fear of water|Hydrophobia|\n|Fear of heights|Acrophobia|\n|Study of birds|Ornithology|\n|Study of insects|Entomology|\n|That cannot be read|Illegible|\n|That cannot be corrected|Incorrigible|\n|A speech made without preparation|Extempore|\n|A cure for all diseases|Panacea|\n## Synonyms and antonyms\n|Word|Similar|Opposite|\n|Abundant|Plentiful|Scarce|\n|Candid|Frank|Evasive|\n|Diligent|Hard-working|Lazy|\n|Benevolent|Kind|Malevolent|\n|Transparent|Clear|Opaque|\n|Frugal|Thrifty|Extravagant|\n|Obsolete|Outdated|Current|\n|Voluntary|Willing|Compulsory|\n|Amateur|Non-professional|Professional|\n|Zenith|Peak|Nadir|\n## Idioms\n|Idiom|Meaning|\n|Once in a blue moon|Very rarely|\n|A bolt from the blue|A sudden shock|\n|Burn the midnight oil|Work late at night|\n|Beat around the bush|Avoid the main point|\n|Turn a deaf ear|Refuse to listen|\n|At the eleventh hour|At the last moment|\n|In a nutshell|Very briefly|\n|A white elephant|Costly but useless|\n|Spill the beans|Let out a secret|\n|Red-handed|In the act of doing wrong|\n## Phrasal verbs\n|Phrase|Meaning|Phrase|Meaning|\n|Call off|Cancel|Put off|Postpone|\n|Give up|Stop|Look into|Investigate|\n|Look after|Take care of|Put up with|Tolerate|\n|Turn down|Reject|Bring up|Raise|\n|Carry on|Continue|Take after|Resemble|\n## Plurals, genders, young ones\n|Singular|Plural|\n|Criterion|Criteria|\n|Datum|Data|\n|Oasis|Oases|\n|Ox|Oxen|\n|Son-in-law|Sons-in-law|\n|Passer-by|Passers-by|\n|Aircraft, sheep, deer|No change|\n- Feminine: bachelor – **spinster**; fox – **vixen**; stag – **hind**; wizard – **witch**; monk – **nun**; ram – **ewe**.\n- Young ones: horse – **foal**; swan – **cygnet**; goose – **gosling**; deer – **fawn**; lion – **cub**.\n- Groups: **pride** of lions, **swarm** of bees, **school** of fish, **bouquet** of flowers, **pack** of wolves, **fleet** of ships.\n## Often misspelt\n! accommodation, committee, occurrence, receive, separate, privilege, embarrass, maintenance, questionnaire, bureaucracy, conscience, millennium\n## Foreign phrases\n|Phrase|Meaning|\n|Ad hoc|For this purpose only|\n|Bona fide|Genuine|\n|Status quo|The present state|\n|Per capita|For each person|\n|Vice versa|The other way round|\n|Sine die|Without fixing a day|",
+   "quiz": [
+    {
+     "id": "study-s-vocab-1",
+     "cat": "study",
+     "q": "One who can use both hands equally well is",
+     "options": [
+      "ambidextrous",
+      "ambivalent",
+      "amphibious",
+      "ambiguous"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-s-vocab-2",
+     "cat": "study",
+     "q": "Choose the correctly spelt word.",
+     "options": [
+      "Accommodation",
+      "Accomodation",
+      "Acommodation",
+      "Acomodation"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-s-vocab-3",
+     "cat": "study",
+     "q": "\"To put off\" means",
+     "options": [
+      "to postpone",
+      "to cancel",
+      "to tolerate",
+      "to wear"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-s-vocab-4",
+     "cat": "study",
+     "q": "The opposite of \"frugal\" is",
+     "options": [
+      "extravagant",
+      "thrifty",
+      "careful",
+      "poor"
+     ],
+     "answer": 0,
+     "explain": ""
+    }
+   ]
+  },
+  {
+   "id": "s-malayalam",
+   "levels": [
+    "degree",
+    "plus2"
+   ],
+   "subject": "Malayalam",
+   "marks": {
+    "degree": 10,
+    "plus2": 10
+   },
+   "icon": "arts",
+   "title": "മലയാളം: വ്യാകരണവും പദസമ്പത്തും",
+   "sub": "Regional language",
+   "body": "## സന്ധി\n|സന്ധി|നിയമം|ഉദാഹരണം|\n|ലോപം|ഒരു വർണം പോകുന്നു|അല്ല + എന്ന് = അല്ലെന്ന്|\n|ആഗമം|പുതിയ വർണം വരുന്നു|തിരു + ഓണം = തിരുവോണം|\n|ആദേശം|ഒന്നിനു പകരം മറ്റൊന്ന്|നെൽ + മണി = നെന്മണി|\n|ദ്വിത്വം|വർണം ഇരട്ടിക്കുന്നു|പച്ച + കല്ല് = പച്ചക്കല്ല്|\n## സമാസം\n|സമാസം|പ്രാധാന്യം|ഉദാഹരണം|\n|തത്പുരുഷൻ|ഉത്തരപദം|തലവേദന (തലയിലെ വേദന)|\n|ദ്വന്ദ്വൻ|രണ്ടു പദവും|മാതാപിതാക്കൾ, കൈകാലുകൾ|\n|ബഹുവ്രീഹി|മറ്റൊരു പദം|താമരക്കണ്ണൻ|\n|കർമധാരയൻ|വിശേഷണം + വിശേഷ്യം|നീലാകാശം|\n|ദ്വിഗു|പൂർവപദം സംഖ്യ|പഞ്ചബാണങ്ങൾ|\n## വിഭക്തികൾ\n|വിഭക്തി|പ്രത്യയം|ഉദാഹരണം|\n|നിർദേശിക|ഇല്ല|രാമൻ|\n|പ്രതിഗ്രാഹിക|എ|രാമനെ|\n|സംയോജിക|ഓട്|രാമനോട്|\n|ഉദ്ദേശിക|ക്ക്, ന്|രാമന്|\n|പ്രയോജിക|ആൽ|രാമനാൽ|\n|സംബന്ധിക|ന്റെ, ഉടെ|രാമന്റെ|\n|ആധാരിക|ഇൽ, കൽ|രാമനിൽ|\n## നാമവും ക്രിയയും\n- **സംജ്ഞാനാമം**: ഒന്നിന്റെ മാത്രം പേര് (പെരിയാർ). **സാമാന്യനാമം**: ഒരു വർഗത്തിന്റെ പേര് (നദി). **മേയനാമം**: വെള്ളം, മണ്ണ്. **ഗുണനാമം**: വെളുപ്പ്, അഴക്.\n- **സകർമകം**: കർമമുള്ള ക്രിയ (അവൻ പുസ്തകം **വായിച്ചു**). **അകർമകം**: കർമമില്ലാത്തത് (കുട്ടി **ഉറങ്ങി**).\n- **കേവലക്രിയ**: ഉണ്ണുന്നു. **പ്രയോജകക്രിയ**: ഊട്ടുന്നു.\n- **കർത്തരി**: രാമൻ രാവണനെ വധിച്ചു. **കർമണി**: രാവണൻ രാമനാൽ വധിക്കപ്പെട്ടു.\n## പര്യായപദങ്ങൾ\n|വാക്ക്|പര്യായം|\n|സൂര്യൻ|ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ, ദിനകരൻ|\n|ചന്ദ്രൻ|ഇന്ദു, ശശി, സോമൻ, തിങ്കൾ|\n|ഭൂമി|ധരണി, വസുധ, ക്ഷോണി, ധര|\n|കടൽ|ആഴി, സാഗരം, ജലധി, പാരാവാരം|\n|താമര|പങ്കജം, നളിനം, അരവിന്ദം, സരോജം|\n|ആന|ഗജം, കരി, ദന്തി, വാരണം|\n|അഗ്നി|അനലൻ, പാവകൻ, വഹ്നി, ദഹനൻ|\n|പക്ഷി|ഖഗം, വിഹഗം, പതത്രി, പറവ|\n## വിപരീതപദങ്ങൾ\n|വാക്ക്|വിപരീതം|\n|ആദി|അന്തം|\n|ഉന്മീലനം|നിമീലനം|\n|ഉത്കർഷം|അപകർഷം|\n|കൃതജ്ഞത|കൃതഘ്നത|\n|ലഘു|ഗുരു|\n|ശീതം|ഉഷ്ണം|\n|സ്വാശ്രയം|പരാശ്രയം|\n|അനുകൂലം|പ്രതികൂലം|\n## ശരിയായ രൂപം\n|തെറ്റ്|ശരി|\n|അദ്യാപകൻ|അധ്യാപകൻ|\n|യാദൃശ്ചികം|യാദൃച്ഛികം|\n|പ്രവർത്തി (കർമം)|പ്രവൃത്തി|\n|ഐക്യമത്യം|ഐകമത്യം|\n|വൃണം|വ്രണം|\n|അനുഗ്രഹീതൻ|അനുഗൃഹീതൻ|\n|കുടിശിഖ|കുടിശ്ശിക|\n## ഒറ്റപ്പദം\n|അർഥം|പദം|\n|അറിയാനുള്ള ആഗ്രഹം|ജിജ്ഞാസ|\n|കുടിക്കാനുള്ള ആഗ്രഹം|പിപാസ|\n|ജയിക്കാനുള്ള ആഗ്രഹം|ജിഗീഷ|\n|മോക്ഷം ആഗ്രഹിക്കുന്നയാൾ|മുമുക്ഷു|\n|പറയാനുള്ള ആഗ്രഹം|വിവക്ഷ|\n|ഗുരുവിന്റെ ഭാവം|ഗൗരവം|\n## ശൈലികൾ\n|ശൈലി|അർഥം|\n|അക്ഷയപാത്രം|ഒരിക്കലും വറ്റാത്തത്|\n|കാക്കപ്പൊന്ന്|വിലയില്ലാത്ത വസ്തു|\n|മുതലക്കണ്ണീർ|കപടദുഃഖം|\n|ഭഗീരഥ പ്രയത്നം|കഠിനപരിശ്രമം|\n|നളപാകം|രുചികരമായ ഭക്ഷണം|\n|ഏട്ടിലെ പശു|പ്രയോജനമില്ലാത്ത അറിവ്|",
+   "quiz": [
+    {
+     "id": "study-s-malayalam-1",
+     "cat": "study",
+     "q": "\"തിരുവോണം\" ഏത് സന്ധിക്ക് ഉദാഹരണമാണ്?",
+     "options": [
+      "ആഗമസന്ധി",
+      "ലോപസന്ധി",
+      "ആദേശസന്ധി",
+      "ദ്വിത്വസന്ധി"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-s-malayalam-2",
+     "cat": "study",
+     "q": "അറിയാനുള്ള ആഗ്രഹം എന്നതിന്റെ ഒറ്റപ്പദം?",
+     "options": [
+      "ജിജ്ഞാസ",
+      "പിപാസ",
+      "ജിഗീഷ",
+      "വിവക്ഷ"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-s-malayalam-3",
+     "cat": "study",
+     "q": "ശരിയായ പദം ഏത്?",
+     "options": [
+      "യാദൃച്ഛികം",
+      "യാദൃശ്ചികം",
+      "യാദൃഛികം",
+      "യാദൃശ്ഛികം"
+     ],
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "id": "study-s-malayalam-4",
+     "cat": "study",
+     "q": "\"ഉന്മീലനം\" എന്നതിന്റെ വിപരീതപദം?",
+     "options": [
+      "നിമീലനം",
+      "അപകർഷം",
+      "സമ്മീലനം",
+      "വിമീലനം"
+     ],
+     "answer": 0,
+     "explain": ""
+    }
+   ]
+  }
+ ]
+}
