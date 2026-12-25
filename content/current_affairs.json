@@ -1,28 +1,460 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-25",
  "items": [
   {
-   "id": "d1", "date": "2026-11-26", "tag": "India",
+   "id": "ca-2026-iffk",
+   "date": "2026-12-18",
+   "tag": "Kerala",
+   "title": "Brazilian film Gugu's World wins the Suvarna Chakoram",
+   "body": "The 31st International Film Festival of Kerala (IFFK) was held in Thiruvananthapuram from 11 to 18 December 2026. Gugu's World, directed by Allan Deberton, won the Suvarna Chakoram for best film. Sailesh Ratnakumar won the Rajata Chakoram for best director for the Tamil film Selvi. Afghan film-maker Shahrbanoo Sadat received the Spirit of Cinema Award.",
+   "quiz": [
+    {
+     "id": "ca-2026-iffk-q0",
+     "cat": "current",
+     "q": "Which film won the Suvarna Chakoram at the 31st IFFK in 2026?",
+     "options": [
+      "Gugu's World",
+      "Selvi",
+      "Aquí",
+      "Skin of Youth"
+     ],
+     "answer": 0,
+     "explain": "Gugu's World is a Brazilian film directed by Allan Deberton."
+    },
+    {
+     "id": "ca-2026-iffk-q1",
+     "cat": "current",
+     "q": "Who received the Spirit of Cinema Award at the 31st IFFK?",
+     "options": [
+      "Shahrbanoo Sadat",
+      "Allan Deberton",
+      "Volker Schlöndorff",
+      "Ash Mayfair"
+     ],
+     "answer": 0,
+     "explain": "Shahrbanoo Sadat is a film-maker from Afghanistan."
+    }
+   ]
+  },
+  {
+   "id": "ca-2026-iffi",
+   "date": "2026-11-28",
+   "tag": "India",
+   "title": "Aquí wins the Golden Peacock at the 57th IFFI",
+   "body": "The 57th International Film Festival of India (IFFI) in Goa closed on 28 November 2026. The Portuguese-French film Aquí won the Golden Peacock for best film. Volker Schlöndorff won the Silver Peacock for best director for Visitation.",
+   "quiz": [
+    {
+     "id": "ca-2026-iffi-q0",
+     "cat": "current",
+     "q": "Which film won the Golden Peacock at the 57th IFFI in 2026?",
+     "options": [
+      "Aquí",
+      "Visitation",
+      "Gugu's World",
+      "Gondhal"
+     ],
+     "answer": 0,
+     "explain": "Aquí is a Portuguese-French film. IFFI is held in Goa."
+    }
+   ]
+  },
+  {
+   "id": "ca-2026-cop31",
+   "date": "2026-11-20",
+   "tag": "World",
+   "title": "COP31 climate conference held in Antalya, Türkiye",
+   "body": "The 31st UN Climate Change Conference (COP31) was scheduled from 9 to 20 November 2026 in Antalya, Türkiye. Türkiye was the host and Australia shared the leadership of the negotiations.",
+   "quiz": [
+    {
+     "id": "ca-2026-cop31-q0",
+     "cat": "current",
+     "q": "Which city was the venue of the COP31 climate conference in 2026?",
+     "options": [
+      "Antalya",
+      "Belém",
+      "Baku",
+      "Dubai"
+     ],
+     "answer": 0,
+     "explain": "Antalya is in Türkiye. COP30 was in Belém, Brazil."
+    }
+   ]
+  },
+  {
+   "id": "ca-2026-booker",
+   "date": "2026-11-09",
+   "tag": "Awards",
+   "title": "M. John Harrison wins the Booker Prize 2026",
+   "body": "British author M. John Harrison won the Booker Prize 2026 for the novel The End of Everything. At 81 he is the oldest winner in the history of the prize. The International Booker Prize 2026 went to Taiwan Travelogue by Yáng Shuāng-zǐ, translated by Lin King.",
+   "quiz": [
+    {
+     "id": "ca-2026-booker-q0",
+     "cat": "current",
+     "q": "Who won the Booker Prize 2026?",
+     "options": [
+      "M. John Harrison",
+      "Anne Carson",
+      "Yáng Shuāng-zǐ",
+      "László Krasznahorkai"
+     ],
+     "answer": 0,
+     "explain": "He won for The End of Everything."
+    },
+    {
+     "id": "ca-2026-booker-q1",
+     "cat": "current",
+     "q": "Which book won the International Booker Prize 2026?",
+     "options": [
+      "Taiwan Travelogue",
+      "The End of Everything",
+      "Heart Lamp",
+      "Flesh"
+     ],
+     "answer": 0,
+     "explain": "Written by Yáng Shuāng-zǐ and translated by Lin King."
+    }
+   ]
+  },
+  {
+   "id": "ca-2026-ezhuthachan",
+   "date": "2026-11-01",
+   "tag": "Kerala",
+   "title": "Ezhuthachan Puraskaram 2026 for Maythil Radhakrishnan",
+   "body": "Writer Maythil Radhakrishnan was selected for the Ezhuthachan Puraskaram 2026, the highest literary honour of the Kerala government. The award carries ₹5 lakh and a citation. K. G. Sankara Pillai received it in 2025 and N. S. Madhavan in 2024.",
+   "quiz": [
+    {
+     "id": "ca-2026-ezhuthachan-q0",
+     "cat": "current",
+     "q": "Who was selected for the Ezhuthachan Puraskaram 2026?",
+     "options": [
+      "Maythil Radhakrishnan",
+      "K. G. Sankara Pillai",
+      "N. S. Madhavan",
+      "S. K. Vasanthan"
+     ],
+     "answer": 0,
+     "explain": "The award carries ₹5 lakh."
+    }
+   ]
+  },
+  {
+   "id": "ca-2026-governor",
+   "date": "2026-10-23",
+   "tag": "Kerala",
+   "title": "Om Prakash Mathur becomes the 29th Governor of the state",
+   "body": "Om Prakash Mathur was sworn in as the 29th Governor of Keralam on 23 October 2026. Chief Justice Soumen Sen of the Kerala High Court gave the oath. He succeeded Rajendra Vishwanath Arlekar and was earlier the Governor of Sikkim.",
+   "quiz": [
+    {
+     "id": "ca-2026-governor-q0",
+     "cat": "current",
+     "q": "Who became the 29th Governor of Keralam in October 2026?",
+     "options": [
+      "Om Prakash Mathur",
+      "Rajendra Vishwanath Arlekar",
+      "Arif Mohammed Khan",
+      "P. Sathasivam"
+     ],
+     "answer": 0,
+     "explain": "He was earlier the Governor of Sikkim."
+    }
+   ]
+  },
+  {
+   "id": "ca-2026-nobel",
+   "date": "2026-10-12",
+   "tag": "Awards",
+   "title": "Nobel Prizes 2026: the full list",
+   "body": "Physics: Francis Halzen (IceCube neutrino observatory). Chemistry: Henri B. Kagan and Kenso Soai (asymmetric organic synthesis). Physiology or Medicine: Karl Deisseroth, Peter Hegemann and Georg Nagel (optogenetics). Literature: Anne Carson, Canada. Peace: Navi Pillay, South Africa. Economic Sciences: Robert E. Hall and Michael Woodford.",
+   "quiz": [
+    {
+     "id": "ca-2026-nobel-q0",
+     "cat": "current",
+     "q": "Who won the Nobel Prize in Literature 2026?",
+     "options": [
+      "Anne Carson",
+      "László Krasznahorkai",
+      "Han Kang",
+      "Jon Fosse"
+     ],
+     "answer": 0,
+     "explain": "Anne Carson is a Canadian poet and essayist."
+    },
+    {
+     "id": "ca-2026-nobel-q1",
+     "cat": "current",
+     "q": "Who won the Nobel Prize in Physics 2026?",
+     "options": [
+      "Francis Halzen",
+      "Kenso Soai",
+      "Georg Nagel",
+      "Michael Woodford"
+     ],
+     "answer": 0,
+     "explain": "For the IceCube Neutrino Observatory at the South Pole."
+    },
+    {
+     "id": "ca-2026-nobel-q2",
+     "cat": "current",
+     "q": "The Nobel Prize in Medicine 2026 was given for discoveries leading to",
+     "options": [
+      "optogenetics",
+      "mRNA vaccines",
+      "microRNA",
+      "the Hepatitis C virus"
+     ],
+     "answer": 0,
+     "explain": "Karl Deisseroth, Peter Hegemann and Georg Nagel shared it."
+    },
+    {
+     "id": "ca-2026-nobel-q3",
+     "cat": "current",
+     "q": "Who won the Nobel Peace Prize 2026?",
+     "options": [
+      "Navi Pillay",
+      "Anne Carson",
+      "María Corina Machado",
+      "Narges Mohammadi"
+     ],
+     "answer": 0,
+     "explain": "Navi Pillay is a jurist from South Africa."
+    }
+   ]
+  },
+  {
+   "id": "ca-2026-asiad",
+   "date": "2026-10-04",
+   "tag": "Sports",
+   "title": "India finishes fourth at the Aichi-Nagoya Asian Games",
+   "body": "The 2026 Asian Games were held in Aichi-Nagoya, Japan. India finished fourth with 85 medals, 21 of them gold.",
+   "quiz": [
+    {
+     "id": "ca-2026-asiad-q0",
+     "cat": "current",
+     "q": "Where were the 2026 Asian Games held?",
+     "options": [
+      "Aichi-Nagoya",
+      "Hangzhou",
+      "Jakarta",
+      "Doha"
+     ],
+     "answer": 0,
+     "explain": "Aichi-Nagoya is in Japan."
+    },
+    {
+     "id": "ca-2026-asiad-q1",
+     "cat": "current",
+     "q": "What was India's place in the medal table of the 2026 Asian Games?",
+     "options": [
+      "Fourth",
+      "Second",
+      "Third",
+      "Fifth"
+     ],
+     "answer": 0,
+     "explain": "India won 85 medals, 21 of them gold."
+    }
+   ]
+  },
+  {
+   "id": "ca-2026-keralam",
+   "date": "2026-08-25",
+   "tag": "Kerala",
+   "title": "Kerala officially becomes Keralam",
+   "body": "The Kerala (Alteration of Name) Act, 2026 came into force on 25 August 2026, changing the English name of the state to Keralam. The Lok Sabha passed the Bill on 11 August and the Rajya Sabha on 12 August. Parliament changes the name of a state under Article 3 of the Constitution.",
+   "quiz": [
+    {
+     "id": "ca-2026-keralam-q0",
+     "cat": "current",
+     "q": "On which date did the name Keralam officially come into force?",
+     "options": [
+      "25 August 2026",
+      "1 November 2026",
+      "15 August 2026",
+      "26 January 2026"
+     ],
+     "answer": 0,
+     "explain": "The Kerala (Alteration of Name) Act, 2026 took effect on that day."
+    },
+    {
+     "id": "ca-2026-keralam-q1",
+     "cat": "current",
+     "q": "Under which Article does Parliament change the name of a state?",
+     "options": [
+      "Article 3",
+      "Article 1",
+      "Article 368",
+      "Article 356"
+     ],
+     "answer": 0,
+     "explain": "Article 3 covers new states and changes of area, boundary or name."
+    }
+   ]
+  },
+  {
+   "id": "ca-2026-cwg",
+   "date": "2026-08-02",
+   "tag": "Sports",
+   "title": "India fourth at the Glasgow Commonwealth Games",
+   "body": "The 2026 Commonwealth Games were held in Glasgow, Scotland. India finished fourth with 39 medals: 13 gold, 17 silver and 9 bronze.",
+   "quiz": [
+    {
+     "id": "ca-2026-cwg-q0",
+     "cat": "current",
+     "q": "Which city hosted the 2026 Commonwealth Games?",
+     "options": [
+      "Glasgow",
+      "Birmingham",
+      "Gold Coast",
+      "Melbourne"
+     ],
+     "answer": 0,
+     "explain": "India finished fourth with 39 medals."
+    }
+   ]
+  },
+  {
+   "id": "ca-2026-fifa",
+   "date": "2026-07-19",
+   "tag": "Sports",
+   "title": "Spain wins the 2026 FIFA World Cup",
+   "body": "Spain beat Argentina 1–0 in the final of the 2026 FIFA World Cup. The tournament was held in the USA, Canada and Mexico with 48 teams for the first time.",
+   "quiz": [
+    {
+     "id": "ca-2026-fifa-q0",
+     "cat": "current",
+     "q": "Which country won the 2026 FIFA World Cup?",
+     "options": [
+      "Spain",
+      "Argentina",
+      "France",
+      "Brazil"
+     ],
+     "answer": 0,
+     "explain": "Spain beat Argentina 1–0 in the final."
+    },
+    {
+     "id": "ca-2026-fifa-q1",
+     "cat": "current",
+     "q": "How many teams played in the 2026 FIFA World Cup?",
+     "options": [
+      "48",
+      "32",
+      "36",
+      "64"
+     ],
+     "answer": 0,
+     "explain": "It was the first World Cup with 48 teams."
+    }
+   ]
+  },
+  {
+   "id": "ca-2026-jobs",
+   "date": "2026-07-01",
+   "tag": "India",
+   "title": "New rural jobs law comes into force",
+   "body": "The VB-G RAM G Act, 2025 came into force on 1 July 2026 in place of MGNREGA. It guarantees 125 days of wage employment a year to a rural household; MGNREGA guaranteed 100 days.",
+   "quiz": [
+    {
+     "id": "ca-2026-jobs-q0",
+     "cat": "current",
+     "q": "How many days of work a year does the VB-G RAM G Act, 2025 guarantee to a rural household?",
+     "options": [
+      "125",
+      "100",
+      "150",
+      "200"
+     ],
+     "answer": 0,
+     "explain": "It replaced MGNREGA, which guaranteed 100 days."
+    }
+   ]
+  },
+  {
+   "id": "ca-2026-cm",
+   "date": "2026-05-18",
+   "tag": "Kerala",
+   "title": "V. D. Satheesan takes office as Chief Minister",
+   "body": "V. D. Satheesan became the Chief Minister of Kerala on 18 May 2026 after the UDF won the Assembly election. Voting was on 9 April and the results came on 4 May 2026.",
+   "quiz": [
+    {
+     "id": "ca-2026-cm-q0",
+     "cat": "current",
+     "q": "Who became the Chief Minister of Kerala in May 2026?",
+     "options": [
+      "V. D. Satheesan",
+      "Ramesh Chennithala",
+      "K. C. Venugopal",
+      "Pinarayi Vijayan"
+     ],
+     "answer": 0,
+     "explain": "He took office on 18 May 2026."
+    }
+   ]
+  },
+  {
+   "id": "d1",
+   "date": "2026-11-26",
+   "tag": "India",
    "title": "Constitution Day observed on 26 November",
    "body": "Constitution Day (Samvidhan Divas) marks the adoption of the Constitution of India by the Constituent Assembly on 26 November 1949. It came into force on 26 January 1950.",
    "quiz": [
-    { "id": "d1-q0", "cat": "current", "q": "Constitution Day in India is observed on", "options": ["26 January", "26 November", "15 August", "2 October"], "answer": 1, "explain": "The Constituent Assembly adopted the Constitution on 26 November 1949." }
+    {
+     "id": "d1-q0",
+     "cat": "current",
+     "q": "Constitution Day in India is observed on",
+     "options": [
+      "26 January",
+      "26 November",
+      "15 August",
+      "2 October"
+     ],
+     "answer": 1,
+     "explain": "The Constituent Assembly adopted the Constitution on 26 November 1949."
+    }
    ]
   },
   {
-   "id": "d2", "date": "2026-11-01", "tag": "Kerala",
+   "id": "d2",
+   "date": "2026-11-01",
+   "tag": "Kerala",
    "title": "Kerala Piravi: Kerala formation day on 1 November",
    "body": "Kerala was formed on 1 November 1956 under the States Reorganisation Act, joining Malabar, Kochi and Travancore regions.",
    "quiz": [
-    { "id": "d2-q0", "cat": "current", "q": "In which year was the state of Kerala formed?", "options": ["1947", "1950", "1956", "1960"], "answer": 2, "explain": "Kerala was formed on 1 November 1956." }
+    {
+     "id": "d2-q0",
+     "cat": "current",
+     "q": "In which year was the state of Kerala formed?",
+     "options": [
+      "1947",
+      "1950",
+      "1956",
+      "1960"
+     ],
+     "answer": 2,
+     "explain": "Kerala was formed on 1 November 1956."
+    }
    ]
   },
   {
-   "id": "d3", "date": "2026-08-29", "tag": "Sports",
+   "id": "d3",
+   "date": "2026-08-29",
+   "tag": "Sports",
    "title": "National Sports Day honours Major Dhyan Chand",
    "body": "National Sports Day is celebrated on 29 August, the birth anniversary of hockey legend Major Dhyan Chand.",
    "quiz": [
-    { "id": "d3-q0", "cat": "current", "q": "National Sports Day marks the birth anniversary of", "options": ["Milkha Singh", "P. T. Usha", "Major Dhyan Chand", "Sachin Tendulkar"], "answer": 2, "explain": "29 August is Major Dhyan Chand's birth anniversary." }
+    {
+     "id": "d3-q0",
+     "cat": "current",
+     "q": "National Sports Day marks the birth anniversary of",
+     "options": [
+      "Milkha Singh",
+      "P. T. Usha",
+      "Major Dhyan Chand",
+      "Sachin Tendulkar"
+     ],
+     "answer": 2,
+     "explain": "29 August is Major Dhyan Chand's birth anniversary."
+    }
    ]
   }
  ]
